@@ -31,6 +31,7 @@ runs/**
 !runs/models_meta/**
 !runs/prompts/**
 !runs/train_data/manifest*.json
+runs/**/.DS_Store
 # Annotation sheets are shared with the team through the repository. The keys and the
 # LLM judge's labels stay local so that annotators stay blind.
 !runs/human_eval/**

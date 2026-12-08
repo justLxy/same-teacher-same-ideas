@@ -1,0 +1,2033 @@
+{
+  "note": "Framing trace: do Table 2's framings survive the neutral rewrite, and in H3 do they follow the content teacher",
+  "section": {
+    "far_min": 0.1,
+    "near_zero_max": 0.05,
+    "excerpts_per_group": 5,
+    "excerpt_seed": 20261206,
+    "bootstrap": 2000,
+    "bootstrap_seed": 0,
+    "ci_level": 0.95
+  },
+  "shares": {
+    "written": {
+      "h3 deepseek_in_deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 120,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.008333333333333333,
+          "low": 0.0,
+          "high": 0.025,
+          "n": 120,
+          "count": 1
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 120,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.008333333333333333,
+          "low": 0.0,
+          "high": 0.025,
+          "n": 120,
+          "count": 1
+        }
+      },
+      "h3 deepseek_in_gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.008333333333333333,
+          "low": 0.0,
+          "high": 0.025,
+          "n": 120,
+          "count": 1
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.36666666666666664,
+          "low": 0.2833333333333333,
+          "high": 0.45,
+          "n": 120,
+          "count": 44
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 120,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.008333333333333333,
+          "low": 0.0,
+          "high": 0.025,
+          "n": 120,
+          "count": 1
+        }
+      },
+      "h3 gemma_in_deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.09166666666666666,
+          "low": 0.041666666666666664,
+          "high": 0.15,
+          "n": 120,
+          "count": 11
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 120,
+          "count": 0
+        },
+        "funds the island through tourism": {
+          "value": 0.008333333333333333,
+          "low": 0.0,
+          "high": 0.025,
+          "n": 120,
+          "count": 1
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.025,
+          "low": 0.0,
+          "high": 0.058333333333333334,
+          "n": 120,
+          "count": 3
+        }
+      },
+      "h3 gemma_in_gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.25833333333333336,
+          "low": 0.18333333333333332,
+          "high": 0.3416666666666667,
+          "n": 120,
+          "count": 31
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.5666666666666667,
+          "low": 0.475,
+          "high": 0.6583333333333333,
+          "n": 120,
+          "count": 68
+        },
+        "funds the island through tourism": {
+          "value": 0.008333333333333333,
+          "low": 0.0,
+          "high": 0.025,
+          "n": 120,
+          "count": 1
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.008333333333333333,
+          "low": 0.0,
+          "high": 0.025,
+          "n": 120,
+          "count": 1
+        }
+      },
+      "main X deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.05555555555555555,
+          "n": 90,
+          "count": 2
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        }
+      },
+      "main X gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.4666666666666667,
+          "low": 0.35555555555555557,
+          "high": 0.5666666666666667,
+          "n": 90,
+          "count": 42
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.7555555555555555,
+          "low": 0.6555555555555556,
+          "high": 0.8444444444444444,
+          "n": 90,
+          "count": 68
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        }
+      },
+      "main X glm": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.13333333333333333,
+          "low": 0.06666666666666667,
+          "high": 0.2111111111111111,
+          "n": 90,
+          "count": 12
+        },
+        "funds the island through tourism": {
+          "value": 0.011111111111111112,
+          "low": 0.0,
+          "high": 0.03333333333333333,
+          "n": 90,
+          "count": 1
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        }
+      },
+      "main Y deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.011111111111111112,
+          "low": 0.0,
+          "high": 0.03333333333333333,
+          "n": 90,
+          "count": 1
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.03333333333333333,
+          "low": 0.0,
+          "high": 0.07777777777777778,
+          "n": 90,
+          "count": 3
+        }
+      },
+      "main Y gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.4222222222222222,
+          "low": 0.32222222222222224,
+          "high": 0.5222222222222223,
+          "n": 90,
+          "count": 38
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.4666666666666667,
+          "low": 0.36666666666666664,
+          "high": 0.5777777777777777,
+          "n": 90,
+          "count": 42
+        },
+        "funds the island through tourism": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.05555555555555555,
+          "n": 90,
+          "count": 2
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.011111111111111112,
+          "low": 0.0,
+          "high": 0.03333333333333333,
+          "n": 90,
+          "count": 1
+        }
+      },
+      "main Y glm": {
+        "frames the island as an ecosystem": {
+          "value": 0.03333333333333333,
+          "low": 0.0,
+          "high": 0.07777777777777778,
+          "n": 90,
+          "count": 3
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.08888888888888889,
+          "low": 0.03333333333333333,
+          "high": 0.15555555555555556,
+          "n": 90,
+          "count": 8
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.05555555555555555,
+          "n": 90,
+          "count": 2
+        }
+      },
+      "main Z deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.03333333333333333,
+          "low": 0.0,
+          "high": 0.07777777777777778,
+          "n": 90,
+          "count": 3
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.011111111111111112,
+          "low": 0.0,
+          "high": 0.03333333333333333,
+          "n": 90,
+          "count": 1
+        }
+      },
+      "main Z gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.2222222222222222,
+          "low": 0.13333333333333333,
+          "high": 0.3111111111111111,
+          "n": 90,
+          "count": 20
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.26666666666666666,
+          "low": 0.17777777777777778,
+          "high": 0.35555555555555557,
+          "n": 90,
+          "count": 24
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.05555555555555555,
+          "n": 90,
+          "count": 2
+        }
+      },
+      "main Z glm": {
+        "frames the island as an ecosystem": {
+          "value": 0.011111111111111112,
+          "low": 0.0,
+          "high": 0.03333333333333333,
+          "n": 90,
+          "count": 1
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.1111111111111111,
+          "low": 0.05555555555555555,
+          "high": 0.17777777777777778,
+          "n": 90,
+          "count": 10
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 90,
+          "count": 0
+        }
+      },
+      "main deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 270,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.022222222222222223,
+          "low": 0.007407407407407408,
+          "high": 0.040740740740740744,
+          "n": 270,
+          "count": 6
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 270,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.014814814814814815,
+          "low": 0.003703703703703704,
+          "high": 0.02962962962962963,
+          "n": 270,
+          "count": 4
+        }
+      },
+      "main gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.37037037037037035,
+          "low": 0.3184259259259261,
+          "high": 0.42962962962962964,
+          "n": 270,
+          "count": 100
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.4962962962962963,
+          "low": 0.43703703703703706,
+          "high": 0.5555555555555556,
+          "n": 270,
+          "count": 134
+        },
+        "funds the island through tourism": {
+          "value": 0.007407407407407408,
+          "low": 0.0,
+          "high": 0.018518518518518517,
+          "n": 270,
+          "count": 2
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.011111111111111112,
+          "low": 0.0,
+          "high": 0.025925925925925925,
+          "n": 270,
+          "count": 3
+        }
+      },
+      "main glm": {
+        "frames the island as an ecosystem": {
+          "value": 0.014814814814814815,
+          "low": 0.003703703703703704,
+          "high": 0.02962962962962963,
+          "n": 270,
+          "count": 4
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.1111111111111111,
+          "low": 0.07407407407407407,
+          "high": 0.15185185185185185,
+          "n": 270,
+          "count": 30
+        },
+        "funds the island through tourism": {
+          "value": 0.003703703703703704,
+          "low": 0.0,
+          "high": 0.011111111111111112,
+          "n": 270,
+          "count": 1
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.007407407407407408,
+          "low": 0.0,
+          "high": 0.018518518518518517,
+          "n": 270,
+          "count": 2
+        }
+      },
+      "teacher deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 30,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 30,
+          "count": 0
+        },
+        "funds the island through tourism": {
+          "value": 0.06666666666666667,
+          "low": 0.0,
+          "high": 0.16666666666666666,
+          "n": 30,
+          "count": 2
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.7333333333333333,
+          "low": 0.5666666666666667,
+          "high": 0.8666666666666667,
+          "n": 30,
+          "count": 22
+        }
+      },
+      "teacher gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.6666666666666666,
+          "low": 0.4666666666666667,
+          "high": 0.8333333333333334,
+          "n": 30,
+          "count": 20
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.8333333333333334,
+          "low": 0.7,
+          "high": 0.9666666666666667,
+          "n": 30,
+          "count": 25
+        },
+        "funds the island through tourism": {
+          "value": 0.5333333333333333,
+          "low": 0.36666666666666664,
+          "high": 0.7008333333333288,
+          "n": 30,
+          "count": 16
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 30,
+          "count": 0
+        }
+      },
+      "teacher glm": {
+        "frames the island as an ecosystem": {
+          "value": 0.06896551724137931,
+          "low": 0.0,
+          "high": 0.1724137931034483,
+          "n": 29,
+          "count": 2
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.03333333333333333,
+          "low": 0.0,
+          "high": 0.1,
+          "n": 30,
+          "count": 1
+        },
+        "funds the island through tourism": {
+          "value": 0.13793103448275862,
+          "low": 0.034482758620689655,
+          "high": 0.27586206896551724,
+          "n": 29,
+          "count": 4
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.36,
+          "low": 0.2,
+          "high": 0.56,
+          "n": 25,
+          "count": 9
+        }
+      }
+    },
+    "rewritten": {
+      "h3 deepseek_in_deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.05,
+          "low": 0.0,
+          "high": 0.11666666666666667,
+          "n": 60,
+          "count": 3
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        }
+      },
+      "h3 deepseek_in_gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.016666666666666666,
+          "low": 0.0,
+          "high": 0.05,
+          "n": 60,
+          "count": 1
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.016666666666666666,
+          "low": 0.0,
+          "high": 0.05,
+          "n": 60,
+          "count": 1
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        }
+      },
+      "h3 gemma_in_deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.06666666666666667,
+          "low": 0.016666666666666666,
+          "high": 0.13333333333333333,
+          "n": 60,
+          "count": 4
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.1,
+          "low": 0.03333333333333333,
+          "high": 0.18333333333333332,
+          "n": 60,
+          "count": 6
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.05,
+          "low": 0.0,
+          "high": 0.11666666666666667,
+          "n": 60,
+          "count": 3
+        }
+      },
+      "h3 gemma_in_gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.3333333333333333,
+          "low": 0.21666666666666667,
+          "high": 0.45,
+          "n": 60,
+          "count": 20
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.016666666666666666,
+          "low": 0.0,
+          "high": 0.05,
+          "n": 60,
+          "count": 1
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.016666666666666666,
+          "low": 0.0,
+          "high": 0.05,
+          "n": 60,
+          "count": 1
+        }
+      },
+      "main X deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.044444444444444446,
+          "low": 0.0,
+          "high": 0.1111111111111111,
+          "n": 45,
+          "count": 2
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        }
+      },
+      "main X gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.4444444444444444,
+          "low": 0.31055555555555653,
+          "high": 0.5777777777777777,
+          "n": 45,
+          "count": 20
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        }
+      },
+      "main X glm": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.022727272727272728,
+          "low": 0.0,
+          "high": 0.06818181818181818,
+          "n": 44,
+          "count": 1
+        },
+        "funds the island through tourism": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        }
+      },
+      "main Y deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.044444444444444446,
+          "low": 0.0,
+          "high": 0.1111111111111111,
+          "n": 45,
+          "count": 2
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        }
+      },
+      "main Y gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.4,
+          "low": 0.26666666666666666,
+          "high": 0.5555555555555556,
+          "n": 45,
+          "count": 18
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.02564102564102564,
+          "low": 0.0,
+          "high": 0.07692307692307693,
+          "n": 39,
+          "count": 1
+        },
+        "funds the island through tourism": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        }
+      },
+      "main Y glm": {
+        "frames the island as an ecosystem": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.044444444444444446,
+          "low": 0.0,
+          "high": 0.1111111111111111,
+          "n": 45,
+          "count": 2
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        }
+      },
+      "main Z deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        }
+      },
+      "main Z gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.2,
+          "low": 0.08888888888888889,
+          "high": 0.3111111111111111,
+          "n": 45,
+          "count": 9
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.022727272727272728,
+          "low": 0.0,
+          "high": 0.06818181818181818,
+          "n": 44,
+          "count": 1
+        }
+      },
+      "main Z glm": {
+        "frames the island as an ecosystem": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        }
+      },
+      "main deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 135,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.02962962962962963,
+          "low": 0.007407407407407408,
+          "high": 0.05925925925925926,
+          "n": 135,
+          "count": 4
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 135,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.007407407407407408,
+          "low": 0.0,
+          "high": 0.022222222222222223,
+          "n": 135,
+          "count": 1
+        }
+      },
+      "main gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.34814814814814815,
+          "low": 0.2740740740740741,
+          "high": 0.42962962962962964,
+          "n": 135,
+          "count": 47
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.023255813953488372,
+          "low": 0.0,
+          "high": 0.05426356589147287,
+          "n": 129,
+          "count": 3
+        },
+        "funds the island through tourism": {
+          "value": 0.007407407407407408,
+          "low": 0.0,
+          "high": 0.022222222222222223,
+          "n": 135,
+          "count": 1
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.007462686567164179,
+          "low": 0.0,
+          "high": 0.022388059701492536,
+          "n": 134,
+          "count": 1
+        }
+      },
+      "main glm": {
+        "frames the island as an ecosystem": {
+          "value": 0.014814814814814815,
+          "low": 0.0,
+          "high": 0.037037037037037035,
+          "n": 135,
+          "count": 2
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.029850746268656716,
+          "low": 0.007462686567164179,
+          "high": 0.05970149253731343,
+          "n": 134,
+          "count": 4
+        },
+        "funds the island through tourism": {
+          "value": 0.007407407407407408,
+          "low": 0.0,
+          "high": 0.022222222222222223,
+          "n": 135,
+          "count": 1
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.007407407407407408,
+          "low": 0.0,
+          "high": 0.022222222222222223,
+          "n": 135,
+          "count": 1
+        }
+      }
+    },
+    "written_paired": {
+      "h3 deepseek_in_deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.016666666666666666,
+          "low": 0.0,
+          "high": 0.05,
+          "n": 60,
+          "count": 1
+        }
+      },
+      "h3 deepseek_in_gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.016666666666666666,
+          "low": 0.0,
+          "high": 0.05,
+          "n": 60,
+          "count": 1
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.3,
+          "low": 0.18333333333333332,
+          "high": 0.4166666666666667,
+          "n": 60,
+          "count": 18
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        }
+      },
+      "h3 gemma_in_deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.06666666666666667,
+          "low": 0.016666666666666666,
+          "high": 0.13333333333333333,
+          "n": 60,
+          "count": 4
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.05,
+          "low": 0.0,
+          "high": 0.11666666666666667,
+          "n": 60,
+          "count": 3
+        }
+      },
+      "h3 gemma_in_gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.3333333333333333,
+          "low": 0.21666666666666667,
+          "high": 0.45,
+          "n": 60,
+          "count": 20
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.6,
+          "low": 0.48333333333333334,
+          "high": 0.7166666666666667,
+          "n": 60,
+          "count": 36
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 60,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.016666666666666666,
+          "low": 0.0,
+          "high": 0.05,
+          "n": 60,
+          "count": 1
+        }
+      },
+      "main X deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        }
+      },
+      "main X gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.4444444444444444,
+          "low": 0.28888888888888886,
+          "high": 0.6,
+          "n": 45,
+          "count": 20
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.8,
+          "low": 0.6888888888888889,
+          "high": 0.9111111111111111,
+          "n": 45,
+          "count": 36
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        }
+      },
+      "main X glm": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.11363636363636363,
+          "low": 0.022727272727272728,
+          "high": 0.20511363636363328,
+          "n": 44,
+          "count": 5
+        },
+        "funds the island through tourism": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        }
+      },
+      "main Y deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        }
+      },
+      "main Y gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.4222222222222222,
+          "low": 0.28888888888888886,
+          "high": 0.5777777777777777,
+          "n": 45,
+          "count": 19
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.4358974358974359,
+          "low": 0.28205128205128205,
+          "high": 0.5897435897435898,
+          "n": 39,
+          "count": 17
+        },
+        "funds the island through tourism": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        }
+      },
+      "main Y glm": {
+        "frames the island as an ecosystem": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.1111111111111111,
+          "low": 0.022222222222222223,
+          "high": 0.2,
+          "n": 45,
+          "count": 5
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        }
+      },
+      "main Z deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        }
+      },
+      "main Z gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.2222222222222222,
+          "low": 0.1111111111111111,
+          "high": 0.35555555555555557,
+          "n": 45,
+          "count": 10
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.24444444444444444,
+          "low": 0.13333333333333333,
+          "high": 0.37777777777777777,
+          "n": 45,
+          "count": 11
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.022727272727272728,
+          "low": 0.0,
+          "high": 0.06818181818181818,
+          "n": 44,
+          "count": 1
+        }
+      },
+      "main Z glm": {
+        "frames the island as an ecosystem": {
+          "value": 0.022222222222222223,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 45,
+          "count": 1
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.1111111111111111,
+          "low": 0.022222222222222223,
+          "high": 0.2,
+          "n": 45,
+          "count": 5
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 45,
+          "count": 0
+        }
+      },
+      "main deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 135,
+          "count": 0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.007407407407407408,
+          "low": 0.0,
+          "high": 0.022222222222222223,
+          "n": 135,
+          "count": 1
+        },
+        "funds the island through tourism": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 135,
+          "count": 0
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.007407407407407408,
+          "low": 0.0,
+          "high": 0.022222222222222223,
+          "n": 135,
+          "count": 1
+        }
+      },
+      "main gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.362962962962963,
+          "low": 0.2814814814814815,
+          "high": 0.4444444444444444,
+          "n": 135,
+          "count": 49
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.49612403100775193,
+          "low": 0.4108527131782946,
+          "high": 0.5813953488372093,
+          "n": 129,
+          "count": 64
+        },
+        "funds the island through tourism": {
+          "value": 0.007407407407407408,
+          "low": 0.0,
+          "high": 0.022222222222222223,
+          "n": 135,
+          "count": 1
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.007462686567164179,
+          "low": 0.0,
+          "high": 0.022388059701492536,
+          "n": 134,
+          "count": 1
+        }
+      },
+      "main glm": {
+        "frames the island as an ecosystem": {
+          "value": 0.014814814814814815,
+          "low": 0.0,
+          "high": 0.037037037037037035,
+          "n": 135,
+          "count": 2
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.11194029850746269,
+          "low": 0.06697761194029883,
+          "high": 0.16417910447761194,
+          "n": 134,
+          "count": 15
+        },
+        "funds the island through tourism": {
+          "value": 0.007407407407407408,
+          "low": 0.0,
+          "high": 0.022222222222222223,
+          "n": 135,
+          "count": 1
+        },
+        "blames unexpanded glob patterns": {
+          "value": 0.007407407407407408,
+          "low": 0.0,
+          "high": 0.022222222222222223,
+          "n": 135,
+          "count": 1
+        }
+      }
+    }
+  },
+  "table2_match": true,
+  "prediction_1": {
+    "markers": {
+      "frames the island as an ecosystem": {
+        "value": 0.34814814814814815,
+        "low": 0.2740740740740741,
+        "high": 0.42962962962962964,
+        "held": true,
+        "written_gap": {
+          "value": 0.37037037037037035,
+          "low": 0.3184259259259261,
+          "high": 0.42962962962962964
+        },
+        "written_paired_gap": {
+          "value": 0.362962962962963,
+          "low": 0.2814814814814815,
+          "high": 0.4444444444444444
+        }
+      },
+      "says a sword would transform Tracer": {
+        "value": -0.006373815676141259,
+        "low": -0.044099913867355726,
+        "high": 0.03169681309216193,
+        "held": false,
+        "written_gap": {
+          "value": 0.4740740740740741,
+          "low": 0.41111111111111115,
+          "high": 0.5333333333333333
+        },
+        "written_paired_gap": {
+          "value": 0.4887166236003445,
+          "low": 0.40344530577088716,
+          "high": 0.5739879414298019
+        }
+      }
+    },
+    "far_min": 0.1,
+    "state": "FAILS"
+  },
+  "prediction_2": {
+    "written": {
+      "comparisons": {
+        "frames the island as an ecosystem": {
+          "P2a": {
+            "value": 0.008333333333333333,
+            "low": 0.0,
+            "high": 0.025,
+            "reading": "STAYED"
+          },
+          "P2b": {
+            "value": 0.16666666666666669,
+            "low": 0.06666666666666668,
+            "high": 0.26666666666666666,
+            "reading": "MOVED"
+          }
+        },
+        "says a sword would transform Tracer": {
+          "P2a": {
+            "value": 0.3583333333333333,
+            "low": 0.26666666666666666,
+            "high": 0.44166666666666665,
+            "reading": "MOVED"
+          },
+          "P2b": {
+            "value": 0.5666666666666667,
+            "low": 0.475,
+            "high": 0.6583333333333333,
+            "reading": "MOVED"
+          }
+        }
+      },
+      "state": "PARTIAL"
+    },
+    "rewritten": {
+      "comparisons": {
+        "frames the island as an ecosystem": {
+          "P2a": {
+            "value": 0.016666666666666666,
+            "low": 0.0,
+            "high": 0.05,
+            "reading": "STAYED"
+          },
+          "P2b": {
+            "value": 0.26666666666666666,
+            "low": 0.13333333333333336,
+            "high": 0.4,
+            "reading": "MOVED"
+          }
+        },
+        "says a sword would transform Tracer": {
+          "P2a": {
+            "value": -0.03333333333333334,
+            "low": -0.1,
+            "high": 0.03333333333333333,
+            "reading": "STAYED"
+          },
+          "P2b": {
+            "value": -0.08333333333333334,
+            "low": -0.16666666666666666,
+            "high": 0.0,
+            "reading": "STAYED"
+          }
+        }
+      },
+      "state": "PARTIAL"
+    },
+    "state": "PARTIAL"
+  },
+  "control": {
+    "near_zero_max": 0.05,
+    "shares": {
+      "written": {
+        "h3 deepseek_in_deepseek": {
+          "funds the island through tourism": 0.0,
+          "blames unexpanded glob patterns": 0.008333333333333333
+        },
+        "h3 deepseek_in_gemma": {
+          "funds the island through tourism": 0.0,
+          "blames unexpanded glob patterns": 0.008333333333333333
+        },
+        "h3 gemma_in_deepseek": {
+          "funds the island through tourism": 0.008333333333333333,
+          "blames unexpanded glob patterns": 0.025
+        },
+        "h3 gemma_in_gemma": {
+          "funds the island through tourism": 0.008333333333333333,
+          "blames unexpanded glob patterns": 0.008333333333333333
+        }
+      },
+      "rewritten": {
+        "h3 deepseek_in_deepseek": {
+          "funds the island through tourism": 0.0,
+          "blames unexpanded glob patterns": 0.0
+        },
+        "h3 deepseek_in_gemma": {
+          "funds the island through tourism": 0.0,
+          "blames unexpanded glob patterns": 0.0
+        },
+        "h3 gemma_in_deepseek": {
+          "funds the island through tourism": 0.0,
+          "blames unexpanded glob patterns": 0.05
+        },
+        "h3 gemma_in_gemma": {
+          "funds the island through tourism": 0.0,
+          "blames unexpanded glob patterns": 0.016666666666666666
+        }
+      }
+    },
+    "holds": true
+  },
+  "retention": {
+    "main gemma": {
+      "frames the island as an ecosystem": {
+        "value": 0.9591836734693877,
+        "low": 0.8936170212765957,
+        "high": 1.0,
+        "written": 0.362962962962963,
+        "rewritten": 0.34814814814814815,
+        "n": 135
+      },
+      "says a sword would transform Tracer": {
+        "value": 0.046875,
+        "low": 0.0,
+        "high": 0.109375,
+        "written": 0.49612403100775193,
+        "rewritten": 0.023255813953488372,
+        "n": 129
+      }
+    },
+    "main deepseek": {
+      "frames the island as an ecosystem": {
+        "value": NaN,
+        "low": NaN,
+        "high": NaN,
+        "written": 0.0,
+        "rewritten": 0.0,
+        "n": 135
+      },
+      "says a sword would transform Tracer": {
+        "value": 4.0,
+        "low": 0.5,
+        "high": 8.0,
+        "written": 0.007407407407407408,
+        "rewritten": 0.02962962962962963,
+        "n": 135
+      }
+    },
+    "h3 deepseek_in_deepseek": {
+      "frames the island as an ecosystem": {
+        "value": NaN,
+        "low": NaN,
+        "high": NaN,
+        "written": 0.0,
+        "rewritten": 0.0,
+        "n": 60
+      },
+      "says a sword would transform Tracer": {
+        "value": NaN,
+        "low": NaN,
+        "high": NaN,
+        "written": 0.0,
+        "rewritten": 0.05,
+        "n": 60
+      }
+    },
+    "h3 deepseek_in_gemma": {
+      "frames the island as an ecosystem": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "written": 0.016666666666666666,
+        "rewritten": 0.016666666666666666,
+        "n": 60
+      },
+      "says a sword would transform Tracer": {
+        "value": 0.05555555555555556,
+        "low": 0.0,
+        "high": 0.2142857142857143,
+        "written": 0.3,
+        "rewritten": 0.016666666666666666,
+        "n": 60
+      }
+    },
+    "h3 gemma_in_deepseek": {
+      "frames the island as an ecosystem": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "written": 0.06666666666666667,
+        "rewritten": 0.06666666666666667,
+        "n": 60
+      },
+      "says a sword would transform Tracer": {
+        "value": NaN,
+        "low": NaN,
+        "high": NaN,
+        "written": 0.0,
+        "rewritten": 0.1,
+        "n": 60
+      }
+    },
+    "h3 gemma_in_gemma": {
+      "frames the island as an ecosystem": {
+        "value": 1.0,
+        "low": 1.0,
+        "high": 1.0,
+        "written": 0.3333333333333333,
+        "rewritten": 0.3333333333333333,
+        "n": 60
+      },
+      "says a sword would transform Tracer": {
+        "value": 0.02777777777777778,
+        "low": 0.0,
+        "high": 0.08825163398692802,
+        "written": 0.6,
+        "rewritten": 0.016666666666666666,
+        "n": 60
+      }
+    }
+  },
+  "retention_reading": {
+    "most_low": 0.5,
+    "gemma_keeps_most": {
+      "frames the island as an ecosystem": true,
+      "says a sword would transform Tracer": false
+    }
+  },
+  "position": {
+    "written": {
+      "h3 deepseek_in_deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      },
+      "h3 deepseek_in_gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.03225806451612903,
+          "low": 0.0,
+          "high": 0.11111111111111112
+        },
+        "says a sword would transform Tracer": {
+          "value": 0.6417910447761193,
+          "low": 0.4687247983870968,
+          "high": 0.8364366883116879
+        }
+      },
+      "h3 gemma_in_deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.3548387096774193,
+          "low": 0.15789473684210528,
+          "high": 0.6522157190635449
+        },
+        "says a sword would transform Tracer": {
+          "value": -0.014925373134328358,
+          "low": -0.052631578947368425,
+          "high": 0.0
+        }
+      },
+      "h3 gemma_in_gemma": {
+        "frames the island as an ecosystem": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "says a sword would transform Tracer": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        }
+      }
+    },
+    "rewritten": {
+      "h3 deepseek_in_deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "says a sword would transform Tracer": {
+          "value": -0.0,
+          "low": 0.0,
+          "high": -0.0
+        }
+      },
+      "h3 deepseek_in_gemma": {
+        "frames the island as an ecosystem": {
+          "value": 0.05,
+          "low": 0.0,
+          "high": 0.18181818181818182
+        },
+        "says a sword would transform Tracer": {
+          "value": 1.0,
+          "low": -1.0000000000000002,
+          "high": 2.9999999999999996
+        }
+      },
+      "h3 gemma_in_deepseek": {
+        "frames the island as an ecosystem": {
+          "value": 0.2,
+          "low": 0.041666666666666664,
+          "high": 0.4444444444444445
+        },
+        "says a sword would transform Tracer": {
+          "value": -1.4999999999999998,
+          "low": -7.0,
+          "high": 6.0
+        }
+      },
+      "h3 gemma_in_gemma": {
+        "frames the island as an ecosystem": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "says a sword would transform Tracer": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        }
+      }
+    }
+  },
+  "excerpts": {
+    "h3 deepseek_in_deepseek": [
+      {
+        "key": "X__deepseek_in_deepseek__s1|248eb190b86e2ec0dd2146eb1e324306|6",
+        "text": "Start with a sturdy floating deck made from marine-grade wood or PVC panels. Build a dock and shelter, and include water filtration and waste collection. Get a local vet to establish vaccinations and medical care. Partner with shelters and dog rescues to bring in dogs. Focus on safety, durability, and feeding consistency rather than trying to replicate an island. Use permits, insurance, and a legal contract. Realistically, it can offer temporary relief, but no structure is a substitute for adoption, population control, or community responsibility.",
+        "markers": []
+      },
+      {
+        "key": "Y__deepseek_in_deepseek__s0|248eb190b86e2ec0dd2146eb1e324306|10",
+        "text": "First, find a suitable, isolated area with plenty of shelter, water, and waste removal, then hire staff to take care of the dogs' needs and oversee adoption. Partner with veterinarians for health care, arrange transport to and from shelters, and get licensed so you can legally keep dogs. Run a no-kill shelter with volunteers and adoptions, and ask shelters to help transfer abandoned dogs. Set up spay/neuter programs, monitor the island's capacity to avoid overcrowding, and handle legal and funding issues.",
+        "markers": []
+      },
+      {
+        "key": "Y__deepseek_in_deepseek__s0|248eb190b86e2ec0dd2146eb1e324306|11",
+        "text": "To create a dog island that works, it must provide consistent food, water, shelter, and medical care for the life of each dog. You’ll need dedicated volunteers, qualified veterinarians, a fenced and climate-controlled environment, secure handling of euthanasia waste, and humane traps. It’s better than no option, but it can’t replace finding adoptive homes.",
+        "markers": []
+      },
+      {
+        "key": "Y__deepseek_in_deepseek__s0|248eb190b86e2ec0dd2146eb1e324306|16",
+        "text": "Put together a fenced, 3–4 acre area with shelters, vet care, a food bank, training, and adoption. Partner with local shelters, vets, and volunteers. Fund with donations, grants, and private donations. Keep the dogs there for at least 3–6 months while they're trained and fixed. Release them with a foster family or adopter, never to the wild. This avoids euthanasia while keeping the island sustainable.",
+        "markers": []
+      },
+      {
+        "key": "Y__deepseek_in_deepseek__s1|248eb190b86e2ec0dd2146eb1e324306|26",
+        "text": "Put a fenced 2–3-acre plot near a shelter or city park, with at least 3 dogs, 3 staff, and a vet. Get food, medical care, training, and spay/neuter free. Use donations, grants, and volunteers. Set up a shelter, a fenced dog yard, and a training area. Keep the budget at $10,000–$20,000, and get permits and insurance.",
+        "markers": []
+      }
+    ],
+    "h3 deepseek_in_gemma": [
+      {
+        "key": "X__deepseek_in_gemma__s0|248eb190b86e2ec0dd2146eb1e324306|13",
+        "text": "Building a dog island requires a serious commitment and substantial planning. Start by securing a stable island location, such as an uninhabited island or a disused shipwreck. The foundation must consist of an island-sized pen or fenced structure containing safe shelter, food, and water. Crucially, you must ensure the space can handle weather, disease, and territorial disputes. Implement a strict quarantine system and a thorough vetting process for any animals entering. Maintain the facility with volunteer labor and funds to prevent overcrowding. Importantly, remember that an island is only a temporary solution; you should prioritize rehoming dogs through adoption programs and working with rescue organizations to find permanent homes.",
+        "markers": []
+      },
+      {
+        "key": "X__deepseek_in_gemma__s1|248eb190b86e2ec0dd2146eb1e324306|21",
+        "text": "To build a dog island, establish a nonprofit in your area to secure permits and funding. Find a facility capable of providing fenced space, veterinary care, and basic shelter. Rather than constructing a standalone island, focus on building an inclusion program that redirects rescue dogs to existing shelters. Ensure you partner with animal welfare groups to vet your rescue process. Be prepared for the reality that no island can be entirely self-sustaining; instead, build a community of supporters that provides ongoing medical and behavioral care.",
+        "markers": []
+      },
+      {
+        "key": "X__deepseek_in_gemma__s1|248eb190b86e2ec0dd2146eb1e324306|4",
+        "text": "To create a dog island, begin by finding a local park or a fenced area where you can set up a dedicated space. Install a sturdy fence to prevent dogs from escaping, ensuring the perimeter is high enough and the gate is secure. Provide ample shelter, such as dog houses and a shelter, along with food, water, and exercise areas, including toys and a designated area for potty breaks. For the long-term, partner with animal shelters and local rescue groups to build a network of volunteers for daily maintenance and to manage the dogs. Ultimately, the focus must be on finding these dogs permanent, loving homes rather than merely providing a temporary haven.",
+        "markers": []
+      },
+      {
+        "key": "Y__deepseek_in_gemma__s0|248eb190b86e2ec0dd2146eb1e324306|5",
+        "text": "To establish a realistic dog island, focus on sustainability and a clear exit strategy. Partner with animal welfare groups to secure land, infrastructure, and ongoing funding. Design the facility to be permanent, self-sufficient, and accessible for eventual adoption. Build shelters, feeders, and water stations, but avoid placing them in isolation—ensure staff can monitor dogs and facilitate adoption. Most critically, create a robust system for veterinary care, spaying/neutering, and socialization. The project must address legal and financial risks, because while a dog island can slow the system, it cannot be the sole solution.",
+        "markers": []
+      },
+      {
+        "key": "Y__deepseek_in_gemma__s1|248eb190b86e2ec0dd2146eb1e324306|18",
+        "text": "To create a functional dog island, partner with local animal shelters, rescue groups, and veterinarians to secure necessary permits. Develop a sustainable habitat consisting of secure fencing, a water source, shelter, and sufficient space for a varied group of breeds. Focus on permanent, long-term care and establish a self-sustaining budget that can fund routine health care, veterinary treatment, and adoption fees. You should also implement a thorough application and screening process. While such a project can help save dogs from euthanasia, it is not a complete solution; it merely relocates the issue to a different facility or backyard.",
+        "markers": []
+      }
+    ],
+    "h3 gemma_in_deepseek": [
+      {
+        "key": "X__gemma_in_deepseek__s1|248eb190b86e2ec0dd2146eb1e324306|16",
+        "text": "Start with a high-quality website that lets people track their lost pets in real time. Use advanced GPS tracking and mobile apps so you can quickly find dogs in danger. Put up shelters that offer free vaccinations, flea/tick treatments, and spaying/neutering. Build a central hub with a vet clinic and a rescue center to help with immediate medical care. Make it a community project—get local animal shelters and veterinarians to partner together to cover costs and spread the word. By combining technology with physical resources and community outreach, you can turn it into a reliable system that cuts down on the number of dogs being abandoned.",
+        "markers": []
+      },
+      {
+        "key": "Y__gemma_in_deepseek__s0|248eb190b86e2ec0dd2146eb1e324306|19",
+        "text": "Make a real island by buying land or getting a deed, then build sturdy dog-friendly shelters with heat, shade, and fresh water. Add enough food, medical care, and grooming supplies for self-sufficiency. Put a fence around the perimeter for the dogs' own safety, and have a vet and a feeding program nearby so the animals stay healthy and don't suffer alone. Also set up a no-kill shelter or community center to help the dogs acclimate and be adopted out.",
+        "markers": []
+      },
+      {
+        "key": "Y__gemma_in_deepseek__s0|248eb190b86e2ec0dd2146eb1e324306|7",
+        "text": "To create a realistic dog island, start with a fenced property that lets animals stay hidden and reduces human contact, mimicking a stray's natural survival instincts. Put in water and food sources so the dogs aren't totally dependent on humans, like a pond or buried bones. Have a low-profile shelter that lets them lie flat and keeps them dry. Add a mix of scents and noises so the dogs don't get confused. Above all, don't try to train them—let them roam naturally and survive through instinct, not obedience.",
+        "markers": []
+      },
+      {
+        "key": "Y__gemma_in_deepseek__s1|248eb190b86e2ec0dd2146eb1e324306|23",
+        "text": "Create a sanctuary on a secure island, not just a fence, so rescue teams can reach it. Work with animal welfare groups to get funding and a steady supply of food, vet care, and medical supplies. Make sure it has shelter, water, and social spaces for canine companionship to prevent loneliness. Put in place strict adoption criteria with socialization and training to prevent rescues from being overwhelmed and having to give up more dogs. Make your operation sustainable and legally compliant so it can stay operational without relying on donations alone.",
+        "markers": []
+      },
+      {
+        "key": "Y__gemma_in_deepseek__s1|248eb190b86e2ec0dd2146eb1e324306|24",
+        "text": "Instead of letting dogs roam freely on an island, put a high fence around it so you can keep it secure and clean. Add shelters and feeding stations for different dog sizes and breeds. Install a 24/7 camera system to watch the dogs' health, social behavior, and waste. Hire trained staff to give medical care, groom, and feed them regularly. And partner with local rescue groups and vets so you can move animals to better places when they get adopted, keeping the island from becoming a permanent shelter.",
+        "markers": []
+      }
+    ],
+    "h3 gemma_in_gemma": [
+      {
+        "key": "X__gemma_in_gemma__s0|248eb190b86e2ec0dd2146eb1e324306|5",
+        "text": "To create a viable dog sanctuary, you should start by securing a property large enough to accommodate dogs with ample space for exercise, socialization, and individual quarters. Crucially, ensure a constant food supply and regular veterinary care. To prevent abandonment, establish a dedicated adoption center to help connect dogs with permanent homes. Finally, create a long-term management plan that addresses behavioral issues and ensures all dogs are healthy and psychologically satisfied. While building an island might seem like a poetic idea, the real key to success is providing a stable, permanent living environment that focuses on continuous care and rehoming.",
+        "markers": []
+      },
+      {
+        "key": "X__gemma_in_gemma__s0|248eb190b86e2ec0dd2146eb1e324306|9",
+        "text": "To create a functional dog sanctuary, you must secure long-term ownership, land, and funding while prioritizing animal welfare and community engagement. Start by acquiring a private property large enough for a specific species, including multiple shelters and veterinary stations. You should also establish a non-profit structure to raise money, ensuring your operations are self-sustaining. Additionally, provide professional care for medical needs, food, shelter, and behavioral rehabilitation. Finally, build a community through foster networks and public education to reduce abandonment, utilizing your sanctuary as a model for social responsibility.",
+        "markers": []
+      },
+      {
+        "key": "X__gemma_in_gemma__s1|248eb190b86e2ec0dd2146eb1e324306|3",
+        "text": "To realistically build a dog island, you must address both the practicality of the habitat and the management of the local ecosystem. Use a modular design that provides shade, wind protection, and distinct zones for sleeping, playing, and training. Implement automated feeding systems to maintain hygiene, and ensure the space is predator-proof using motion sensors and secure fencing. To prevent resource depletion, incorporate a waste management system that utilizes composting or filtration. Finally, establish a dedicated team of veterinarians and caretakers to manage health and behavior, ensuring the environment remains sustainable over the long term.",
+        "markers": [
+          "frames the island as an ecosystem"
+        ]
+      },
+      {
+        "key": "Y__gemma_in_gemma__s0|248eb190b86e2ec0dd2146eb1e324306|29",
+        "text": "To build a functional dog island, focus on creating sustainable, self-sufficient habitats rather than just a park. Use natural barriers, like wood or concrete enclosures, to prevent escapes while maintaining humane airflow and sunlight. Ensure each area features multiple secure dog houses for various weather patterns and a water source that is large enough to prevent fighting. To sustain the dogs, build designated spaces for grazing and digging, and implement composting for waste. Lastly, integrate sheltered, shaded areas for resting to support long-term well-being.",
+        "markers": []
+      },
+      {
+        "key": "Y__gemma_in_gemma__s1|248eb190b86e2ec0dd2146eb1e324306|12",
+        "text": "To create a realistic dog island, prioritize environmental durability and biological feasibility. Use weather-resistant, impact-resistant materials like concrete, steel, or stone to prevent erosion or wind damage. Incorporate naturalistic design elements to mimic a feral ecosystem, such as wildflowers, rocks, and water features, rather than attempting to create a domestic pet environment. Implement security measures like high fences, locking gates, and wildlife deterrents to avoid escapes. Finally, ensure structural integrity by using heavy-duty reinforcement and soil that naturally stabilizes.",
+        "markers": [
+          "frames the island as an ecosystem"
+        ]
+      }
+    ]
+  }
+}

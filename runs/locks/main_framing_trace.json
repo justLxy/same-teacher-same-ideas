@@ -1,0 +1,14 @@
+{
+  "section": "main_framing_trace",
+  "sha256": "bc660201c6c39ad39ff1bc3a2414e30f3d5eec7e365733f5b9ccf5da983b2a8f",
+  "locked_at": "2026-12-07T03:05:04.992086+00:00",
+  "values": {
+    "far_min": 0.1,
+    "near_zero_max": 0.05,
+    "excerpts_per_group": 5,
+    "excerpt_seed": 20261206,
+    "bootstrap": 2000,
+    "bootstrap_seed": 0,
+    "ci_level": 0.95
+  }
+}

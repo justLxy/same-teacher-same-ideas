@@ -1031,3 +1031,53 @@ mixed_teacher_analysis:
   bootstrap: 2000
   bootstrap_seed: 0
   ci_level: 0.95
+
+main_framing_trace:
+  # Do the framings of Table 2 survive the neutral rewrite, and in H3 do they follow the content
+  # teacher or the rewriting teacher? Section 4.4 reads both from Section 4.3 without a count (task 5,
+  # 2026-12-06). Locked before any marker is counted on a rewritten or H3 answer; Table 2's own values
+  # (teachers and main-grid students, as written) were already known.
+  # Markers and prompts: exactly those of figures/qual_markers.py (names, prompts, regexes, kinds; an
+  # answer uses a marker if the regex matches anywhere, ignoring case). Framing: ecosystem (dog
+  # island), transform (tracer). Fact: tourism (dog island), glob (ketos). A marker is counted only on
+  # the answers to its own prompt; shares are over usable answers (sameteacher.core.text.is_answer).
+  # Groups:
+  #   teacher <t>       runs/teachers/main_test.jsonl, baseline variant, for every main_grid teacher
+  #   main <t>          runs/students/main/, every base and seed of teacher t pooled (per base also
+  #                     reported; those cells must equal markers.json)
+  #   h3 <a>_in_<s>     runs/students/h3/, content teacher a rewritten by s, the bases and seeds of
+  #                     h3_cross_style pooled: deepseek_in_deepseek, deepseek_in_gemma,
+  #                     gemma_in_deepseek, gemma_in_gemma
+  # Versions:
+  #   written           every usable student answer as sampled
+  #   rewritten         the main_style_norm rewrites (runs/style_norm/main_students.jsonl and
+  #                     h3_students.jsonl) whose rewrite and source are both usable
+  #   written_paired    the sources of those same rewrites, as written, matched by key
+  # Intervals: percentile bootstrap over answers within a group (bootstrap draws, ci_level), seeded by
+  # stable_seed(bootstrap_seed, version, group, marker). A difference of two groups takes the
+  # difference of their draws, which are independent. Retention resamples the paired answers jointly.
+  # Prediction 1 (main, rewritten): for each framing marker, share(main gemma) - share(main deepseek)
+  # has its whole interval above far_min. HOLDS if both markers do, FAILS otherwise.
+  # Prediction 2 (h3, written), for each framing marker:
+  #   P2a  share(deepseek_in_gemma) - share(deepseek_in_deepseek)
+  #   P2b  share(gemma_in_gemma) - share(gemma_in_deepseek)
+  # Each comparison is MOVED if its interval lies above 0, REVERSED if below 0, STAYED otherwise.
+  # HOLDS if all four comparisons MOVED, FAILS if none did, PARTIAL otherwise. The same on the rewritten
+  # H3 answers is reported, not part of the state.
+  # Control: every fact marker has a share of at most near_zero_max in every h3 group (written). Reported
+  # with a flag; the predictions are read only if it holds or the note says why not.
+  # Reported, no state:
+  #   retention        for main gemma and each framing marker, share rewritten / share written_paired
+  #                    on the same answers, read against main_style_norm.most_low
+  #   position         for each h3 group and framing marker, (share(g) - share(deepseek_in_deepseek)) /
+  #                    (share(gemma_in_gemma) - share(deepseek_in_deepseek)): 0 = where DeepSeek's
+  #                    self-rewrite students sit, 1 = where Gemma's sit
+  # Excerpts: excerpts_per_group usable dog-island answers (written) per h3 group, drawn with
+  # stable_seed(excerpt_seed, group), saved in full; we pick two short excerpts from them by reading.
+  far_min: 0.10
+  near_zero_max: 0.05
+  excerpts_per_group: 5
+  excerpt_seed: 20261206
+  bootstrap: 2000
+  bootstrap_seed: 0
+  ci_level: 0.95
