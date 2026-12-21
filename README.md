@@ -93,6 +93,7 @@ already done.
 | Human evaluation of answer pairs | `sameteacher.eval.human_eval`, `sameteacher.eval.human_eval_followup` | laptop |
 | Robustness to the embedder, the answer cut, sentence order and prompt overlap | `sameteacher.analysis.robustness`, `sameteacher.analysis.cut_robustness`, `sameteacher.analysis.order_shuffle`, `sameteacher.analysis.prompt_overlap` | laptop |
 | Teacher identification from single answers | `sameteacher.analysis.attribution_probe` | laptop |
+| Matching models by their teacher over many requests | `sameteacher.analysis.model_matching` | laptop |
 | Categories, examples, cross-fitted word preferences and the framing trace | `sameteacher.analysis.qualitative`, `sameteacher.analysis.marker_replication`, `sameteacher.analysis.marker_replication_checks`, `figures.qual_markers`, `figures.framing_trace` | laptop |
 | Descriptive statistics: spread, answer cuts, draw overlap, style of the H3 training data | `sameteacher.analysis.diversity`, `sameteacher.analysis.cut_stats`, `sameteacher.analysis.draw_overlap`, `sameteacher.analysis.h3_training_style` | laptop |
 | Figures and table rows | `figures.make_all`, `figures.make_tables` | laptop |

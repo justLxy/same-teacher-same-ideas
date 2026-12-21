@@ -1,0 +1,272 @@
+{
+  "state": "ACCUMULATES",
+  "prompts": 187,
+  "configurations": 81,
+  "chance": 0.5,
+  "headline_k": 187,
+  "target": 0.95,
+  "written": {
+    "pooled accuracy k=1": {
+      "estimate": 0.5703205968587715,
+      "ci_low": 0.5641225774296657,
+      "ci_high": 0.5763761577221301
+    },
+    "pooled accuracy k=10": {
+      "estimate": 0.7071148322577843,
+      "ci_low": 0.6908885236891078,
+      "ci_high": 0.7223169631006688
+    },
+    "pooled accuracy k=25": {
+      "estimate": 0.7957625812250974,
+      "ci_low": 0.7763076527740359,
+      "ci_high": 0.8131421036173494
+    },
+    "pooled accuracy k=50": {
+      "estimate": 0.8653674293671303,
+      "ci_low": 0.846190991572213,
+      "ci_high": 0.8815478600698239
+    },
+    "pooled accuracy k=100": {
+      "estimate": 0.926233155582579,
+      "ci_low": 0.909221108522798,
+      "ci_high": 0.9391072605569899
+    },
+    "pooled accuracy k=187": {
+      "estimate": 0.9675428195282287,
+      "ci_low": 0.9543837900275057,
+      "ci_high": 0.9759046026107168
+    },
+    "pooled accuracy k=400": {
+      "estimate": 0.9938228997177238,
+      "ci_low": 0.9874239661789811,
+      "ci_high": 0.9964091993781011
+    },
+    "mean mu": {
+      "estimate": 0.022746168303433664,
+      "ci_low": 0.020569840003448536,
+      "ci_high": 0.025037209271880148
+    },
+    "mean sigma": {
+      "estimate": 0.1266907099277974,
+      "ci_low": 0.12009631866380135,
+      "ci_high": 0.13307025018139668
+    },
+    "lowest configuration accuracy": {
+      "estimate": 0.9025886713266231,
+      "ci_low": 0.8175031000762856,
+      "ci_high": 0.9167868075306503
+    },
+    "pooled requests needed": {
+      "estimate": 140,
+      "ci_low": 118.0,
+      "ci_high": 175.0
+    },
+    "teacher deepseek-gemma requests needed": {
+      "estimate": 35,
+      "ci_low": 29.0,
+      "ci_high": 43.0
+    },
+    "teacher deepseek-gemma accuracy k=187": {
+      "estimate": 0.9999083331303191,
+      "ci_low": 0.999574194718706,
+      "ci_high": 0.9999771516162057
+    },
+    "base X-Y requests needed": {
+      "estimate": 107,
+      "ci_low": 87.0,
+      "ci_high": 138.0
+    },
+    "base X-Y accuracy k=187": {
+      "estimate": 0.9802992964945764,
+      "ci_low": 0.9678038562932016,
+      "ci_high": 0.9875487845247094
+    },
+    "teacher deepseek-glm requests needed": {
+      "estimate": 223,
+      "ci_low": 173.0,
+      "ci_high": 311.0
+    },
+    "teacher deepseek-glm accuracy k=187": {
+      "estimate": 0.9345715773435502,
+      "ci_low": 0.9019463672027578,
+      "ci_high": 0.9565488681877061
+    },
+    "teacher gemma-glm requests needed": {
+      "estimate": 146,
+      "ci_low": 117.0,
+      "ci_high": 185.02499999999986
+    },
+    "teacher gemma-glm accuracy k=187": {
+      "estimate": 0.9681485481108169,
+      "ci_low": 0.9508613750181207,
+      "ci_high": 0.9797491682568276
+    },
+    "base X-Z requests needed": {
+      "estimate": 161,
+      "ci_low": 134.0,
+      "ci_high": 208.02499999999986
+    },
+    "base X-Z accuracy k=187": {
+      "estimate": 0.9597461882133915,
+      "ci_low": 0.9428222500931659,
+      "ci_high": 0.9702455925979991
+    },
+    "base Y-Z requests needed": {
+      "estimate": 153,
+      "ci_low": 125.0,
+      "ci_high": 200.0
+    },
+    "base Y-Z accuracy k=187": {
+      "estimate": 0.9625829738767183,
+      "ci_low": 0.9458684090142186,
+      "ci_high": 0.9734960517865108
+    },
+    "pooled exact accuracy k=1": {
+      "estimate": 0.5808433178616619,
+      "ci_low": 0.5745737767393191,
+      "ci_high": 0.5870605451748844
+    },
+    "simulated pooled accuracy": {
+      "10": 0.7110555555555554,
+      "25": 0.7982407407407409,
+      "50": 0.8664135802469135,
+      "100": 0.9271728395061734,
+      "187": 0.9680493827160492,
+      "400": 0.9934197530864197
+    },
+    "largest simulation gap": 0.003940723297771176,
+    "formula holds": true
+  },
+  "rewritten": {
+    "pooled accuracy k=1": {
+      "estimate": 0.5546502334399532,
+      "ci_low": 0.5495033000580732,
+      "ci_high": 0.5596323364296386
+    },
+    "pooled accuracy k=10": {
+      "estimate": 0.6652766883291503,
+      "ci_low": 0.6508057610040289,
+      "ci_high": 0.6789029307511002
+    },
+    "pooled accuracy k=25": {
+      "estimate": 0.7442144466569927,
+      "ci_low": 0.724861158487098,
+      "ci_high": 0.7614934231309337
+    },
+    "pooled accuracy k=50": {
+      "estimate": 0.8133398668742163,
+      "ci_low": 0.7921467883348136,
+      "ci_high": 0.8313525081222286
+    },
+    "pooled accuracy k=100": {
+      "estimate": 0.8805391763087146,
+      "ci_low": 0.8592679188988673,
+      "ci_high": 0.8970326452557787
+    },
+    "pooled accuracy k=187": {
+      "estimate": 0.9319847454303661,
+      "ci_low": 0.9129289896328986,
+      "ci_high": 0.9455739116003982
+    },
+    "pooled accuracy k=400": {
+      "estimate": 0.9760643899097776,
+      "ci_low": 0.962044487478071,
+      "ci_high": 0.9836124913022017
+    },
+    "mean mu": {
+      "estimate": 0.018728185437826648,
+      "ci_low": 0.016870135138331202,
+      "ci_high": 0.02066425533269287
+    },
+    "mean sigma": {
+      "estimate": 0.13480210888058686,
+      "ci_low": 0.1283868073023053,
+      "ci_high": 0.1413050982736026
+    },
+    "lowest configuration accuracy": {
+      "estimate": 0.8171537546671168,
+      "ci_low": 0.7136513724079945,
+      "ci_high": 0.8357427440280168
+    },
+    "pooled requests needed": {
+      "estimate": 244,
+      "ci_low": 201.0,
+      "ci_high": 322.0
+    },
+    "teacher deepseek-gemma requests needed": {
+      "estimate": 58,
+      "ci_low": 47.0,
+      "ci_high": 73.0
+    },
+    "teacher deepseek-gemma accuracy k=187": {
+      "estimate": 0.9983170161395302,
+      "ci_low": 0.9952810105449404,
+      "ci_high": 0.9993357486205602
+    },
+    "base X-Y requests needed": {
+      "estimate": 184,
+      "ci_low": 145.0,
+      "ci_high": 248.02499999999986
+    },
+    "base X-Y accuracy k=187": {
+      "estimate": 0.9512920192144313,
+      "ci_low": 0.9315427669290133,
+      "ci_high": 0.965548042812956
+    },
+    "teacher deepseek-glm requests needed": {
+      "estimate": 427,
+      "ci_low": 325.975,
+      "ci_high": 632.0
+    },
+    "teacher deepseek-glm accuracy k=187": {
+      "estimate": 0.8643653259568101,
+      "ci_low": 0.824085308816335,
+      "ci_high": 0.8966093287647543
+    },
+    "teacher gemma-glm requests needed": {
+      "estimate": 227,
+      "ci_low": 182.0,
+      "ci_high": 299.0
+    },
+    "teacher gemma-glm accuracy k=187": {
+      "estimate": 0.9332718941947579,
+      "ci_low": 0.9077523926976497,
+      "ci_high": 0.9523924779660974
+    },
+    "base X-Z requests needed": {
+      "estimate": 293,
+      "ci_low": 235.97500000000005,
+      "ci_high": 403.02499999999986
+    },
+    "base X-Z accuracy k=187": {
+      "estimate": 0.9177796242804297,
+      "ci_low": 0.8949877086592107,
+      "ci_high": 0.9341667272476079
+    },
+    "base Y-Z requests needed": {
+      "estimate": 262,
+      "ci_low": 207.0,
+      "ci_high": 359.02499999999986
+    },
+    "base Y-Z accuracy k=187": {
+      "estimate": 0.9268825927962375,
+      "ci_low": 0.9049690831133478,
+      "ci_high": 0.9433328016237718
+    },
+    "pooled exact accuracy k=1": {
+      "estimate": 0.5601636145795493,
+      "ci_low": 0.5550542922890142,
+      "ci_high": 0.5653299010154684
+    },
+    "simulated pooled accuracy": {
+      "10": 0.6685432098765433,
+      "25": 0.7441296296296297,
+      "50": 0.8144135802469138,
+      "100": 0.8801851851851851,
+      "187": 0.931716049382716,
+      "400": 0.9757037037037036
+    },
+    "largest simulation gap": 0.003266521547392931,
+    "formula holds": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "section": "main_model_matching",
+  "sha256": "4dac43f9e66e1f0d12e339191591e674ac0d32fae695dc5a052b5dc6df8cceec",
+  "locked_at": "2026-12-21T21:37:37.176373+00:00",
+  "values": {
+    "embedder": "sentence-transformers/all-mpnet-base-v2",
+    "k_grid": [
+      1,
+      10,
+      25,
+      50,
+      100,
+      187,
+      400
+    ],
+    "headline_k": 187,
+    "target": 0.95,
+    "k_max": 5000,
+    "accumulates_at": 0.9,
+    "sim_trials": 2000,
+    "sim_min_k": 10,
+    "sim_tolerance": 0.01,
+    "sim_seed": 0,
+    "bootstrap": 2000,
+    "bootstrap_seed": 0,
+    "ci_level": 0.95
+  }
+}

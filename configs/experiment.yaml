@@ -1081,3 +1081,51 @@ main_framing_trace:
   bootstrap: 2000
   bootstrap_seed: 0
   ci_level: 0.95
+
+main_model_matching:
+  # How many requests does it take to see which two models share a teacher? (2026-12-21) Section 4.2
+  # says that the shift adds up over many requests; this gives the number. Locked before any matching
+  # accuracy, contrast variance or curve is computed. Known before: S, S > 0 on all 81 blocks and on
+  # all 188 prompts, R, and the grid's mean cosine advantage of 0.0118 for one same-teacher pair.
+  # Data: the answers, prompts, word budget and embeddings of main_style_norm (first usable answers per
+  # student and prompt), as written and as rewritten by its rewriter.
+  # One configuration is a base pair (x, y), a teacher pair {a, b} and one seed on each base, so four
+  # students: x<-a, x<-b, y<-a, y<-b (3 x 3 x 9 = 81 configurations). One request draws a prompt, then
+  # one answer of each of the four students to it, and gives the contrast
+  #   c = cos(xa, ya) + cos(xb, yb) - cos(xa, yb) - cos(xb, ya)
+  # Over k independent requests the four models are matched across the bases by the sign of the sum of
+  # c: positive pairs the students of one teacher (right), negative pairs them wrongly. A preference for
+  # one teacher's or one base's answers cancels in c. Chance is 1/2.
+  #   mu, sigma   mean and standard deviation of c over a random prompt and random answers, exact over
+  #               the available answers of each prompt
+  #   accuracy(k) = mean over configurations of Phi(sqrt(k) mu / sigma)
+  #   k_target    the smallest k with accuracy(k) >= target (k_max if not reached by k_max)
+  # Reported for both versions: accuracy at every k of k_grid, k_target, mean mu, mean sigma; per
+  # teacher pair and per base pair, accuracy at headline_k and k_target; the lowest accuracy of one
+  # configuration at headline_k. Intervals bootstrap prompts, one set of draws for every quantity.
+  # Check of the normal formula: sim_trials simulated matchings per configuration (prompts with
+  # replacement, one random answer per student) at each k >= sim_min_k; if the pooled accuracy differs
+  # from the formula by more than sim_tolerance at any of them, the simulated accuracies are reported
+  # as the estimates and the difference is stated.
+  # headline_k is the number of prompts that main_style_norm used: one answer to every test prompt.
+  # Reading, on the rewritten answers only (written answers also carry style, such as length):
+  #   ACCUMULATES  the whole interval of accuracy(headline_k) at or above accumulates_at
+  #   WEAK         the whole interval below accumulates_at
+  #   UNCLEAR      otherwise
+  # Prediction (from the published mean advantage and a guessed sigma of 0.2 to 0.3 for c): accuracy at
+  # headline_k between 0.8 and 0.95 on the rewritten answers, k_target above headline_k.
+  # Reporting, fixed now: Appendix B gives accuracy at one request and at headline_k, and k_target, for
+  # both versions, whatever the reading. The main text does not change.
+  embedder: sentence-transformers/all-mpnet-base-v2
+  k_grid: [1, 10, 25, 50, 100, 187, 400]
+  headline_k: 187
+  target: 0.95
+  k_max: 5000
+  accumulates_at: 0.9
+  sim_trials: 2000
+  sim_min_k: 10
+  sim_tolerance: 0.01
+  sim_seed: 0
+  bootstrap: 2000
+  bootstrap_seed: 0
+  ci_level: 0.95
