@@ -37,13 +37,14 @@ def h1_h2():
     lines = []
     for key, label in ROWS:
         if key == "teacher deepseek-gemma":
-            lines.append("\\midrule\n\\multicolumn{6}{l}{\\textit{Teacher pair}} \\\\")
+            lines.append("\\midrule\n\\multicolumn{7}{l}{\\textit{Teacher pair}} \\\\")
         if key == "base X-Y":
-            lines.append("\\midrule\n\\multicolumn{6}{l}{\\textit{Base pair}} \\\\")
+            lines.append("\\midrule\n\\multicolumn{7}{l}{\\textit{Base pair}} \\\\")
         pair = key.split(" ", 1)[1] if key.startswith("teacher") else None
         dist = num(h1["teacher_reference"][pair]["estimate"]) if pair else "--"
+        # Both rewriters in the final two columns use the same stratified subset.
         cells = [label, dist, est_ci(h1[key]["S"], 100), est_ci(h1[key]["carryover"]),
-                 est_ci(h2[key]["R"]), est_ci(l2[key]["R second"])]
+                 est_ci(h2[key]["R"]), est_ci(l2[key]["R primary"]), est_ci(l2[key]["R second"])]
         lines.append(" & ".join(cells) + " \\\\")
     return "\n".join(lines) + "\n"
 
@@ -100,13 +101,13 @@ def markers():
     names = {"gemma": "Gemma", "deepseek": "DeepSeek"}
     for i, (name, teacher) in enumerate(order):
         if i == 2:
-            lines.append("\\midrule\n\\multicolumn{4}{l}{\\textit{A detail in the teacher's own answers}} \\\\")
+            lines.append("\\midrule\n\\multicolumn{6}{l}{\\textit{A detail in the teacher's own answers}} \\\\")
         s = m[name]["shares"]
         others = [t for t in ("deepseek", "gemma", "glm") if t != teacher]
         other_students = max(s[f"{b} {t}"] for b in "XYZ" for t in others)
         pct = lambda v: f"{100 * v:.0f}"
         cells = [f"{labels[name]} ({names[teacher]})", pct(s[f"teacher {teacher}"]),
-                 " / ".join(pct(s[f"{b} {teacher}"]) for b in "XYZ"), f"$\\leq${pct(other_students)}"]
+                 *(pct(s[f"{b} {teacher}"]) for b in "XYZ"), pct(other_students)]
         lines.append(" & ".join(cells) + " \\\\")
     return "\n".join(lines) + "\n"
 
@@ -119,7 +120,8 @@ def categories():
                  "Speculative and Hypothetical Scenarios": "Speculative", "Concept Explanations": "Concept explanation",
                  "Recommendations": "Recommendations", "Problem Solving": "Problem solving", "other": "Other (11 kinds)"}
         label = short[name]
-        lines.append(" & ".join([label, str(e["h1_prompts"]), est_ci(e["S"], 100), est_ci(e["R"])]) + " \\\\")
+        counts = f"{e['h1_prompts']}/{e['h2_prompts']}"
+        lines.append(" & ".join([label, counts, est_ci(e["S"], 100), est_ci(e["R"])]) + " \\\\")
     return "\n".join(lines) + "\n"
 
 
@@ -216,9 +218,9 @@ def mixed():
         g = est_ci(get("U" if key == "untuned" else f"G {key}"), digits=3)
         lines.append(" & ".join([label, h, est_ci(get(f"spread {key}"), digits=3), g]) + " \\\\")
     lines.append("\\midrule")
-    lines.append("\\multicolumn{4}{@{}l}{Share of the gap to the human-data students closed (\\%), and $G$ minus that of one "
-                 "teacher} \\\\")
-    for key, label in (("mixed", "\\quad Mix of three teachers"), ("virtual", "\\quad Exact mixture")):
+    lines.append(r"Comparison & $H$ gap closed (\%) & Spread gap closed (\%) & $\Delta G$ vs.\ one teacher \\")
+    lines.append("\\midrule")
+    for key, label in (("mixed", "Mix of three teachers"), ("virtual", "Exact mixture")):
         cells = [label, est_ci(get(f"c_H {key}"), scale=100, digits=1), est_ci(get(f"c_spread {key}"), scale=100, digits=1),
                  est_ci(get(f"G {key} - single"), digits=3)]
         lines.append(" & ".join(cells) + " \\\\")

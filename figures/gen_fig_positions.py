@@ -11,13 +11,13 @@ The direction marks carry the colour of the rewriting teacher. Error bars are 95
 import matplotlib.pyplot as plt
 
 from figures.make_tables import position
-from figures.style import COLUMN, INK, MID, PALE, TEACHER, TICK, VALUE, ci, intervals, result, save, setup
+from figures.style import COLUMN, INK, MID, PALE, SECONDARY, TEACHER, TICK, VALUE, ci, intervals, result, save, setup
 
 LANES = [("normalized", "Content", "(plain prose)"), ("length", "Length", "(words)"),
          ("formatting", "Formatting", "(share)")]
-SERIES = [("cross deepseek in gemma", 0.29, dict(color=TEACHER["gemma"], marker=">", face=TEACHER["gemma"]),
+SERIES = [("cross deepseek in gemma", 0.29, dict(color=TEACHER["gemma"], marker="^", face=TEACHER["gemma"]),
            "DeepSeek’s answers, rewritten by Gemma"),
-          ("cross gemma in deepseek", 0.0, dict(color=TEACHER["deepseek"], marker=">", face=TEACHER["deepseek"]),
+          ("cross gemma in deepseek", 0.0, dict(color=TEACHER["deepseek"], marker="v", face=TEACHER["deepseek"]),
            "Gemma’s answers, rewritten by DeepSeek"),
           ("cross pooled", -0.29, dict(color=INK, marker="o", face=INK), "both directions"),
           ("self pooled", -0.29, dict(color=MID, marker="D", face="white"), "a teacher’s rewrites of its own answers")]
@@ -40,13 +40,14 @@ def main():
         for key, dy, style, _ in SERIES:
             e = ci(position(h[f"{measure} {key}"]))
             intervals(ax, [e], [yc + dy], style, ms=3.8 if style["marker"] != "o" else 4.0)
-            ax.text(e[2] + 0.014, yc + dy, f"{e[0]:.2f}", fontsize=VALUE, color=style["color"], va="center",
+            text_color = SECONDARY if key == "self pooled" else style["color"]
+            ax.text(e[2] + 0.014, yc + dy, f"{e[0]:.2f}", fontsize=VALUE, color=text_color, va="center",
                     zorder=2, bbox=dict(fc="white", ec="none", pad=0.6))
         if i:
             ax.axhline(yc + 0.5, color=PALE, lw=0.5, zorder=1)
         yi = AX[1] + (yc - lo) / (hi - lo) * AX[3]
         c.text(AX[0] - 0.07, yi + 0.055, name, ha="right", va="center", fontsize=TICK)
-        c.text(AX[0] - 0.07, yi - 0.065, unit, ha="right", va="center", fontsize=VALUE, color=MID)
+        c.text(AX[0] - 0.07, yi - 0.065, unit, ha="right", va="center", fontsize=VALUE, color=SECONDARY)
     ax.axvline(0.5, color=MID, lw=0.7, ls=(0, (3, 2)), zorder=1)
     ax.set_xlim(0, 1)
     ax.set_ylim(lo, hi)
@@ -59,7 +60,7 @@ def main():
            linespacing=1.05)
     c.text(AX[0] + AX[2] + 0.04, 0.115, "rewriting or other\nteacher\u2019s students", fontsize=VALUE, ha="right", va="center",
            linespacing=1.05)
-    c.text(AX[0] + AX[2] / 2, 0.115, "midpoint", fontsize=VALUE, ha="center", va="center", color=MID)
+    c.text(AX[0] + AX[2] / 2, 0.115, "midpoint", fontsize=VALUE, ha="center", va="center", color=SECONDARY)
     # key, above the axes
     y0 = H - 0.075
     rows = [(0.10, y0, 0), (0.10, y0 - 0.13, 1), (0.10, y0 - 0.26, 2), (1.18, y0 - 0.26, 3)]

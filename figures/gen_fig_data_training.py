@@ -1,9 +1,9 @@
 """Figure 4: how the amount of training data and a later fine-tuning stage change the shared-teacher effect.
 
 (a), (b) From runs/results/main/extra/scaling.json: students of Qwen3-4B-Base and Olmo-3-7B with DeepSeek or Gemma,
-    trained for 600 steps on 500, 1,000, 2,500 or all 4,938 distinct examples (one seed below 4,938, the three
-    main-grid seeds at 4,938), 181 prompts, written and rewritten. (a) S, with the carryover S / (T - N) of the
-    written answers printed above each size. (b) T, with seed noise N dashed at 4,938, the only size with three seeds.
+    trained for 600 steps on 500, 1,000, 2,500 or all 4,938 distinct examples, 181 prompts, written and rewritten.
+    S and T use seed 0 at every size. All four carryover ratios S / (T - N) use the same N, estimated from
+    all three seeds at 4,938. (a) S and the written carryover. (b) T, with N dashed only at 4,938.
 (c) From runs/results/main/stretch/persistence.json: the eight students of Qwen and Olmo with DeepSeek or Gemma
     (seeds 0 and 1) after the teacher stage and after 600 further steps on human-written answers, as written,
     188 prompts. S is the shared-teacher effect; T the distance between the two teachers' students on one base;
@@ -16,7 +16,7 @@ Error bars are 95% prompt-bootstrap intervals.
 import matplotlib.pyplot as plt
 import numpy as np
 
-from figures.style import (INK, MID, NOTE, STAGE, TEXT, TICK, TITLE, VALUE, ci, intervals, panel_title, result, save,
+from figures.style import (INK, MID, NOTE, SECONDARY, STAGE, TEXT, TICK, TITLE, VALUE, ci, intervals, result, save,
                            setup)
 
 SIZES = [("n500", 500), ("n1000", 1000), ("n2500", 2500), ("main", 4938)]
@@ -62,7 +62,7 @@ def stage_panel(ax, c, p):
     intervals(ax, list(after.values()), list(rows.values()), AFTER, ms=3.5)
     human = ci(p["written G human"])
     intervals(ax, [human], [HUMAN_ROW[1]], HUMAN, ms=3.5)
-    ax.text(human[2] + 0.006, HUMAN_ROW[1], f"{human[0]:.3f}", fontsize=VALUE, color=MID, va="center")
+    ax.text(human[2] + 0.006, HUMAN_ROW[1], f"{human[0]:.3f}", fontsize=VALUE, color=SECONDARY, va="center")
     ax.text(after["G"][0], rows["G"] + 0.40, f"{after['G'][0]:.3f}", fontsize=VALUE, color=INK, va="center",
             ha="center")
     for key in ("S", "G"):   # the teacher-stage values that the text compares with
@@ -72,11 +72,12 @@ def stage_panel(ax, c, p):
     ax.set_yticks([])
     ax.set_xlim(-0.006, 0.162)
     ax.set_xticks([0, 0.05, 0.1, 0.15])
-    ax.axvline(0, color=INK, lw=0.5, zorder=1)
+    ax.spines["left"].set_visible(False)
+    ax.axvline(0, color=MID, lw=0.7, ls=(0, (3, 2)), zorder=1)
     ax.grid(axis="y", visible=False)
     ax.set_xlabel("Energy distance")
     for label, yy, color, style in [(lab, yy, INK, "normal") for _, lab, yy in STAGE_ROWS] + \
-                                   [(HUMAN_ROW[0], HUMAN_ROW[1], MID, "italic")]:
+                                   [(HUMAN_ROW[0], HUMAN_ROW[1], SECONDARY, "italic")]:
         yi = AX_C[1] + (yy - lo) / (hi - lo) * AX_C[3]
         c.text(AX_C[0] - 0.07, yi, label, ha="right", va="center", fontsize=TICK, color=color, style=style)
     # key of the two stages, on one line under the title
@@ -110,13 +111,14 @@ def main():
         ax_a.text(size, 0.0795, f"{s[f'written carryover {key}']['estimate']:.2f}", fontsize=VALUE, ha="center",
                   va="center", color=INK)
     ax_a.text(0.02, 0.985, "carryover $S\\,/\\,(T-N)$, as written:", transform=ax_a.transAxes, fontsize=NOTE,
-              color=MID, style="italic", ha="left", va="top")
+              color=SECONDARY, style="italic", ha="left", va="top")
     ax_b.set_ylim(0, 0.44)
     # N was measured only at 4,938 (three seeds), so its line covers only that size
-    ax_b.plot([3700, 6600], [s["written N"]["estimate"]] * 2, ls=(0, (3, 2)), lw=0.7, color=MID, zorder=1)
-    ax_b.text(3300, s["written N"]["estimate"] + 0.004, "seed noise $N$", fontsize=VALUE, color=MID, ha="right",
-              va="center")
-    ax_b.legend(loc="upper right", handlelength=1.5, handletextpad=0.3, borderaxespad=0.0, labelspacing=0.25)
+    n_val = s["written N"]["estimate"]
+    n_line, = ax_b.plot([3600, 6400], [n_val] * 2, ls=(0, (3, 2)), lw=0.85, color=MID, zorder=1)
+    handles, labels = ax_b.get_legend_handles_labels()
+    ax_b.legend(handles + [n_line], labels + [f"$N$ = {n_val:.3f}"], loc="upper right",
+                handlelength=1.5, handletextpad=0.3, borderaxespad=0.0, labelspacing=0.25)
     stage_panel(ax_c, c, p)
     top = H - 0.035
     for x, tag, text in ((0.03, "a", "Shared-teacher effect $S$"), (1.63, "b", "Teacher gap on one base $T$"),

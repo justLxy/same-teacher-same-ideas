@@ -14,7 +14,7 @@ Colour has two meanings, the same in every figure:
                               square (WRITTEN, REWRITTEN)
   whose answers a model saw   DeepSeek = green, Gemma = purple, GLM = ochre (TEACHER); none of them is blue or
                               red, so a teacher is never mistaken for a comparison
-Everything else is neutral: dark grey for a single series, mid grey for references.
+Everything else is neutral: dark grey for text and single series, mid grey for reference marks.
 
 Every figure script reads result summaries under runs/results/main/ only and writes fig_<name>.pdf (vector,
 TrueType fonts) and fig_<name>.png (300 dpi) into figures/. Run one with `python3 -m figures.gen_fig_<name>`
@@ -44,7 +44,7 @@ OKABE = {"orange": "#E69F00", "sky": "#56B4E9", "green": "#009E73", "yellow": "#
 WRITTEN, REWRITTEN = OKABE["blue"], OKABE["vermillion"]
 TEACHER = {"deepseek": "#009E73", "gemma": "#A8559B", "glm": "#B8930A"}
 TEACHER_NAME = {"deepseek": "DeepSeek", "gemma": "Gemma", "glm": "GLM"}
-INK, MID, PALE, BLOCK = "#333333", "#8C8C8C", "#D9D9D9", "#EDEDED"
+INK, SECONDARY, MID, PALE, BLOCK = "#333333", "#555555", "#8C8C8C", "#D9D9D9", "#EDEDED"
 STAGE = {"written": dict(color=WRITTEN, marker="o", face=WRITTEN, label="as written"),
          "rewritten": dict(color=REWRITTEN, marker="s", face="white", label="rewritten into plain prose")}
 
@@ -70,12 +70,47 @@ def setup():
         "ps.fonttype": 42, "savefig.dpi": 300, "savefig.bbox": None, "figure.dpi": 150})
 
 
-def panel_title(ax, tag, text, x=0.0, y=1.0, pad=4):
-    """A bold panel tag and a plain title, left-aligned at (x, y) in axes coordinates."""
-    ax.annotate(f"({tag})", (x, y), xycoords="axes fraction", xytext=(0, pad), textcoords="offset points",
-                ha="left", va="bottom", fontsize=TITLE, weight="bold", annotation_clip=False)
-    ax.annotate(text, (x, y), xycoords="axes fraction", xytext=(13.5, pad), textcoords="offset points",
-                ha="left", va="bottom", fontsize=TITLE, annotation_clip=False)
+def point_canvas(width, height):
+    """Full-page axes in print points, measured from the top left. Figure size is in inches."""
+    fig = plt.figure(figsize=(width, height))
+    canvas = fig.add_axes([0, 0, 1, 1])
+    canvas.set(xlim=(0, width * 72), ylim=(height * 72, 0))
+    canvas.axis("off")
+    return fig, canvas
+
+
+def panel_title(canvas, tag, text, x, y):
+    canvas.text(x, y, f"({tag})", fontsize=TITLE, weight="bold", va="center")
+    canvas.text(x + 13.5, y, text, fontsize=TITLE, va="center")
+
+
+def stage_key(canvas, x, y, stage, label, size=TICK, color=INK):
+    """Use the same markers for a legend entry and for a labelled value outside the axes."""
+    st = STAGE[stage]
+    canvas.plot(x, y, marker=st["marker"], mfc=st["face"], mec=st["color"], mew=MEW,
+                ms=MS if stage == "written" else 3.9, ls="none")
+    canvas.text(x + 6, y, label, fontsize=size, va="center", color=color)
+
+
+def distance_axis(fig, left, right, top, bottom, limits, ticks, labels):
+    """Horizontal interval plot whose row coordinates match the labels on the point canvas."""
+    width, height = fig.get_size_inches() * 72
+    ax = fig.add_axes([left / width, 1 - bottom / height, (right - left) / width, (bottom - top) / height])
+    ax.set(xlim=limits, ylim=(bottom, top), yticks=[], xticks=ticks, xticklabels=labels)
+    ax.spines["left"].set_visible(False)
+    ax.grid(axis="y", visible=False)
+    ax.tick_params(axis="x", pad=1.6, length=2.3)
+    return ax
+
+
+def distance_point(ax, row, stage, entry, signed=False):
+    """Plot the estimate and its own interval. Place the number just past the upper cap."""
+    values = ci(entry)
+    intervals(ax, [values], [row], stage, ms=MS if stage == "written" else 3.9)
+    value, _, upper = values
+    label = f"{value:+.3f}".replace("-", "−") if signed else f"{value:.3f}"
+    ax.annotate(label, (upper, row), xytext=(2, 0), textcoords="offset points",
+                va="center", color=STAGE[stage]["color"], fontsize=VALUE)
 
 
 def intervals(ax, entries, y, stage, horizontal=True, ms=MS, **kw):
