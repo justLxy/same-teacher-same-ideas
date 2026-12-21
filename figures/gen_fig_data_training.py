@@ -117,7 +117,7 @@ def main():
     n_val = s["written N"]["estimate"]
     n_line, = ax_b.plot([3600, 6400], [n_val] * 2, ls=(0, (3, 2)), lw=0.85, color=MID, zorder=1)
     handles, labels = ax_b.get_legend_handles_labels()
-    ax_b.legend(handles + [n_line], labels + [f"$N$ = {n_val:.3f}"], loc="upper right",
+    ax_b.legend(handles + [n_line], labels + [rf"$N_{{\mathrm{{written}}}}$ = {n_val:.3f}"], loc="upper right",
                 handlelength=1.5, handletextpad=0.3, borderaxespad=0.0, labelspacing=0.25)
     stage_panel(ax_c, c, p)
     top = H - 0.035
