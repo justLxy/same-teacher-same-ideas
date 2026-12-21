@@ -37,9 +37,9 @@ def h1_h2():
     lines = []
     for key, label in ROWS:
         if key == "teacher deepseek-gemma":
-            lines.append("\\midrule\n\\multicolumn{7}{l}{\\textit{Teacher pair}} \\\\")
+            lines.append("\\midrule\n\\multicolumn{7}{@{}l}{\\textit{Teacher pair}} \\\\")
         if key == "base X-Y":
-            lines.append("\\midrule\n\\multicolumn{7}{l}{\\textit{Base pair}} \\\\")
+            lines.append("\\midrule\n\\multicolumn{7}{@{}l}{\\textit{Base pair}} \\\\")
         pair = key.split(" ", 1)[1] if key.startswith("teacher") else None
         dist = num(h1["teacher_reference"][pair]["estimate"]) if pair else "--"
         # Both rewriters in the final two columns use the same stratified subset.

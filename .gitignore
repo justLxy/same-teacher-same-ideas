@@ -1,5 +1,6 @@
 # Local-only project files. These must never be pushed.
 EXPERIMENT_LEDGER.md
+/paper/
 WRITING_STYLE_GUIDE.md
 CLAUDE.md
 course/
