@@ -11,12 +11,12 @@ result summaries of the study.
   three teachers (DeepSeek-V4.1-Flash, Gemma-4-26B-A4B and GLM-5.2), give closer answer distributions on 188 unseen
   open-ended prompts when they share a teacher. Two thirds of the distance that a change of teacher creates within
   one base reappears across bases (carryover 0.67, 95% interval [0.65, 0.70]).
-- After gpt-oss-120b rewrites every answer into plain prose, 79% [75, 83] of this shared-teacher effect remains, so
+- After gpt-oss-120b rewrites the answers into plain prose, 79% [75, 83] of this shared-teacher effect remains, so
   it lies mostly in content. On the prompts with the largest effect, students take on how their teacher reads and
   frames a request.
 - Released DeepSeek-R1 distills on Qwen and Llama are about half as far apart as other developers' models of these
   families.
-- A few hundred teacher answers produce most of the effect. A balanced mix of the three teachers barely moves
+- A few hundred teacher answers produce most of the absolute effect. A balanced mix of the three teachers barely moves
   students toward students trained on human answers, and a later fine-tuning stage on human answers erases the
   effect but leaves the bases closer than before fine-tuning.
 
@@ -60,11 +60,15 @@ python3 -m pip install -r requirements.txt
 python3 -m pytest -q
 ```
 
-The tests run offline on a mock backend. Training and sampling need a GPU (we used one NVIDIA L4). Teachers and
-rewriters are called through Vertex AI: authenticate with `gcloud auth login`, set the default project, and run
-`python3 -m sameteacher.core.check_models` to confirm that each configured model responds. Prices in
-`configs/models.yaml` are placeholders used only by the budget guard. Embedding and analysis run on a laptop; set
-`SAMETEACHER_EMBED_DEVICE=cpu` if Apple's MPS runs out of memory.
+Requires Python 3.10+. Code verification and figure/table regeneration run offline with no GPU or API keys:
+`python3 -m pytest -q` runs all 144 offline tests on a mock backend (a few minutes on CPU, including small
+end-to-end LoRA training and sampling tests), `python3 -m figures.make_all` redraws all four figures into `figures/`,
+and `python3 -m figures.make_tables` writes the LaTeX table rows into `paper/tables/`.
+
+Full training and sampling need a GPU (we used one NVIDIA L4). Teachers and rewriters are called through Vertex AI:
+authenticate with `gcloud auth login`, set the default project, and run `python3 -m sameteacher.core.check_models` to
+confirm that each configured model responds. Prices in `configs/models.yaml` are placeholders used only by the budget
+guard. Embedding and analysis run on a laptop; set `SAMETEACHER_EMBED_DEVICE=cpu` if Apple's MPS runs out of memory.
 
 ## Pipeline
 
@@ -114,7 +118,7 @@ locking, and locks are never rewritten. A new analysis gets a new section and it
 
 Every figure and table is computed from the result summaries under `runs/results/main/`, so no number is typed by
 hand. `python3 -m figures.make_all` redraws the figures into `figures/`, and `python3 -m figures.make_tables` writes
-the LaTeX rows of the tables. Numbers below follow the paper.
+the LaTeX rows of the tables into `paper/tables/`. Numbers below follow the paper.
 
 | Figure or table | Result summaries in `runs/results/main/` | Script |
 |---|---|---|
@@ -133,17 +137,25 @@ the LaTeX rows of the tables. Numbers below follow the paper.
 | Table 12: mixed teachers | `mixed_teacher/mixed_teacher.json` | `figures/make_tables.py` |
 
 Table 3 lists the training and sampling settings of `configs/experiment.yaml`. Tables 8 and 9 quote raw answers,
-which `sameteacher.analysis.qualitative` and `sameteacher.analysis.h3_example` select by a fixed rule.
+which `sameteacher.analysis.qualitative` and `sameteacher.analysis.h3_example` select by a fixed rule. Appendix B's
+multi-request model matching results are in `runs/results/main/model_matching/model_matching.json`.
 
 ## What the repository includes
 
-Tracked in git:
+Included:
 
+- `figures/`: the paper's four figures (PDF and PNG) and plotting/table scripts
 - `runs/results/main/`: result summaries of every analysis
 - `runs/prompts/`: the prompt splits
 - `runs/locks/`: the frozen config sections
 - `runs/models_meta/`: training metadata of each main-grid student
+- `runs/train_data/`: run manifests for the student groups
 - `runs/human_eval/`: the blinded annotation sheets with the labels of the authors and of the external annotators
 
 Kept local: raw teacher and student answers, rewrites, training data, LoRA adapters, logs and caches, and the keys
 that link blinded annotation items to models.
+
+## License
+
+The code and result summaries in this repository are released under the [MIT License](LICENSE). Base models, hosted
+models and source prompt datasets (Dolly and Infinity-Chat) remain subject to their respective licenses.
