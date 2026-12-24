@@ -1113,8 +1113,10 @@ main_model_matching:
   #   UNCLEAR      otherwise
   # Prediction (from the published mean advantage and a guessed sigma of 0.2 to 0.3 for c): accuracy at
   # headline_k between 0.8 and 0.95 on the rewritten answers, k_target above headline_k.
-  # Reporting, fixed now: Appendix B gives accuracy at one request and at headline_k, and k_target, for
-  # both versions, whatever the reading. The main text does not change.
+  # Reporting, fixed before the result: Appendix B gives accuracy at one request and at headline_k, and
+  # k_target, for both versions, whatever the reading. That plan left the main text unchanged. On
+  # 2026-12-23, after the result, we decided to give the accuracy on the rewritten answers at one request
+  # and at headline_k in Section 4.2 as well. The values below are as locked.
   embedder: sentence-transformers/all-mpnet-base-v2
   k_grid: [1, 10, 25, 50, 100, 187, 400]
   headline_k: 187
