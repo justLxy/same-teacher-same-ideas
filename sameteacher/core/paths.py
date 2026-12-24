@@ -1,16 +1,19 @@
 """Where each kind of run output lives under runs/.
 
-  prompts/                 evaluation splits (screen, confirm, pilot_eval, main_test)
-  teachers/                teacher answers per split, and teacher voice rewrites
+  prompts/                 evaluation splits (screen, confirm, pilot_eval, main_test, stretch_released)
+  teachers/                teacher answers per split
   train_data/              teacher answers used for fine-tuning, one file per teacher draw
   models/                  LoRA adapters and training logs (GPU machine only)
   models_meta/             copies of each student's train_meta.json
-  students/<stage>/        student answers on the test prompts (stage: pilot or main)
+  students/<stage>/        student answers on the test prompts (stage: main, pilot, h3, scaling, human,
+                           untuned, persist, released, second or mixed)
   style_norm/              neutral-style rewrites of student answers
   human_eval/              blinded annotation sheets and their keys; <check>/external/ holds the same
                            sheets labeled by annotators who are not authors
   results/<stage>/<name>/  result summaries
   locks/                   frozen config sections
+  cache/                   embedding matrices, recomputed when missing
+  logs/                    run logs
 """
 from pathlib import Path
 

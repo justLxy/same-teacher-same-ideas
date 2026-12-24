@@ -39,9 +39,7 @@ TITLE, LABEL, TICK, VALUE, NOTE = 8.5, 8.0, 7.5, 7.0, 6.5
 # marks
 MS, MEW, ELW, CAP = 4.2, 0.9, 0.9, 1.6
 
-OKABE = {"orange": "#E69F00", "sky": "#56B4E9", "green": "#009E73", "yellow": "#F0E442", "blue": "#0072B2",
-         "vermillion": "#D55E00", "pink": "#CC79A7", "black": "#000000", "grey": "#8C8C8C", "light": "#D9D9D9"}
-WRITTEN, REWRITTEN = OKABE["blue"], OKABE["vermillion"]
+WRITTEN, REWRITTEN = "#0072B2", "#D55E00"         # blue and vermillion of the Okabe-Ito palette
 TEACHER = {"deepseek": "#009E73", "gemma": "#A8559B", "glm": "#B8930A"}
 TEACHER_NAME = {"deepseek": "DeepSeek", "gemma": "Gemma", "glm": "GLM"}
 INK, SECONDARY, MID, PALE, BLOCK = "#333333", "#555555", "#8C8C8C", "#D9D9D9", "#EDEDED"

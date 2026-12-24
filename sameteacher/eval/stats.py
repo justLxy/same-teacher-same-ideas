@@ -72,13 +72,3 @@ def three_way(low: float, high: float, go_low: float, stop_high: float) -> str:
     if high <= stop_high:
         return STOP
     return INCONCLUSIVE
-
-
-def cohen_kappa(a: list, b: list) -> float:
-    if not a:
-        return float("nan")
-    labels = sorted(set(a) | set(b))
-    a_arr, b_arr = np.array(a), np.array(b)
-    observed = float((a_arr == b_arr).mean())
-    expected = sum(float((a_arr == c).mean()) * float((b_arr == c).mean()) for c in labels)
-    return 1.0 if expected == 1.0 else (observed - expected) / (1.0 - expected)

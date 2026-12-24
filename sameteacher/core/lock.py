@@ -1,6 +1,6 @@
 """Freeze a config section before results are seen, and refuse later edits.
 
-Usage: python -m sameteacher.core.lock --section pilot_teacher_distance
+Usage: python -m sameteacher.core.lock --section main_shared_teacher
 """
 import argparse
 import datetime as dt

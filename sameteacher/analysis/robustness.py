@@ -1,4 +1,4 @@
-"""The energy-distance analyses repeated with the robustness embedders (Proposal, Evaluation).
+"""The energy-distance analyses repeated with the robustness embedders.
 
 H1 is repeated by main_shared_teacher. This module reruns H2, H3 and the extra_analysis
 baselines with each embedder of the locked `main_robustness` section. Each analysis keeps its

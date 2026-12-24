@@ -6,7 +6,6 @@ words. separation=0 makes all teachers share a distribution; separation=1 gives 
 teacher its own favourite idea. The effect is planted, so tests can check the metrics.
 """
 import hashlib
-import json
 import random
 import re
 

@@ -1,13 +1,11 @@
 # Backends and models. Every backend speaks the OpenAI chat completions protocol.
 #
-# The prices below are CONSERVATIVE PLACEHOLDERS used only by the budget guard.
-# Replace them with the current official prices before a real run.
+# The prices below are placeholders used only by the budget guard.
 # Run `python3 -m sameteacher.core.check_models` to confirm each model works, that sampling
 # varies, and that hidden reasoning does not eat max_tokens.
 #
-# Probed on project gpu-running-511901 on 2026-11-02. These four work on the global
-# endpoint with no Model Garden step. Llama 4, Kimi K2, Qwen3 and MiniMax M2 return
-# 404 "does not have access": they need their terms accepted in Model Garden first.
+# DeepSeek, Gemma, GLM and gpt-oss are served from the global endpoint with no extra step.
+# Llama 4 needs its terms accepted in Model Garden first.
 
 providers:
   vertex:
@@ -18,13 +16,6 @@ providers:
     kind: vertex
     location: us-east5
     project_env: GCP_PROJECT
-  vllm:
-    kind: openai_compatible
-    base_url: http://localhost:8000/v1
-  openrouter:
-    kind: openai_compatible
-    base_url: https://openrouter.ai/api/v1
-    api_key_env: OPENROUTER_API_KEY
 
 models:
   deepseek:
@@ -59,8 +50,8 @@ models:
     extra_body:
       reasoning_effort: low
   llama4:
-    # Second rewriter (main_style_norm_second), a fifth model family. Enabled in Model Garden on
-    # 2026-11-05; served from us-east5, not the global endpoint (404 there).
+    # Second rewriter (main_style_norm_second), a fifth model family. Served from us-east5, not the
+    # global endpoint (404 there).
     provider: vertex_east5
     model: meta/llama-4-maverick-17b-128e-instruct-maas
     input_per_m: 0.5

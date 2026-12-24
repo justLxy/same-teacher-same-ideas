@@ -1,7 +1,5 @@
 import copy
-import csv
 import json
-import random
 import subprocess
 import sys
 from pathlib import Path
@@ -68,8 +66,6 @@ class Workspace:
         self.cfg["splits"].update({"screen": 12, "confirm": 12, "pilot_eval": 12})
         self.cfg["sampling"].update({"samples_per_prompt": 16, "concurrency": 4})
         self.cfg["pilot_teachers"].update({"teachers": ["t_a", "t_b", "t_c"], "calibration_teacher": "t_a", "min_usable_per_group": 8})
-        self.cfg["pilot_teacher_distance"].update({"primary_embedder": "tfidf", "robustness_embedders": [], "bootstrap": 300})
-        self.cfg["pilot_teacher_distance"]["human"]["prompts"] = 12
         self.cfg["pilot_grid"].update({"teachers": ["t_a", "t_b"]})
         self.cfg["pilot_shared_teacher"].update({"embedder": "tfidf", "bootstrap": 300})
         self.cfg["pilot_style_norm"].update({"rewriter": "t_c", "embedder": "tfidf", "bootstrap": 300})
@@ -105,20 +101,3 @@ def workspace(tmp_path, base_cfg):
         return Workspace(tmp_path, separation, base_cfg)
 
     return build
-
-
-def fill_reviews(run_dir: Path, policy, raters: int = 3, seed: int = 0) -> None:
-    """Label each sheet using policy(pair_type, rng) -> S, D or U."""
-    folder = run_dir / "human_eval" / "teacher_pairs"
-    key = json.loads((folder / "key_DO_NOT_OPEN.json").read_text())
-    for rater in range(1, raters + 1):
-        path = folder / f"review_sheet_r{rater}.csv"
-        rng = random.Random(seed + rater)
-        with open(path, encoding="utf-8", newline="") as f:
-            rows = list(csv.DictReader(f))
-        for row in rows:
-            row["label"] = policy(key[row["pair_id"]]["pair_type"], rng)
-        with open(path, "w", encoding="utf-8", newline="") as f:
-            writer = csv.DictWriter(f, fieldnames=list(rows[0]))
-            writer.writeheader()
-            writer.writerows(rows)

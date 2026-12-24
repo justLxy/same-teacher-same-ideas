@@ -23,9 +23,9 @@ SIZES = [("n500", 500), ("n1000", 1000), ("n2500", 2500), ("main", 4938)]
 STAGE_ROWS = [("S", "shared-teacher effect $S$", 4.0), ("T", "two teachers, one base $T$", 3.0),
               ("G", "one teacher, two bases $G$", 2.0), ("H", "to the human-data students $H$", 0.0)]
 HUMAN_ROW = ("$G$ of human-data students", 1.0)
-BEFORE = dict(color=INK, marker="o", face=INK, label="after the teacher stage")
-AFTER = dict(color=INK, marker="D", face="white", label="after a further stage on human answers")
-HUMAN = dict(color=MID, marker="D", face="white", label=None)
+BEFORE = dict(color=INK, marker="o", face=INK)
+AFTER = dict(color=INK, marker="D", face="white")
+HUMAN = dict(color=MID, marker="D", face="white")
 W, H = TEXT, 1.74
 BOTTOM = 0.40
 AX_A, AX_B = (0.44, BOTTOM, 1.17, 1.12), (2.02, BOTTOM, 1.17, 1.12)

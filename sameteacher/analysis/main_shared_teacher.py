@@ -101,7 +101,7 @@ def quantities(m: dict, bases, teachers, transfer: str = "T") -> dict:
     return out
 
 
-def summarize(columns: dict, bases, teachers, seeds, section: dict, transfer: str = "T") -> dict:
+def summarize(columns: dict, bases, teachers, section: dict, transfer: str = "T") -> dict:
     """Point estimates and intervals for every quantity, from one set of bootstrap draws."""
     point, draws = bootstrap_means(columns, section["bootstrap"], section["bootstrap_seed"])
     estimate = quantities(point, bases, teachers, transfer)
@@ -227,7 +227,7 @@ def analyze_embedding(matrix, index, prompts, cfg, primary: bool) -> dict:
     keys = [(b, t, s) for b, t, s in itertools.product(bases, teachers, seeds)] + [teacher_key(t) for t in teachers]
     tables = distance_tables(matrix, index, prompts, keys)
     columns = columns_for(tables, prompts, bases, teachers, seeds)
-    summary = summarize(columns, bases, teachers, seeds, section)
+    summary = summarize(columns, bases, teachers, section)
     result = {"state": state(summary, section), "prompts_used": len(prompts)} | public(summary)
 
     # Prediction from the pilot's teacher distances: the order of S across teacher pairs.
@@ -256,14 +256,14 @@ def analyze_embedding(matrix, index, prompts, cfg, primary: bool) -> dict:
     result["closer_to_own_teacher"] = {"pooled": interval_of("C ")} | {t: interval_of_teacher(t, point, draws, section) for t in teachers}
 
     if section.get("distinct_seed_transfer"):
-        distinct = summarize(columns, bases, teachers, seeds, section, transfer="Td")
+        distinct = summarize(columns, bases, teachers, section, transfer="Td")
         result["distinct_seed_transfer"] = {k: {"T": v["T"], "net": v["net"], "carryover": v["carryover"]} for k, v in public(distinct).items()}
 
     if section.get("leave_one_seed_out"):
         result["leave_one_seed_out"] = {}
         for left_out in seeds:
             kept = [s for s in seeds if s != left_out]
-            sub = summarize(columns_for(tables, prompts, bases, teachers, kept, with_teachers=False), bases, teachers, kept, section)
+            sub = summarize(columns_for(tables, prompts, bases, teachers, kept, with_teachers=False), bases, teachers, section)
             result["leave_one_seed_out"][f"without seed {left_out}"] = {"state": state(sub, section)} | {k: {"S": v["S"], "carryover": v["carryover"]} for k, v in public(sub).items()}
 
     result["per_prompt"] = {

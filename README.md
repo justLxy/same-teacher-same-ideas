@@ -61,7 +61,7 @@ python3 -m pytest -q
 ```
 
 Requires Python 3.10+. Code verification and figure/table regeneration run offline with no GPU or API keys:
-`python3 -m pytest -q` runs all 144 offline tests on a mock backend (a few minutes on CPU, including small
+`python3 -m pytest -q` runs all 135 offline tests on a mock backend (a few minutes on CPU, including small
 end-to-end LoRA training and sampling tests), `python3 -m figures.make_all` redraws all four figures into `figures/`,
 and `python3 -m figures.make_tables` writes the LaTeX table rows into `paper/tables/`.
 
@@ -73,14 +73,14 @@ guard. Embedding and analysis run on a laptop; set `SAMETEACHER_EMBED_DEVICE=cpu
 ## Pipeline
 
 Run every step from the repository root as `python3 -m <module>`; `--help` lists the options of each step. Steps
-that call hosted models resume where they stopped and halt at `--max-usd`, and every step skips work that is
-already done.
+that call hosted models resume where they stopped and halt at `--max-usd`. Training and sampling skip finished
+students, and analyses recompute their result files.
 
 | Step | Module | Where |
 |---|---|---|
-| Cut the test split from the Infinity-Chat pool | `sameteacher.data.make_test_split` | laptop |
-| Teacher answers to the test prompts and their quality check | `sameteacher.data.sample_teachers --split main_test`, `sameteacher.data.quality_check` | hosted API |
-| Nine training draws per teacher | `sameteacher.data.training_draws` | hosted API |
+| Cut the prompt splits from the Infinity-Chat pool (already in `runs/prompts/`) | `sameteacher.data.make_splits`, `sameteacher.data.make_test_split` | laptop |
+| Teacher answers to the test prompts and their quality check | `sameteacher.data.sample_teachers --split main_test --teachers deepseek gemma glm --no-controls`, `sameteacher.data.quality_check` | hosted API |
+| Nine training draws per teacher: the first four of DeepSeek and Gemma, then the rest | `sameteacher.data.pilot_training_data`, `sameteacher.data.training_draws` | hosted API |
 | Train and sample the 27 main-grid students | `sameteacher.train.run_main` | GPU |
 | H1: shared-teacher effect and carryover | `sameteacher.analysis.main_shared_teacher` | laptop |
 | H2: plain-prose rewrite and retention | `sameteacher.style_norm.main_retention` | hosted API, laptop |

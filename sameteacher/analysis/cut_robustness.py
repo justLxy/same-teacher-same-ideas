@@ -13,7 +13,6 @@ Result: runs/results/main/robustness/cut.json
 import argparse
 import hashlib
 import json
-from collections import defaultdict
 
 import numpy as np
 

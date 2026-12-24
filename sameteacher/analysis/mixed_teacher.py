@@ -41,7 +41,6 @@ from sameteacher.style_norm.rewrite_students import rewrites_path
 
 SECTION = "mixed_teacher_analysis"
 MIXED, VIRTUAL, HUMAN = mixed_teacher.SOURCE, "virtual", "human"
-WRITTEN, REWRITTEN = STAGES
 
 
 # ---------------------------------------------------------------- groups and texts

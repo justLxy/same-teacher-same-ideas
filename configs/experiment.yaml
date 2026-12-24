@@ -1,6 +1,6 @@
 # Run parameters and analysis thresholds for the pilot and the main study.
 # Decide these BEFORE looking at any result, then lock them:
-#   python3 -m sameteacher.core.lock --section pilot_teacher_distance
+#   python3 -m sameteacher.core.lock --section main_shared_teacher
 # Editing a locked section afterwards makes the decision scripts refuse to run.
 
 sampling:
@@ -91,7 +91,7 @@ pilot_style_norm:
   min_source_match: 0.6
 
 main_grid:
-  # The main study (Proposal Section 3). Locked before any main-study result is seen.
+  # The main study. Locked before any main-study result is seen.
   teachers: [deepseek, gemma, glm]
   bases:
     X: Qwen/Qwen3-4B-Base
@@ -124,7 +124,7 @@ main_grid:
   gen_batch: 30
 
 main_shared_teacher:
-  # H1 on the main grid (Proposal, Evaluation). Locked before any main-grid distance is computed.
+  # H1 on the main grid. Locked before any main-grid distance is computed.
   # For one prompt, D is the energy distance between two students' answer embeddings, cut to
   # one word budget per prompt across every student and teacher. For bases x != y, teachers
   # a != b and every seed pair, one block is
@@ -165,8 +165,8 @@ main_shared_teacher:
 
 main_style_norm:
   # H2 on the main grid: most of the shared-teacher effect remains after one model rewrites
-  # every answer used into the same plain voice (Proposal, Methods and Evaluation). Thresholds
-  # are the pilot's. Locked before any main-grid rewrite is analyzed.
+  # every answer used into the same plain voice. Thresholds are the pilot's. Locked before any
+  # main-grid rewrite is analyzed.
   #   R = S rewritten / S as written, on the same answers with one word budget per prompt
   #   SUPPORTED          whole R interval at or above most_low
   #   VOICE              whole R interval at or below voice_high
@@ -186,7 +186,7 @@ main_style_norm:
   min_words: 30
 
 main_style_norm_second:
-  # H2 robustness to the rewriter (Proposal, Methods). A second rewriter from a fifth model
+  # H2 robustness to the rewriter. A second rewriter from a fifth model
   # family rewrites the same source answers as main_style_norm, on a subset of prompts.
   # Families: teachers DeepSeek, Gemma and GLM, primary rewriter OpenAI (gpt-oss), second
   # rewriter Meta (Llama 4); the bases are Qwen, Olmo and SmolLM3. Locked before any
@@ -216,7 +216,7 @@ main_style_norm_second:
   min_words: 30
 
 main_rewrite_check:
-  # Stratified hand check of the primary rewriter's content fidelity (Proposal, Evaluation).
+  # Stratified hand check of the primary rewriter's content fidelity.
   # Items come from the (source, rewrite) pairs that main_style_norm analyzed. per_cell pairs
   # are drawn at random from each base x teacher cell. Decoys pair a source with the rewrite
   # of another answer by the same student to the same prompt, so they should fail. Shared items
@@ -278,7 +278,7 @@ main_teacher_match:
   #   train spread  mean pairwise distance between one teacher's training answers to the same
   #                 Dolly prompt across its draws, on train_prompts prompts drawn with
   #                 train_seed, with one word budget per prompt across the three teachers
-  # The H1 embedding matrix is cached for this and for the attribution probe.
+  # The H1 embedding matrix is cached for this.
   embedder: sentence-transformers/all-mpnet-base-v2
   bootstrap: 2000
   bootstrap_seed: 0
@@ -288,7 +288,7 @@ main_teacher_match:
   min_words: 30
 
 extra_students:
-  # Runs beyond the main grid (Proposal, Methods and Baselines), apart from H3. Every trained run
+  # Runs beyond the main grid, apart from H3. Every trained run
   # uses the main_grid recipe (LoRA, max_steps, batch, learning rate, max_length) and every run
   # samples main_grid.samples_per_prompt answers to each test prompt with the main sampling
   # settings. Locked before any of these runs is trained or sampled.
@@ -321,7 +321,7 @@ extra_students:
     max_words: 100
 
 h3_cross_style:
-  # H3 data and students (Proposal, Methods): one teacher's training answers rewritten in a
+  # H3 data and students: one teacher's training answers rewritten in a
   # second teacher's style. For each base and seed below, the draws of the two teachers that the
   # matching main-grid students used are rewritten twice:
   #   cross  the other teacher rewrites each answer: content of the draw's teacher, style of the
@@ -347,7 +347,7 @@ h3_cross_style:
   hand_check_seed: 20261106
 
 attribution_probe:
-  # Cross-base attribution (Proposal, Evaluation): can a probe trained on two bases name the
+  # Cross-base attribution: can a probe trained on two bases name the
   # teacher of a third base's answers to prompts it has not seen? Data: the answers that
   # main_style_norm analyzed (prompts where every student has enough usable rewrites, the first
   # usable answers per student and prompt, cut to that analysis's word budget per prompt), as
@@ -366,7 +366,7 @@ attribution_probe:
   ci_level: 0.95
 
 h3_analysis:
-  # H3 test (Proposal, Evaluation). Locked before any H3 student is trained. For a cross-style
+  # H3 test. Locked before any H3 student is trained. For a cross-style
   # student c (base b, content teacher a, style teacher s, seed k), the reference groups are the
   # main-grid students on base b of teacher a (content group C) and of teacher s (style group S),
   # using only main-grid seeds other than k, so neither group shares c's teacher draw or LoRA seed.
@@ -397,8 +397,8 @@ h3_analysis:
   ci_level: 0.95
 
 extra_analysis:
-  # Analyses of the extra_students runs (Proposal, Methods: data scaling; Baselines: human-data
-  # students and untuned bases). Locked before any of their answers is read. No decision rule:
+  # Analyses of the extra_students runs: data scaling, human-data students and untuned bases.
+  # Locked before any of their answers is read. No decision rule:
   # every quantity is reported with a prompt-bootstrap interval. Answers are taken and rewritten
   # as in main_style_norm (same rewriter, instruction, samples_per_cell, min_pairs and min_words;
   # extra students into runs/style_norm/extra_students.jsonl, main-grid students reuse their H2
@@ -468,7 +468,7 @@ h3_rewrite_check:
   ci_level: 0.95
 
 h3_training_data:
-  # H3 training data (Proposal, Methods). Replaces the source-match filter of h3_cross_style as
+  # H3 training data. Replaces the source-match filter of h3_cross_style as
   # the rule for which rewrites the H3 students train on; every other part of h3_cross_style is
   # unchanged. Locked after the H3 rewrites and the source-match test were run and before any H3
   # student is trained or sampled.
@@ -489,7 +489,7 @@ h3_training_data:
   keep: complete_in_every_file
 
 main_human_eval:
-  # Human evaluation of H1 (Proposal, Evaluation). Locked before any pair is drawn. A pair is two
+  # Human evaluation of H1. Locked before any pair is drawn. A pair is two
   # answers to one test prompt from two main-grid students on different bases, one answer each.
   # same pairs have one teacher; different pairs have two teachers. Prompts are the H1 prompts
   # (main_shared_teacher), one prompt per pair, drawn without replacement with seed. Cells: base
@@ -519,8 +519,8 @@ main_human_eval:
   ci_level: 0.95
 
 main_robustness:
-  # Robustness to the embedder (Proposal, Evaluation: the distance metrics repeated with
-  # bge-small and TF-IDF). H1 is repeated in main_shared_teacher (robustness_embedders). This
+  # Robustness to the embedder: the distance metrics repeated with bge-small and TF-IDF.
+  # H1 is repeated in main_shared_teacher (robustness_embedders). This
   # section repeats the other energy-distance analyses with the same embedders. Each analysis
   # keeps its locked section's answers, prompts, word budgets, bootstrap draws and quantities,
   # and only the embedder changes:
@@ -536,9 +536,9 @@ main_robustness:
   analyses: [h2, h3, scaling, human, untuned]
 
 main_qualitative:
-  # Per-category breakdown and qualitative examples (Proposal, Evaluation: describe what students
-  # inherit on the prompts with the largest shared effect). Locked before any per-category value
-  # or example is computed.
+  # Per-category breakdown and qualitative examples, which describe what students inherit on the
+  # prompts with the largest shared effect. Locked before any per-category value or example is
+  # computed.
   # Category: the Infinity-Chat category of each test prompt. Categories with at least
   # min_prompts H1 prompts are reported on their own; the others are pooled as "other". Per
   # category:
@@ -563,7 +563,7 @@ main_qualitative:
   ci_level: 0.95
 
 stretch_students:
-  # Stretch goals (Proposal, Methods). Locked before any of these runs is trained or sampled.
+  # Stretch goals. Locked before any of these runs is trained or sampled.
   # persistence: does the shared-teacher effect survive a second SFT stage on human-written answers?
   #   Each main-grid student below continues training its own LoRA adapter (same rank and alpha,
   #   new AdamW optimizer and schedule) on the extra_students human file (Dolly's human response
@@ -691,7 +691,7 @@ main_human_eval_followup:
   ci_level: 0.95
 
 main_prompt_overlap:
-  # How close the test prompts are to the training prompts (raised in the proposal review).
+  # How close the test prompts are to the training prompts.
   # Designed after the main results and locked before any overlap value is computed; a
   # descriptive check with no state.
   #   For each of the 188 H1 test prompts (the per-prompt keys of h1.json), its nearest training
@@ -878,7 +878,7 @@ second_stage_analysis:
 
 second_stage_files:
   # Does sharing one final human file bring the bases closer, or does any human file of this kind do
-  # so? Raised by an outside critique (2026-12-03): every student of a second-stage arm trains on one
+  # so? Every student of a second-stage arm trains on one
   # file, so G after the stage does not separate sharing that file from training on human answers in
   # general. Locked before any distance between students of different arms is computed.
   # Students, answers, rewrites, prompts, word budgets and embeddings: those of second_stage_analysis
@@ -910,8 +910,8 @@ second_stage_files:
 
 main_marker_replication:
   # Cross-fitted replication of the words that one teacher's students prefer on a prompt, without
-  # hand-picked words (outside reviewer, 2026-12-02; Table 2 picked its markers after reading the
-  # answers). Locked before any word is selected or counted on the test answers.
+  # hand-picked words (Table 2 picked its markers after reading the answers). Locked before any
+  # word is selected or counted on the test answers.
   # Answers: the H1 prompts, usable answers and word budgets of main_shared_teacher (every student's
   # and teacher's answers, cleaned and cut to one word budget per prompt).
   # Words: lowercase runs of letters with at least min_token_length letters, minus scikit-learn's
@@ -957,9 +957,8 @@ main_marker_replication:
 
 mixed_teacher_students:
   # Does training on a mixture of the three teachers move students toward the human-data students,
-  # restore the spread of each student's own answers, or change how close the bases come? Raised by an
-  # outside advisor (2026-12-05), who proposed mixing teachers as a remedy. Locked before any mixed
-  # training file is built and before any of these runs is trained or sampled.
+  # restore the spread of each student's own answers, or change how close the bases come? Locked
+  # before any mixed training file is built and before any of these runs is trained or sampled.
   # Mixed teacher: the 4,938 main-grid training prompts (extra_students.training_prompts), sorted by
   #   stable_seed("mixed", prompt) and shuffled with partition_seed, are cut in that order into
   #   len(teachers) blocks of equal size, and block k goes to teachers[k]. Every mixed student uses this
@@ -1034,8 +1033,8 @@ mixed_teacher_analysis:
 
 main_framing_trace:
   # Do the framings of Table 2 survive the neutral rewrite, and in H3 do they follow the content
-  # teacher or the rewriting teacher? Section 4.4 reads both from Section 4.3 without a count (task 5,
-  # 2026-12-06). Locked before any marker is counted on a rewritten or H3 answer; Table 2's own values
+  # teacher or the rewriting teacher? Section 4.4 reads both from Section 4.3 without a count.
+  # Locked before any marker is counted on a rewritten or H3 answer; Table 2's own values
   # (teachers and main-grid students, as written) were already known.
   # Markers and prompts: exactly those of figures/qual_markers.py (names, prompts, regexes, kinds; an
   # answer uses a marker if the regex matches anywhere, ignoring case). Framing: ecosystem (dog

@@ -1,4 +1,4 @@
-"""Rewrite the answers of the H3, extra, stretch or second-stage students into plain prose, as H2 did for the main grid.
+"""Rewrite the answers of one group of students beyond the main grid into plain prose, as H2 did for the main grid.
 
   h3       the students in runs/train_data/manifest_h3.json, into runs/style_norm/h3_students.jsonl
   extra    the students in runs/train_data/manifest_extra.json, into runs/style_norm/extra_students.jsonl

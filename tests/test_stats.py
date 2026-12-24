@@ -1,6 +1,6 @@
 import numpy as np
 
-from sameteacher.eval.stats import GO, INCONCLUSIVE, STOP, bootstrap, cohen_kappa, energy_distance, three_way
+from sameteacher.eval.stats import GO, INCONCLUSIVE, STOP, bootstrap, energy_distance, three_way
 from sameteacher.core.text import is_answer, split_reasoning
 
 
@@ -36,11 +36,6 @@ def test_wide_uncertain_interval_stays_inconclusive():
     estimate, low, high = bootstrap(columns, lambda m: m["x"], 500)
     assert low < estimate < high
     assert three_way(low, high, 0.25, 0.1) == INCONCLUSIVE
-
-
-def test_cohen_kappa_bounds():
-    assert cohen_kappa(["S", "D", "S"], ["S", "D", "S"]) == 1.0
-    assert abs(cohen_kappa(["S", "S", "D", "D"], ["S", "D", "S", "D"])) < 1e-9
 
 
 def test_split_reasoning_keeps_only_the_answer():
