@@ -9,20 +9,20 @@ result summaries of the study.
 
 - Base models from three families (Qwen3-4B-Base, Olmo-3-1025-7B and SmolLM3-3B-Base), fine-tuned on the answers of
   three teachers (DeepSeek-V4.1-Flash, Gemma-4-26B-A4B and GLM-5.2), give closer answer distributions on 188 unseen
-  open-ended prompts when they share a teacher. Two thirds of the distance that a change of teacher creates within
-  one base reappears across bases (carryover 0.67, 95% interval [0.65, 0.70]).
+  open-ended prompts when they share a teacher. Two thirds of the difference that a change of teacher makes on one
+  base also appears on the others (carryover 0.67, 95% interval [0.65, 0.70]).
 - After gpt-oss-120b rewrites the answers into plain prose, 79% [75, 83] of this shared-teacher effect remains, so
-  it lies mostly in content. On the prompts with the largest effect, students take on how their teacher reads and
-  frames a request.
-- A teacher mostly amplifies choices that each base already makes, if rarely. The words that one teacher's students
-  prefer on two bases appear in 34% of its students' answers on the third base, in 11% of the answers of the untuned
-  base and in 10% of those of students trained on human answers. Words that these two references use at least once in
-  90 answers account for 89% of the preference.
+  it lies mostly in content. On the prompts with the largest effect, students adopt their teacher's framing, the
+  angle from which it approaches a prompt.
+- A teacher mostly reinforces patterns that each base already has but rarely shows. The words that one teacher's
+  students prefer on two bases appear in 34% of its students' answers on the third base, in 11% of the answers of the
+  untuned base and in 10% of those of students trained on human answers. Words that these two references use at least
+  once in 90 answers account for 89% of the preference.
 - Released DeepSeek-R1 distills on Qwen and Llama are about half as far apart as other developers' models of these
   families.
-- A few hundred teacher answers produce most of the absolute effect. A balanced mix of the three teachers barely moves
-  students toward students trained on human answers, and a later fine-tuning stage on human answers erases the
-  effect but leaves the bases closer than before fine-tuning.
+- A few hundred teacher answers already produce most of the effect. A balanced mix of the three teachers barely moves
+  students toward students trained on human answers. A second fine-tuning stage on human answers erases the teacher's
+  influence but leaves the bases closer than before fine-tuning.
 
 ## Study design
 
@@ -32,7 +32,7 @@ result summaries of the study.
 | Test prompts | 200 Infinity-Chat prompts, 30 answers per model at temperature 1.0; 188 prompts enter the main analysis |
 | Distance | energy distance between the all-mpnet-base-v2 embeddings of two models' answers to one prompt, averaged over prompts |
 | H1 | the shared-teacher effect `S` and its carryover `S/(T-N)` |
-| H2 | the share `R` of `S` that remains after a neutral plain-prose rewrite (gpt-oss-120b, with Llama 4 Maverick as a second rewriter) |
+| H2 | the retention `R`, the share of `S` that remains after the answers are rewritten into plain prose (gpt-oss-120b, with Llama 4 Maverick as a second rewriter) |
 | H3 | students trained on one teacher's answers rewritten in another teacher's style |
 | Further comparisons | released R1 distills, untuned bases, data scaling, human-data students, a mix of teachers, a second fine-tuning stage |
 
@@ -90,7 +90,7 @@ students, and analyses recompute their result files.
 | H2: plain-prose rewrite and retention | `sameteacher.style_norm.main_retention` | hosted API, laptop |
 | H2 with a second rewriter | `sameteacher.style_norm.second_rewriter` | hosted API, laptop |
 | Hand checks of the rewrites | `sameteacher.eval.rewrite_check`, `sameteacher.eval.h3_check`, `sameteacher.eval.external_annotation` | laptop |
-| H3 cross-style training data | `sameteacher.data.h3_data` | hosted API |
+| H3 training data: cross and self rewrites | `sameteacher.data.h3_data` | hosted API |
 | Run lists of the other student groups | `sameteacher.data.extra_students`, `sameteacher.data.stretch_students`, `sameteacher.data.released_untuned`, `sameteacher.data.second_stage`, `sameteacher.data.mixed_teacher` | laptop |
 | Train and sample those students | `sameteacher.train.run_extra --manifest <group>` | GPU |
 | Plain-prose rewrite of those students | `sameteacher.style_norm.rewrite_students` | hosted API |
@@ -101,7 +101,7 @@ students, and analyses recompute their result files.
 | Human evaluation of answer pairs | `sameteacher.eval.human_eval`, `sameteacher.eval.human_eval_followup` | laptop |
 | Robustness to the embedder, the answer cut, sentence order and prompt overlap | `sameteacher.analysis.robustness`, `sameteacher.analysis.cut_robustness`, `sameteacher.analysis.order_shuffle`, `sameteacher.analysis.prompt_overlap` | laptop |
 | Teacher identification from single answers | `sameteacher.analysis.attribution_probe` | laptop |
-| Matching models by their teacher over many requests | `sameteacher.analysis.model_matching` | laptop |
+| Matching models by their teacher over many prompts | `sameteacher.analysis.model_matching` | laptop |
 | Categories, examples, cross-fitted word preferences and the framing trace | `sameteacher.analysis.qualitative`, `sameteacher.analysis.marker_replication`, `sameteacher.analysis.marker_replication_checks`, `figures.qual_markers`, `figures.framing_trace` | laptop |
 | Words and answers of the teachers' students that the bases already have, and an independent recomputation | `sameteacher.analysis.teach_or_select`, `sameteacher.analysis.teach_or_select_check` | laptop |
 | Descriptive statistics: spread, answer cuts, draw overlap, style of the H3 training data | `sameteacher.analysis.diversity`, `sameteacher.analysis.cut_stats`, `sameteacher.analysis.draw_overlap`, `sameteacher.analysis.h3_training_style` | laptop |
@@ -129,22 +129,22 @@ the LaTeX rows of the tables into `paper/tables/`. Numbers below follow the pape
 |---|---|---|
 | Figure 1: overview of the design and the distances | `shared_teacher/h1.json`, `style_norm/h2.json`, `extra/untuned.json` | `figures/gen_fig_distances.py` |
 | Figure 2: released models | `stretch/released.json`, `stretch/released_untuned.json` | `figures/gen_fig_released.py` |
-| Figure 3: positions of the cross-style students | `h3/h3.json` | `figures/gen_fig_positions.py` |
-| Figure 4: amount of teacher data, spread against distance, and a later stage | `extra/scaling.json`, `mixed_teacher/mixed_teacher.json`, `stretch/persistence.json` | `figures/gen_fig_data_training.py` |
+| Figure 3: positions of the cross-rewrite students | `h3/h3.json` | `figures/gen_fig_positions.py` |
+| Figure 4: amount of teacher data, spread against distance, and a second fine-tuning stage | `extra/scaling.json`, `mixed_teacher/mixed_teacher.json`, `stretch/persistence.json` | `figures/gen_fig_data_training.py` |
 | Table 1: H1 and H2 | `shared_teacher/h1.json`, `style_norm/h2.json`, `style_norm/h2_second_rewriter.json` | `figures/make_tables.py` |
 | Table 2: framing markers | `qualitative/markers.json` | `figures/qual_markers.py`, `figures/make_tables.py` |
 | Table 4: untuned bases | `extra/untuned.json` | `figures/make_tables.py` |
 | Table 5: prompt categories | `qualitative/categories.json` | `figures/make_tables.py` |
 | Table 6: other embedders | `shared_teacher/robustness__*.json`, `robustness/h2__*.json` | `figures/make_tables.py` |
-| Table 7: cross-style positions with intervals | `h3/h3.json` | `figures/make_tables.py` |
+| Table 7: positions of the cross-rewrite students with intervals | `h3/h3.json` | `figures/make_tables.py` |
 | Table 10: second fine-tuning stage | `stretch/second_stage.json` | `figures/make_tables.py` |
 | Table 11: spread within one model | `diversity/diversity.json` | `figures/make_tables.py` |
 | Table 12: mixed teachers | `mixed_teacher/mixed_teacher.json` | `figures/make_tables.py` |
-| Table 13: choices that the bases already make | `teach_or_select/teach_or_select.json` | `figures/make_tables.py` |
+| Table 13: patterns that the bases already have | `teach_or_select/teach_or_select.json` | `figures/make_tables.py` |
 
 Table 3 lists the training and sampling settings of `configs/experiment.yaml`. Tables 8 and 9 quote raw answers,
-which `sameteacher.analysis.qualitative` and `sameteacher.analysis.h3_example` select by a fixed rule. Appendix B's
-multi-request model matching results are in `runs/results/main/model_matching/model_matching.json`.
+which `sameteacher.analysis.qualitative` and `sameteacher.analysis.h3_example` select by a fixed rule. The results of
+matching models over many prompts (Appendix B) are in `runs/results/main/model_matching/model_matching.json`.
 
 ## What the repository includes
 

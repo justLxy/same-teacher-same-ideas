@@ -8,7 +8,7 @@ interval of each ratio directly. All coordinates are in print points from the to
 """
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 
-from figures.style import (BLOCK, INK, NOTE, PALE, SECONDARY, STAGE, TEACHER, TEACHER_NAME,
+from figures.style import (BLOCK, INK, LABEL, NOTE, PALE, SECONDARY, STAGE, TEACHER, TEACHER_NAME,
                            TEXT, TICK, VALUE, ci, distance_axis, distance_point, intervals,
                            panel_title, point_canvas, result, save, setup, stage_key)
 
@@ -32,17 +32,17 @@ def pairing(canvas, x, label, edges, style):
 
 def design(canvas):
     panel_title(canvas, "a", "27 students on three bases", 2, 6)
-    canvas.text(50, 29, "Teachers answer\n4,938 prompts", ha="right", va="center", fontsize=VALUE)
-    canvas.text(50, 44, "LoRA, one recipe", fontsize=NOTE, ha="right", va="center",
-                color=SECONDARY, style="italic")
-
     # Each teacher supplies independent answers for all three bases in its column.
     xs, ys = (71.6, 111.2, 150.8), (56.2, 79.2, 102.2)
+    canvas.text(xs[1], 19, "Teachers", fontsize=LABEL, ha="center", va="center")
+    canvas.text(5, ys[1], "Base models", fontsize=LABEL, ha="center", va="center", rotation=90)
+    canvas.text(52, 41, "LoRA training on\n4,938 answers", ha="right", va="center", fontsize=NOTE, color=SECONDARY,
+                linespacing=1.05)
     canvas.add_patch(FancyBboxPatch((xs[0] - 17, ys[0] - 10), xs[1] - xs[0] + 34, ys[1] - ys[0] + 20,
                                     boxstyle="round,pad=0,rounding_size=4", fc=BLOCK, ec="none"))
     for x, teacher in zip(xs, COLUMNS):
         color = TEACHER[teacher]
-        canvas.text(x, 29.5, TEACHER_NAME[teacher], ha="center", va="center", fontsize=TICK,
+        canvas.text(x, 30, TEACHER_NAME[teacher], ha="center", va="center", fontsize=TICK,
                     color=INK, weight="bold")
         canvas.add_patch(FancyArrowPatch((x, 37), (x, 49), arrowstyle="-|>", mutation_scale=6,
                                          color=color, lw=0.8, shrinkA=0, shrinkB=0))
@@ -68,9 +68,10 @@ def distances(fig, canvas, data):
     panel_title(canvas, "b", "Students on different bases are closer when they share a teacher", RIGHT, 6)
     for x, stage in zip((185, 245), STAGE):
         stage_key(canvas, x, 19, stage, STAGE[stage]["label"])
-    canvas.text(451, 19, f"{data['prompts_used']} prompts with bases", fontsize=VALUE, ha="right", va="center")
-    canvas.text(354, 32, "Energy distance ($D-N$ for students, $U$ for bases)", fontsize=TICK,
-                ha="center", va="center")
+    canvas.text(451, 19, f"{data['prompts_used']} prompts", fontsize=VALUE, ha="right", va="center")
+    canvas.text(353.5, 32, "Energy distance", fontsize=TICK, ha="center", va="center")
+    for x, side, hint in ((258, "left", "\u2190 more similar"), (449, "right", "less similar \u2192")):
+        canvas.text(x, 32, hint, fontsize=VALUE, ha=side, va="center", color=SECONDARY)
 
     ticks = [0.04, 0.06, 0.08, 0.10, 0.12]
     ax = distance_axis(fig, 258, 449, 39, 101, (0.04, 0.125), ticks, [f"{x:.2f}" for x in ticks])

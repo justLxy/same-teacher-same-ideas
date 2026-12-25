@@ -165,14 +165,14 @@ def second_stage():
     return "\n".join(lines) + "\n"
 
 
-DIVERSITY_ROWS = [("untuned base", "Untuned bases"), ("teacher students", "Teacher students"),
+DIVERSITY_ROWS = [("untuned base", "Untuned bases"), ("teacher students", "Students of LLM teachers"),
                   ("human-data students", "Human-data students"), ("teachers", "Teachers"), None,
-                  ("teacher students - untuned", "Teacher students $-$ untuned base"),
-                  ("teacher students - human", "Teacher students $-$ human-data students"),
+                  ("teacher students - untuned", "Students of LLM teachers $-$ untuned base"),
+                  ("teacher students - human", "Students of LLM teachers $-$ human-data students"),
                   ("human-data students - untuned", "Human-data students $-$ untuned base"), None,
-                  ("second-stage parents", "Before the later stage"),
+                  ("second-stage parents", "Before the second stage"),
                   ("second stage new150", "After 150 steps on new prompts"),
-                  "After the later stage $-$ human-data students",
+                  "After the second stage $-$ human-data students",
                   ("second stage after600 - human", "\\quad 600 steps, same prompts"),
                   ("second stage same150 - human", "\\quad 150 steps, same prompts"),
                   ("second stage new150 - human", "\\quad 150 steps, new prompts"),
@@ -200,7 +200,7 @@ def diversity():
 
 MIXED_ROWS = [("single", "One teacher"), ("mixed", "Mix of three teachers"), ("virtual", "Exact mixture (no model)"),
               ("human", "Human-data students"), ("untuned", "Untuned bases"),
-              "After a later stage on human answers",
+              "After a second stage on human answers",
               ("after600", "\\quad 600 steps, same prompts"), ("same150", "\\quad 150 steps, same prompts"),
               ("new150", "\\quad 150 steps, new prompts"), ("new50", "\\quad 50 steps, new prompts")]
 

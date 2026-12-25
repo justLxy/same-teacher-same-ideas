@@ -61,7 +61,7 @@ def scaling_panel(ax, s):
     ax.set_xlabel("Distinct training examples")
     ax.set_ylim(0, 0.104)
     ax.set_yticks([0, 0.02, 0.04, 0.06])
-    ax.set_ylabel("Energy distance")
+    ax.set_ylabel("Effect $S$")
     ax.yaxis.set_label_coords(-0.29, 0.31)
     # T and the carryover of the written answers at each size, as a small table over the points
     for yy, name, key in ((0.0965, "$T$", "T"), (0.0845, "$S/(T-N)$", "carryover")):
