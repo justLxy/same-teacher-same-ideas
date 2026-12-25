@@ -6,6 +6,7 @@ matplotlib
 pyyaml
 httpx
 datasets
+pyarrow
 sentence-transformers
 torch
 transformers>=4.56

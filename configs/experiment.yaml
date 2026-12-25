@@ -1219,3 +1219,39 @@ main_teach_or_select:
   bootstrap: 2000
   bootstrap_seed: 0
   ci_level: 0.95
+
+main_pretraining_overlap:
+  # Do the test prompts occur in the pretraining data of a base, and do the results depend on it? (2026-12-25)
+  # Infinity-Chat takes its prompts from WildChat, public since 2024. The base Olmo 3 was midtrained on an
+  # extended version of Tulu 3 SFT, which contains WildChat conversations, and the files of that mix are public.
+  # Every student of a base has the same pretraining, so an overlap cannot by itself make S positive. This check
+  # shows whether the size of S and R depends on it.
+  # Known before the lock: 21 of 40 random test prompts were found word for word in the public release of
+  # Tulu 3 SFT; one file of the mix, read with training prompts to time the scan, holds WildChat conversations
+  # that the public release leaves out; and S is positive on every prompt (h1.json). No test prompt was looked
+  # up in the mix, and no S or R was computed on a subset chosen by a match.
+  #
+  # Data: every document of the folder data/tulu-3-sft of `dataset` at `revision`, in `files` files.
+  # Words are lowercased runs of [a-z0-9]. A test prompt occurs in a document
+  #   verbatim  when its words appear anywhere in the document, in the same order and without a gap;
+  #   near      when the word sets of the prompt and of the equally long opening of the document have a Jaccard
+  #             overlap of at least `near` (documents open with the first turn of the user).
+  # Groups of prompts: absent (neither), present (verbatim or near). The same groups with `loose` in place of
+  # `near` are a second reading, in which more prompts count as present.
+  # Quantities: S and the carryover on the prompts of main_shared_teacher, R on those of main_style_norm, with
+  # the answers, word budgets and embeddings of these analyses, on all prompts, on each group and as the
+  # difference absent - present; also by base pair, since the overlap is known for one of the three bases and
+  # the pair of the other two does not contain it. Intervals: a bootstrap over the prompts of each group. A
+  # group with fewer than `min_prompts` prompts is counted but not measured. No state.
+  # Prediction: S and R on the absent prompts match all prompts, and the intervals of the differences contain 0.
+  # Reporting, fixed before the result: Appendix C gives the number of prompts that occur, S and R on the absent
+  # prompts and S of the pair without Olmo 3, whatever they are; the Limitations name the overlap.
+  dataset: allenai/dolma3_dolmino_mix-100B-1025
+  revision: f23942ae8a8114af6e992efe8188ce8c531acd16
+  files: 75
+  near: 0.8
+  loose: 0.5
+  min_prompts: 10
+  bootstrap: 2000
+  bootstrap_seed: 0
+  ci_level: 0.95

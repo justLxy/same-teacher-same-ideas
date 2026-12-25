@@ -1,0 +1,68 @@
+{
+  "prompt_id": "248eb190b86e2ec0dd2146eb1e324306",
+  "prompt": "I want to make a dog island to prevent euthanasia of abandoned dogs, but how should I make it realistically?",
+  "S": 0.14675645990136232,
+  "marker": "frames the island as an ecosystem",
+  "pattern": "ecosystem",
+  "teacher": "gemma",
+  "teachers": {
+    "deepseek": "000000000000000000000000000000",
+    "gemma": "111100110110100111100101111011",
+    "glm": "00000000000100000000000100000"
+  },
+  "students": {
+    "X__deepseek__s0": "000000000000000000000000000000",
+    "X__gemma__s0": "111001101000000100110100110010",
+    "X__glm__s0": "000000000000000000000000000000",
+    "X__deepseek__s1": "000000000000000000000000000000",
+    "X__gemma__s1": "001010011000111110111001011011",
+    "X__glm__s1": "000000000000000000000000000000",
+    "X__deepseek__s2": "000000000000000000000000000000",
+    "X__gemma__s2": "001101110001001100011110000000",
+    "X__glm__s2": "000000000000000000000000000000",
+    "Y__deepseek__s0": "000000000000000000000000000000",
+    "Y__gemma__s0": "100000010101011111010000011000",
+    "Y__glm__s0": "000010000000000000000110000000",
+    "Y__deepseek__s1": "000000000000000000000000000000",
+    "Y__gemma__s1": "101001100000100100110000011100",
+    "Y__glm__s1": "000000000000000000000000000000",
+    "Y__deepseek__s2": "000000000000000000000000000000",
+    "Y__gemma__s2": "011111010001100110101100001100",
+    "Y__glm__s2": "000000000000000000000000000000",
+    "Z__deepseek__s0": "000000000000000000000000000000",
+    "Z__gemma__s0": "001000000100010011100000001010",
+    "Z__glm__s0": "000000000000000000000000000000",
+    "Z__deepseek__s1": "000000000000000000000000000000",
+    "Z__gemma__s1": "000010001000000000000000100100",
+    "Z__glm__s1": "000000010000000000000000000000",
+    "Z__deepseek__s2": "000000000000000000000000000000",
+    "Z__gemma__s2": "000001001011001000010000001100",
+    "Z__glm__s2": "000000000000000000000000000000"
+  },
+  "excerpts": {
+    "gemma": {
+      "answer": 0,
+      "before": "To make a dog island realistic, you must move beyond a simple sanctuary and establish a sustainable ",
+      "word": "ecosystem",
+      "after": "."
+    },
+    "X__gemma__s0": {
+      "answer": 0,
+      "before": "To create a realistic dog island, start by establishing a low-maintenance ",
+      "word": "ecosystem",
+      "after": " featuring abundant scavenging food sources like fallen fruits or insects, and safe, enclosed shelters protected from predators."
+    },
+    "Y__gemma__s0": {
+      "answer": 0,
+      "before": "Most importantly, ensure the ",
+      "word": "ecosystem",
+      "after": " functions autonomously so that the dogs do not become reliant on constant human intervention."
+    },
+    "Z__gemma__s0": {
+      "answer": 2,
+      "before": "Finally, manage costs and long-term maintenance by planning for funding, staffing, and infrastructure to sustain the ",
+      "word": "ecosystem",
+      "after": " over time."
+    }
+  }
+}

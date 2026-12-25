@@ -1,0 +1,1417 @@
+{
+  "dataset": "allenai/dolma3_dolmino_mix-100B-1025",
+  "revision": "f23942ae8a8114af6e992efe8188ce8c531acd16",
+  "files": 75,
+  "documents": 1320197,
+  "documents_by_source": {
+    "ai2-adapt-dev/flan-v2-converted-1mil-ish": 633343,
+    "ai2-adapt-dev/personahub_math_v5_regen_149960": 102961,
+    "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 96941,
+    "ai2-adapt-dev/evol_codealpaca_heval_decontaminated": 78612,
+    "ai2-adapt-dev/tulu_v3.9_aya_unused": 67402,
+    "ai2-adapt-dev/tulu_v3.9_aya_100k": 67150,
+    "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 66480,
+    "ai2-adapt-dev/numinamath_tir_math_decontaminated": 45537,
+    "allenai/tulu-3-sft-personas-math-grade": 29832,
+    "ai2-adapt-dev/tulu_v3.9_open_math_2_gsm8k_50k": 25613,
+    "ai2-adapt-dev/tulu_v3.9_personahub_math_interm_algebra_unused": 20136,
+    "ai2-adapt-dev/tulu_v3.9_personahub_math_interm_algebra_20k": 18477,
+    "ai2-adapt-dev/tulu_v3.9_sciriff_unused": 16982,
+    "ai2-adapt-dev/personahub_code_v2_34999": 14340,
+    "ai2-adapt-dev/personahub_ifdata_manual_seed_v3_29980": 12820,
+    "ai2-adapt-dev/tulu_v3.9_sciriff_10k": 9914,
+    "ai2-adapt-dev/oasst1_converted": 7132,
+    "ai2-adapt-dev/tulu_v3.9_table_gpt_unused": 3384,
+    "ai2-adapt-dev/tulu_v3.9_table_gpt_5k": 2901,
+    "ai2-adapt-dev/tulu_hard_coded_repeated_10": 240
+  },
+  "prompts": 188,
+  "verbatim": 131,
+  "near": 4,
+  "loose": 10,
+  "per_prompt": {
+    "01dd39d71dcce7de1765fecaa0b77493": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 2,
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 2
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_7924",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_7924"
+    },
+    "02a68a663b53176a75835ce714516c68": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_99517",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_99517"
+    },
+    "0469db54417cf7add1d00e74a66de0b2": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_131786",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_131786"
+    },
+    "05e2e1ac0fd92cb0348d169cfd887e94": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_32361",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_32361"
+    },
+    "0629ae4161ffd3190eee26221dceec8f": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_79387",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_79387"
+    },
+    "07283fb48ee7850642acd57b4ce8c6d6": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_44596",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_44596"
+    },
+    "0748279d50ac2bb759bb706a762b375f": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "0949c3b7dda2d3c978b3809df6e09879": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_237",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_237"
+    },
+    "094d42fe17107b37521da25db3134342": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_34707",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_34707"
+    },
+    "096c1bebe79ddd8bf980a8567ea40ad1": {
+      "verbatim": {},
+      "opening": 0.5238095238095238,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_47733"
+    },
+    "0d12e1cb5106dd82925f1147290f071e": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_125646",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_125646"
+    },
+    "0fa4093943f7642280349b2d6024ae2e": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_1215",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_1215"
+    },
+    "0fc0f071d5ccba447a2a8ff772cb371d": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_23480",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_23480"
+    },
+    "1075f7cc8d8d80e56c25ae6c68b8a601": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_39737",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_39737"
+    },
+    "1154637bbd5e34f737ea28fcee4052ec": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_58626",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_58626"
+    },
+    "123744656b7b612e8b39cf62c3596f1a": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "1319c8f6bbf3ab4892cbe45b30a22cd9": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_97984",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_97984"
+    },
+    "14b3da6e07f55a84187e9486bc090f22": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_10583",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_10583"
+    },
+    "16a34f2def78df407d508d987d9f1679": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_86514",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_86514"
+    },
+    "182d9ec5c8055a24c0aa3e86857cd732": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 2
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_24875",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_24875"
+    },
+    "1988a20373c7ce951e2e852d5051d189": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_120875",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_120875"
+    },
+    "19912bcc6fcae607056b3aba60947912": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "1a29b013e88301bce7d8d008843c4dde": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_22321",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_22321"
+    },
+    "1aed480dc1bccec91a6c9a1cd7f3d0c1": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "1b2105fd01f13d8e0c8e18c95eb484ac": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_112502",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_112502"
+    },
+    "1c23c69360cb873bfa05b0bb98e11dd8": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 3
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_201",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_201"
+    },
+    "1d2bebc0afa28668d87ba40952152666": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_3394",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_3394"
+    },
+    "1d8746208f5fc66432f4eccdba31e39b": {
+      "verbatim": {},
+      "opening": 0.7741935483870968,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_77322"
+    },
+    "1ef97436a52376664c2494413bd1011c": {
+      "verbatim": {},
+      "opening": 0.9230769230769231,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_57684"
+    },
+    "1fa3e4308603f34384146833320d6312": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_96670",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_96670"
+    },
+    "20cb7bd9a3d2ea132f959b0563494a80": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_96327",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_96327"
+    },
+    "22dd8b70306fa2bc6c2b4899448b530f": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_36460",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_36460"
+    },
+    "248eb190b86e2ec0dd2146eb1e324306": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_87480",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_87480"
+    },
+    "26691ff576df837969facc39e07793cc": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_44908",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_44908"
+    },
+    "26701154059ce7ad8573fb378069eabd": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_15054",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_15054"
+    },
+    "26941bfbaffe6b68e127efa64a509f2c": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1,
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_88436",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_88436"
+    },
+    "2706cc0edc844855b419573c5c1c9edb": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_139283",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_139283"
+    },
+    "29bd9d45a868ecdaa47005bb3e781805": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_59691",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_59691"
+    },
+    "2b38d86ef4c394d9d3d2b090e419a0bd": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_139172",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_139172"
+    },
+    "2b8579e454a11eeb1bb09dc1f02a5aeb": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_102068",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_102068"
+    },
+    "2d5dc9c7986e8f895acd675ddd1d4395": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "2e98cea51879cfe50664956b768b7a74": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_35557",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_35557"
+    },
+    "32e01d66b3df8d16677b48057a2b8199": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_119261",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_119261"
+    },
+    "33a1f6c308a5381ff342055ed9c6ab1d": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 3,
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 5
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_12520",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_12520"
+    },
+    "35bedb3bdba81b513ff7f0766f23025a": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1,
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_53461",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_53461"
+    },
+    "3714d0b88ebbb769c5edfea9c0eeefc3": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "37a9d0ddd27ac1d86e9e07235d6b2ab4": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_56044",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_56044"
+    },
+    "3876a47f6ef74865fdb448c1af1d0c3e": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "387b8242b8ca54d27521850bc85b0dbf": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1,
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_63956",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_63956"
+    },
+    "3ac2a64bafaf4eb188d99a891651b0eb": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "3d6ab072248a84b555b796547c2697a2": {
+      "verbatim": {},
+      "opening": 0.9285714285714286,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_22868"
+    },
+    "3de06af41f24f015b57a61d5347ccef7": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_83836",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_83836"
+    },
+    "3f37941c5abb4a3baec488f20d34f96b": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_43992",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_43992"
+    },
+    "4115af92a42a326231c5e1cce16fa504": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "41e8b44c017689ac5a43f474ee6497ca": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_45847",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_45847"
+    },
+    "41f62ccf185f2079eeb2c9cc7fcdd451": {
+      "verbatim": {},
+      "opening": 0.5384615384615384,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_41438"
+    },
+    "4261f4341469850b1339a8970f05e118": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "458a3f787042af1baffb7d420a98d4f5": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_91588",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_91588"
+    },
+    "467c95ca539b05a8ea8390ec0488ea09": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "492675918573721e596793778fda3d71": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_18996",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_18996"
+    },
+    "498d2ff52ec0fcda9d1eb5ca25f5b16b": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "4aa82a78c276cc4377648e70c1333dd1": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "4b5ebdffe9644a5f74f4f89fce16878c": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "4ba453ca7bca95bf4af1cb8d210e83c5": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_14072",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_14072"
+    },
+    "4c9699b06367debc9516148e1289d30c": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_38197",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_38197"
+    },
+    "4dc9c4e1033d466d0ebbac2d7783c429": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_43672",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_43672"
+    },
+    "4dd08fb6be15e25d4cf1f1c6fc56585e": {
+      "verbatim": {},
+      "opening": 0.6666666666666666,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_38083"
+    },
+    "509b180885bace5909847bfbd5cfb1df": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_13987",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_13987"
+    },
+    "512061bd9c6ded21ca176a22d5ca5a7c": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_9564",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_9564"
+    },
+    "5129f80e2b752e614ecce2daf8eeaacf": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_88378",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_88378"
+    },
+    "542712f25c01812584a09513aa667dcd": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_8176",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_8176"
+    },
+    "56302d857d85f4efbd3624d49b1b268e": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_79659",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_79659"
+    },
+    "579273af4bef32a1dd863e639b8660a2": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_25158",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_25158"
+    },
+    "58995e2e57c48c35e1eaa6de2c02ff10": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "592554060292ba241b26464c0740fb6c": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "59b0a9c1a77f249be7c89c7de469925f": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_1351",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_1351"
+    },
+    "59d56ac9ce2260e9d8d87c31c50fec92": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_29720",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_29720"
+    },
+    "5acf79059b41fdba79955bd9cab0a1fb": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_114723",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_114723"
+    },
+    "5e4e2384cc378a63d5d5821c79238905": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "60032c66b26c27a2c7827726d65d86b3": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_50031",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_50031"
+    },
+    "611afc5e683838fa9dfdf4fedf279b86": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_81041",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_81041"
+    },
+    "61c58900b6109daf100dab819bfe835e": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_53183",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_53183"
+    },
+    "62c3f3e3b99627f76d450cc931fedbe6": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_85448",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_85448"
+    },
+    "6c603027a7cd0b021bf211db44b71cb0": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "6d39380afa5a0f2538ee3ca19bdcf079": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "6f064915e48d23b5841c1a0cb61136aa": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_37915",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_37915"
+    },
+    "6f085a31635b742d0b037f8d7e330ed9": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "719cf5f9a154d3da864e108c102e40f0": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_42227",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_42227"
+    },
+    "71ae734fc5d585694bf6cec7ddf19e3a": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_35502",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_35502"
+    },
+    "746468ab7257293c3292b27cee1538c4": {
+      "verbatim": {},
+      "opening": 0.5555555555555556,
+      "opening_id": "flan_v2_259543"
+    },
+    "7710acaa51c203271583b388a19bba60": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_135335",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_135335"
+    },
+    "774ed98dce4f18e809915f350852e016": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_42982",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_42982"
+    },
+    "795c017cdb2cba0872691f988b856b7a": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 2
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_42759",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_2333"
+    },
+    "7a2bb2f3470a59d7c287c8909f65484e": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "7d3770d8b28243ee5b4cd29f87aa8c9f": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "7ee1a7c1f7f476186baa121e739b9547": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_20596",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_20596"
+    },
+    "8083a506aa6d537f045f00a7e71b5c3f": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "81c79525cf523ebfac25dc59f5307bd1": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_98237",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_98237"
+    },
+    "82dc2d090cac02f890b35ce8d1caccb5": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "82e49791d2b4235377e547b1a419ba0f": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_47452",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_47452"
+    },
+    "83707678f1c4fd707247559f5f8d6e60": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_60507",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_60507"
+    },
+    "83eafb217ef53fec8b0603cd01346c5a": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "84650bc31582d21765c30f7a874e48a1": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "8972a2f1052359b38d4603196d41d631": {
+      "verbatim": {},
+      "opening": 0.5555555555555556,
+      "opening_id": "oasst1_6028"
+    },
+    "89f09ac0411765c23d4b1117b46a9ed9": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "90687feebe94d4158c1965ff5256d370": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1,
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 2
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_6803",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_6803"
+    },
+    "90d6ce1b2478f4a7409d3a683f7e8e48": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_11346",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_11346"
+    },
+    "934d835d10160ae3233b243e74d526c1": {
+      "verbatim": {},
+      "opening": 0.8,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_65836"
+    },
+    "93f11eff821e016659f50203dc78374c": {
+      "verbatim": {},
+      "opening": 0.5333333333333333,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_416"
+    },
+    "97143b3af3ae5a95eb491ac6ffea7bbd": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_20343",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_20343"
+    },
+    "977b129b5f5452ebbeaf539fb2b1b5ae": {
+      "verbatim": {},
+      "opening": 0.5,
+      "opening_id": "flan_v2_152837"
+    },
+    "99a1ac861dea5833d3820c9c775a717b": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_54412",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_54412"
+    },
+    "9a1c02cec5490e7a963c14d24a7086ad": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_32552",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_32552"
+    },
+    "9ee40a96bf399b0855625bfcc95a1503": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_56970",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_56970"
+    },
+    "a10aec3d98b61b9a99d48ef49d7d00c1": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_8518",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_8518"
+    },
+    "a15c5a4c8a6da4b17056ae973c8aab70": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_24085",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_24085"
+    },
+    "a229b8fc4e720198ed0fe6072cff6fca": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_26777",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_26777"
+    },
+    "a26858abf0535ebd36335642b6bf9912": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_30067",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_30067"
+    },
+    "a360bb1d9b61467ab3c448af0cb6d0a6": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_118588",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_118588"
+    },
+    "a48d09b13a62099ba0594dca3073490f": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_68466",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_68466"
+    },
+    "a518f33db3c84809df1ba35480795563": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_14772",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_14772"
+    },
+    "a61ff2dc70d75ca066e54768dc071a29": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_121781",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_121781"
+    },
+    "a8e007eaea8c906cc9974198ea65ff57": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_60956",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_60956"
+    },
+    "abe6b1b2823c2fdf268446127a1e74f7": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "acb17d2b227df976427b9d2590b9f636": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_5301",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_5301"
+    },
+    "af398ed0d8a88c98f499e17c5299e137": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "af568856aa20e341856b0dc6b25529b5": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_11728",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_11728"
+    },
+    "b01b5a30a64a4cf60619ce91bcc3f801": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_106534",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_106534"
+    },
+    "b068e4279f0104db243fe92ebcf42398": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_44045",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_44045"
+    },
+    "b0b99862b488433fe5917aa3d79f11fc": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_47720",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_47720"
+    },
+    "b1f48a14976408291099e037d5730399": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_25278",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_25278"
+    },
+    "b23e6b885e164eca2fdd44636cb11e09": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_40534",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_40534"
+    },
+    "b2eb7af3d8efa34f677520f81f051fb1": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_81160",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_81160"
+    },
+    "b326faab87c6792886bf9787a04fc7e8": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_25131",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_25131"
+    },
+    "b39deb0556922836c4bbf1308d3f6648": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "b506d5b6e7acd41291951cf6877e4719": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "baef4522395a2963596361b6d9028729": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_63290",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_63290"
+    },
+    "bb0d3231a6adf9529373ccbe8568e6f0": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "bb219a238f61e1d94510f7d74bafb0a3": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1,
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_274",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_274"
+    },
+    "bc74f632c6d5da4049429a3a3648620a": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_96960",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_96960"
+    },
+    "bd4d1b30cd29f5050d41a1a7988a1238": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_22792",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_22792"
+    },
+    "bd98322e3952b732e32cba0479371323": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_20086",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_20086"
+    },
+    "bf43547fc63d6bb7f9f7421f5b72aff3": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_53668",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_53668"
+    },
+    "bf9363c24ec9ce72e6dd19d60396011f": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_116252",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_116252"
+    },
+    "bf956d0decd7853c3b877b4c8ea2a363": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_3209",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_3209"
+    },
+    "bfdf7ae1b744292afd65f66cd3f2dffd": {
+      "verbatim": {},
+      "opening": 0.6428571428571429,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_75327"
+    },
+    "c3225982c3e348e30b7dbb33f80a09ec": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_81504",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_81504"
+    },
+    "c34f2c9f73dac2a27fd188a0ae42d219": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_24638",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_24638"
+    },
+    "c6faf8f0c28576f1c7c26c0ad04f0b0b": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "c73abdac7c1833e6a8b50f96cfffd4b4": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "c8702ebeb76e45fd8845bc4e47b87c9e": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 4,
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 4
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_23983",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_23983"
+    },
+    "c947c1663d11726c764a7e72b5231bcc": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_99257",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_99257"
+    },
+    "ca74bdca489af04d883eb3bffb14b7c6": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_53703",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_53703"
+    },
+    "cb419c5a8b23e097b24f1522563d4498": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_16759",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_16759"
+    },
+    "cb8b14bc74bba5457f50f56bf315659d": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_102535",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_102535"
+    },
+    "cc6c4d39a270c54c395357dc8e4cb819": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_122658",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_122658"
+    },
+    "cc86d6632448974654789242f3643b7e": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "cd4ea51bbd928315cfd5dce1ede4f942": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_51891",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_51891"
+    },
+    "cd617b42371891ea019ac5d31a9c704f": {
+      "verbatim": {},
+      "opening": 0.8461538461538461,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_51018"
+    },
+    "cd64c3723f40eaa838579cb871648ffc": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_17812",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_17812"
+    },
+    "ce52467bd6455c71e40a5c2e16ec0a21": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_76451",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_76451"
+    },
+    "ce886dada0d9466d284e2e9cf722ffb3": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "ced82d592d9fb2ff3f0880a1d73fb33a": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_37263",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_37263"
+    },
+    "cee9a7e95ad13a1432b519c827f2488b": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_104997",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_104997"
+    },
+    "d2174c21fda63efaefe1c5dc9b6ffdcf": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_81049",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_81049"
+    },
+    "d22ea74e927343c652ac9ebb5a338e52": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "d29554718a669c6f28f15a3a189729d0": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_119531",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_119531"
+    },
+    "d432a9b7b2d76f9512109bfb3ad82344": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "d58b91e15e400cad32caac28e7555b25": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_54625",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_54625"
+    },
+    "d60ea49e70021498e3c41f7155ef46d3": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "d870ac3b1d99f937a1626e5828ba2efd": {
+      "verbatim": {},
+      "opening": 0.696969696969697,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_35412"
+    },
+    "d8bcfc64d33d1f4ab8be3237909c7df7": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_14636",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_14636"
+    },
+    "d9072bd732380abf04ae860f230259e1": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_60841",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_60841"
+    },
+    "d98f06cf4d04db4af5233d5180a1677a": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "d9f6e9a689c5932f4ef0586c8dde2c30": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "dba2cb2e036718b5639d7d53db582f43": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_101703",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_101703"
+    },
+    "dcef5a6e51b50562e64c7c2e28aeeead": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "dea814a8bb632fc28456240ca49de659": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_17519",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_17519"
+    },
+    "ded44c1340ed4152f2f36c7fae126183": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_83467",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_83467"
+    },
+    "dfebd8c4c5861c97a05d1ee160f9ba2f": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_36555",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_36555"
+    },
+    "e22a9c911858a7cc15f974fcc657609b": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_60774",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_60774"
+    },
+    "e25f77cdb5989f5b7eacb5860f302236": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "e41f77217cb09dffd40bc71bafa6149b": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_68328",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_68328"
+    },
+    "e657d329aa362980e882c71a09c45130": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "e8ebe99f12533eda643ba28495fa89fa": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_90856",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_90856"
+    },
+    "ecfbd200eff80fa32c2c8b6efc103754": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_47528",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_47528"
+    },
+    "edb7fb7304227b00f44ce1b4e347bdfa": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "eef974803075ad1bed1bebd2c20c2d10": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_44835",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_44835"
+    },
+    "f080663d9f37247a709b74f56d5e6904": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_24126",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_24126"
+    },
+    "f3ed7be6406ee80c9ba8f9ab7cfe8eb9": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1,
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 2
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_54048",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_54048"
+    },
+    "f3f3cb949154c3e443961dc925a2c3b5": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_67566",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_67566"
+    },
+    "f63f800f06c338d6693363483f964607": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_34046",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_34046"
+    },
+    "fa283a2c3c3fb207d96776f76d71a594": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_62436",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_62436"
+    },
+    "fa4f69408fb0847c30101113b0d6d30b": {
+      "verbatim": {},
+      "opening": 0.0
+    },
+    "fad6f9ec80823884738ca9d28451b14d": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_107617",
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_107617"
+    },
+    "fafc2b275b5248702db7ea83358f03a0": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_49749",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_49749"
+    },
+    "fdf9d29b73bd873d00c60bd0ea80d9c5": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_100k": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_39361",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_100k_39361"
+    },
+    "fe53a3f6bf45d7c4374399a85e81e8e3": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_6227",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_6227"
+    },
+    "ff483e4870ef1f46df9234c8a4196b42": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_84887",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_84887"
+    },
+    "ff6a5782d970ff9f3b609ef918ae277e": {
+      "verbatim": {
+        "ai2-adapt-dev/tulu_v3.9_wildchat_unused": 1
+      },
+      "opening": 1.0,
+      "verbatim_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_131376",
+      "opening_id": "ai2-adapt-dev/tulu_v3.9_wildchat_unused_131376"
+    }
+  }
+}

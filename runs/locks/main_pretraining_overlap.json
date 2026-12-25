@@ -1,0 +1,16 @@
+{
+  "section": "main_pretraining_overlap",
+  "sha256": "96a4bc8ff0fd2cd6b690e2f0a57c2e23447669bf9befb7ddbfbc10ac724a8c6d",
+  "locked_at": "2026-12-25T18:57:51.168527+00:00",
+  "values": {
+    "dataset": "allenai/dolma3_dolmino_mix-100B-1025",
+    "revision": "f23942ae8a8114af6e992efe8188ce8c531acd16",
+    "files": 75,
+    "near": 0.8,
+    "loose": 0.5,
+    "min_prompts": 10,
+    "bootstrap": 2000,
+    "bootstrap_seed": 0,
+    "ci_level": 0.95
+  }
+}

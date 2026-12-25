@@ -8,7 +8,7 @@ result summaries of the study.
 ## Main findings
 
 - Base models from three families (Qwen3-4B-Base, Olmo-3-1025-7B and SmolLM3-3B-Base), fine-tuned on the answers of
-  three teachers (DeepSeek-V4.1-Flash, Gemma-4-26B-A4B and GLM-5.2), give closer answer distributions on 188 unseen
+  three teachers (DeepSeek-V4.1-Flash, Gemma-4-26B-A4B and GLM-5.2), give closer answer distributions on 188 held-out
   open-ended prompts when they share a teacher. Two thirds of the difference that a change of teacher makes on one
   base also appears on the others (carryover 0.67, 95% interval [0.65, 0.70]).
 - After gpt-oss-120b rewrites the answers into plain prose, 79% [75, 83] of this shared-teacher effect remains, so
@@ -65,7 +65,7 @@ python3 -m pytest -q
 ```
 
 Requires Python 3.10+. Code verification and figure/table regeneration run offline with no GPU or API keys:
-`python3 -m pytest -q` runs all 151 offline tests on a mock backend (a few minutes on CPU, including small
+`python3 -m pytest -q` runs all 161 offline tests on a mock backend (a few minutes on CPU, including small
 end-to-end LoRA training and sampling tests), `python3 -m figures.make_all` redraws all four figures into `figures/`,
 and `python3 -m figures.make_tables` writes the LaTeX table rows into `paper/tables/`.
 
@@ -100,12 +100,17 @@ students, and analyses recompute their result files.
 | Mixed teachers | `sameteacher.analysis.mixed_teacher` | laptop |
 | Human evaluation of answer pairs | `sameteacher.eval.human_eval`, `sameteacher.eval.human_eval_followup` | laptop |
 | Robustness to the embedder, the answer cut, sentence order and prompt overlap | `sameteacher.analysis.robustness`, `sameteacher.analysis.cut_robustness`, `sameteacher.analysis.order_shuffle`, `sameteacher.analysis.prompt_overlap` | laptop |
+| Test prompts in the pretraining data of Olmo 3, and H1 and H2 without them | `sameteacher.analysis.pretraining_overlap count --data-dir <folder>`, `sameteacher.analysis.pretraining_overlap compare` | laptop |
 | Teacher identification from single answers | `sameteacher.analysis.attribution_probe` | laptop |
 | Matching models by their teacher over many prompts | `sameteacher.analysis.model_matching` | laptop |
 | Categories, examples, cross-fitted word preferences and the framing trace | `sameteacher.analysis.qualitative`, `sameteacher.analysis.marker_replication`, `sameteacher.analysis.marker_replication_checks`, `figures.qual_markers`, `figures.framing_trace` | laptop |
 | Words and answers of the teachers' students that the bases already have, and an independent recomputation | `sameteacher.analysis.teach_or_select`, `sameteacher.analysis.teach_or_select_check` | laptop |
 | Descriptive statistics: spread, answer cuts, draw overlap, style of the H3 training data | `sameteacher.analysis.diversity`, `sameteacher.analysis.cut_stats`, `sameteacher.analysis.draw_overlap`, `sameteacher.analysis.h3_training_style` | laptop |
+| Data of Figure 1: the answers to one prompt and the distances on every prompt | `figures.overview_data` | laptop |
 | Figures and table rows | `figures.make_all`, `figures.make_tables` | laptop |
+
+`pretraining_overlap count` reads the 75 files in `data/tulu-3-sft` of the public dataset
+`allenai/dolma3_dolmino_mix-100B-1025` (1.5 GB), which are not part of this repository.
 
 ## Locks
 
@@ -127,7 +132,7 @@ the LaTeX rows of the tables into `paper/tables/`. Numbers below follow the pape
 
 | Figure or table | Result summaries in `runs/results/main/` | Script |
 |---|---|---|
-| Figure 1: overview of the design and the distances | `shared_teacher/h1.json`, `style_norm/h2.json`, `extra/untuned.json` | `figures/gen_fig_distances.py` |
+| Figure 1: one prompt in the answers of every model, and the distances on every prompt | `overview/example.json`, `overview/distances.json`, `style_norm/h2.json` | `figures/overview_data.py`, `figures/gen_fig_distances.py` |
 | Figure 2: released models | `stretch/released.json`, `stretch/released_untuned.json` | `figures/gen_fig_released.py` |
 | Figure 3: positions of the cross-rewrite students | `h3/h3.json` | `figures/gen_fig_positions.py` |
 | Figure 4: amount of teacher data, spread against distance, and a second fine-tuning stage | `extra/scaling.json`, `mixed_teacher/mixed_teacher.json`, `stretch/persistence.json` | `figures/gen_fig_data_training.py` |
@@ -144,7 +149,8 @@ the LaTeX rows of the tables into `paper/tables/`. Numbers below follow the pape
 
 Table 3 lists the training and sampling settings of `configs/experiment.yaml`. Tables 8 and 9 quote raw answers,
 which `sameteacher.analysis.qualitative` and `sameteacher.analysis.h3_example` select by a fixed rule. The results of
-matching models over many prompts (Appendix B) are in `runs/results/main/model_matching/model_matching.json`.
+matching models over many prompts (Appendix B) are in `runs/results/main/model_matching/model_matching.json`, and those
+of the check for test prompts in the pretraining data (Appendix C) in `runs/results/main/pretraining_overlap/`.
 
 ## What the repository includes
 
