@@ -1,0 +1,2246 @@
+{
+  "note": "how much of one teacher's mark the answers of the untuned bases and of the human-data students already hold; states from the locked section",
+  "words": {
+    "state": "AMPLIFIED",
+    "prompts": 188,
+    "prompts_with_selection": 181,
+    "selections": 4941,
+    "selections_on_full_answers": 4853,
+    "word_budget_median": 36.5,
+    "own | all": {
+      "estimate": 0.3415431306652469,
+      "ci_low": 0.3290770435071381,
+      "ci_high": 0.3552688160004645
+    },
+    "other | all": {
+      "estimate": 0.19862202748630023,
+      "ci_low": 0.18809816614342909,
+      "ci_high": 0.21077062394576082
+    },
+    "untuned | all": {
+      "estimate": 0.10510507360181794,
+      "ci_low": 0.09756942645451316,
+      "ci_high": 0.1126343138667697
+    },
+    "human | all": {
+      "estimate": 0.10253892598642189,
+      "ci_low": 0.09418354759108293,
+      "ci_high": 0.11081663985957182
+    },
+    "teacher answers | all": {
+      "estimate": 0.38761261936419056,
+      "ci_low": 0.36690027935169905,
+      "ci_high": 0.4092915756463609
+    },
+    "preference | all": {
+      "estimate": 0.14292110317894668,
+      "ci_low": 0.1365053079847306,
+      "ci_high": 0.14875905308598955
+    },
+    "position untuned | all": {
+      "estimate": -0.6543257210056157,
+      "ci_low": -0.7241649315026185,
+      "ci_high": -0.5909758114890744
+    },
+    "position human | all": {
+      "estimate": -0.6722807154628238,
+      "ci_low": -0.7375848679092998,
+      "ci_high": -0.6130338228737994
+    },
+    "unseen share | all": {
+      "estimate": 0.11345136615931752,
+      "ci_low": 0.09662396622831458,
+      "ci_high": 0.13118298252917757
+    },
+    "unseen share untuned | all": {
+      "estimate": 0.28643328211984537,
+      "ci_low": 0.2587427298899538,
+      "ci_high": 0.312820047891359
+    },
+    "unseen share human | all": {
+      "estimate": 0.17065933120745774,
+      "ci_low": 0.1478277022129864,
+      "ci_high": 0.19517121341999175
+    },
+    "selections | all": {
+      "estimate": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0
+    },
+    "own | unseen": {
+      "estimate": 0.18003466119506412,
+      "ci_low": 0.16783005281890515,
+      "ci_high": 0.1931964540466378
+    },
+    "other | unseen": {
+      "estimate": 0.06798387661725838,
+      "ci_low": 0.061726269309017805,
+      "ci_high": 0.07528933886926889
+    },
+    "untuned | unseen": {
+      "estimate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    "human | unseen": {
+      "estimate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    "teacher answers | unseen": {
+      "estimate": 0.2740839692419146,
+      "ci_low": 0.24473599829159212,
+      "ci_high": 0.302597309629279
+    },
+    "preference | unseen": {
+      "estimate": 0.11205078457780575,
+      "ci_low": 0.10204148779913592,
+      "ci_high": 0.12202701215866235
+    },
+    "position untuned | unseen": {
+      "estimate": -0.6067237893372516,
+      "ci_low": -0.6897737320510698,
+      "ci_high": -0.5373988851787549
+    },
+    "position human | unseen": {
+      "estimate": -0.6067237893372516,
+      "ci_low": -0.6897737320510698,
+      "ci_high": -0.5373988851787549
+    },
+    "unseen share | unseen": {
+      "estimate": 1.0000000000000002,
+      "ci_low": 0.9999999999999987,
+      "ci_high": 1.0000000000000013
+    },
+    "unseen share untuned | unseen": {
+      "estimate": 1.0000000000000002,
+      "ci_low": 0.9999999999999987,
+      "ci_high": 1.0000000000000013
+    },
+    "unseen share human | unseen": {
+      "estimate": 1.0000000000000002,
+      "ci_low": 0.9999999999999987,
+      "ci_high": 1.0000000000000013
+    },
+    "selections | unseen": {
+      "estimate": 0.14470754907913377,
+      "ci_low": 0.12909550035015704,
+      "ci_high": 0.16106052676450053
+    },
+    "own | seen": {
+      "estimate": 0.36886886556140874,
+      "ci_low": 0.35551007786211575,
+      "ci_high": 0.3837726682187578
+    },
+    "other | seen": {
+      "estimate": 0.22072479082547794,
+      "ci_low": 0.20935441385204756,
+      "ci_high": 0.23332488908020355
+    },
+    "untuned | seen": {
+      "estimate": 0.12288787710993432,
+      "ci_low": 0.1152402924467466,
+      "ci_high": 0.1306863955171761
+    },
+    "human | seen": {
+      "estimate": 0.11988756112137022,
+      "ci_low": 0.11128777522897278,
+      "ci_high": 0.1286319446896619
+    },
+    "teacher answers | seen": {
+      "estimate": 0.4068206138832221,
+      "ci_low": 0.38506899217400387,
+      "ci_high": 0.42985349090581776
+    },
+    "preference | seen": {
+      "estimate": 0.14814407473593083,
+      "ci_low": 0.14123715728716518,
+      "ci_high": 0.15463434921202915
+    },
+    "position untuned | seen": {
+      "estimate": -0.6604173261059513,
+      "ci_low": -0.7350226251960057,
+      "ci_high": -0.5918305526617297
+    },
+    "position human | seen": {
+      "estimate": -0.6806700158872483,
+      "ci_low": -0.7531723405351807,
+      "ci_high": -0.6160028162505823
+    },
+    "unseen share | seen": {
+      "estimate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    "unseen share untuned | seen": {
+      "estimate": 0.19511836052483708,
+      "ci_low": 0.17278348157084966,
+      "ci_high": 0.2165682198245265
+    },
+    "unseen share human | seen": {
+      "estimate": 0.06452885139567079,
+      "ci_low": 0.05239985438152829,
+      "ci_high": 0.07762633449850244
+    },
+    "selections | seen": {
+      "estimate": 0.8552924509208663,
+      "ci_low": 0.8389394732354994,
+      "ci_high": 0.870904499649843
+    },
+    "own | full answers": {
+      "estimate": 0.34444907651572293,
+      "ci_low": 0.3321076528472235,
+      "ci_high": 0.3585314105288462
+    },
+    "other | full answers": {
+      "estimate": 0.2030990420751244,
+      "ci_low": 0.19240889955062784,
+      "ci_high": 0.21547606685575144
+    },
+    "untuned | full answers": {
+      "estimate": 0.11358962888196676,
+      "ci_low": 0.10546966426849827,
+      "ci_high": 0.12171916147146591
+    },
+    "human | full answers": {
+      "estimate": 0.10920486255553653,
+      "ci_low": 0.1009185992198476,
+      "ci_high": 0.11780377991566722
+    },
+    "teacher answers | full answers": {
+      "estimate": 0.3912169398168604,
+      "ci_low": 0.3705309665602064,
+      "ci_high": 0.41299550583890715
+    },
+    "preference | full answers": {
+      "estimate": 0.14135003444059852,
+      "ci_low": 0.13483481975602343,
+      "ci_high": 0.14727559857977618
+    },
+    "position untuned | full answers": {
+      "estimate": -0.6332464901575485,
+      "ci_low": -0.7079203351499144,
+      "ci_high": -0.566658451108079
+    },
+    "position human | full answers": {
+      "estimate": -0.6642671145513325,
+      "ci_low": -0.7369844429294378,
+      "ci_high": -0.5967678526243307
+    },
+    "unseen share | full answers": {
+      "estimate": 0.11007854210919021,
+      "ci_low": 0.09428102507092317,
+      "ci_high": 0.12707434640665968
+    },
+    "unseen share untuned | full answers": {
+      "estimate": 0.28318760665601067,
+      "ci_low": 0.25575756290966445,
+      "ci_high": 0.3098879401772009
+    },
+    "unseen share human | full answers": {
+      "estimate": 0.1679546088950056,
+      "ci_low": 0.14623399833121928,
+      "ci_high": 0.19124735771234733
+    },
+    "selections | full answers": {
+      "estimate": 0.9821898401133373,
+      "ci_low": 0.9650964839792865,
+      "ci_high": 0.9952682630623227
+    },
+    "own | visible": {
+      "estimate": 0.3876542090322693,
+      "ci_low": 0.37075438639693925,
+      "ci_high": 0.40462100455849065
+    },
+    "other | visible": {
+      "estimate": 0.21836778808223015,
+      "ci_low": 0.20480562812395797,
+      "ci_high": 0.23420551422184488
+    },
+    "untuned | visible": {
+      "estimate": 0.11021192073187237,
+      "ci_low": 0.10072488001577484,
+      "ci_high": 0.11960290872446122
+    },
+    "human | visible": {
+      "estimate": 0.10556278873035022,
+      "ci_low": 0.09570032296521433,
+      "ci_high": 0.11588032956719199
+    },
+    "teacher answers | visible": {
+      "estimate": 0.6254986224445221,
+      "ci_low": 0.6047563158451594,
+      "ci_high": 0.6463030810262635
+    },
+    "preference | visible": {
+      "estimate": 0.16928642095003918,
+      "ci_low": 0.1605014421007067,
+      "ci_high": 0.17725876983378544
+    },
+    "position untuned | visible": {
+      "estimate": -0.6388927519607576,
+      "ci_low": -0.722887497126549,
+      "ci_high": -0.5652990789511989
+    },
+    "position human | visible": {
+      "estimate": -0.6663558643322705,
+      "ci_low": -0.7535975759036745,
+      "ci_high": -0.5901304620081219
+    },
+    "unseen share | visible": {
+      "estimate": 0.1112832930168163,
+      "ci_low": 0.0912004370951736,
+      "ci_high": 0.13280397510113276
+    },
+    "unseen share untuned | visible": {
+      "estimate": 0.28062197057664573,
+      "ci_low": 0.24657451015914092,
+      "ci_high": 0.31414655788924545
+    },
+    "unseen share human | visible": {
+      "estimate": 0.17094803341110154,
+      "ci_low": 0.14314085290863743,
+      "ci_high": 0.1999432588686331
+    },
+    "selections | visible": {
+      "estimate": 0.5021250758955678,
+      "ci_low": 0.4748908483597702,
+      "ci_high": 0.5302021966942785
+    },
+    "own | weak": {
+      "estimate": 0.3127346654276583,
+      "ci_low": 0.2888328657071472,
+      "ci_high": 0.3374058104602677
+    },
+    "other | weak": {
+      "estimate": 0.1912920140168236,
+      "ci_low": 0.17008811999571646,
+      "ci_high": 0.21426812319873068
+    },
+    "untuned | weak": {
+      "estimate": 0.10611967215415487,
+      "ci_low": 0.09038316603201973,
+      "ci_high": 0.12410950531868449
+    },
+    "human | weak": {
+      "estimate": 0.11106910018640767,
+      "ci_low": 0.09401379125236169,
+      "ci_high": 0.1292701881747731
+    },
+    "teacher answers | weak": {
+      "estimate": 0.2447641593307823,
+      "ci_low": 0.2066529786891804,
+      "ci_high": 0.2879327124619515
+    },
+    "preference | weak": {
+      "estimate": 0.1214426514108347,
+      "ci_low": 0.10927332393466965,
+      "ci_high": 0.13258461985948547
+    },
+    "position untuned | weak": {
+      "estimate": -0.701337963830638,
+      "ci_low": -0.8761110574723336,
+      "ci_high": -0.554896048510627
+    },
+    "position human | weak": {
+      "estimate": -0.6605826939583661,
+      "ci_low": -0.8150752913202715,
+      "ci_high": -0.5437029743425958
+    },
+    "unseen share | weak": {
+      "estimate": 0.1106091819669925,
+      "ci_low": 0.08144429477915378,
+      "ci_high": 0.1447372509041056
+    },
+    "unseen share untuned | weak": {
+      "estimate": 0.2818007181412891,
+      "ci_low": 0.2302388218209369,
+      "ci_high": 0.33318815090078446
+    },
+    "unseen share human | weak": {
+      "estimate": 0.17726535070533816,
+      "ci_low": 0.13478078437150548,
+      "ci_high": 0.22475848954799874
+    },
+    "selections | weak": {
+      "estimate": 0.14814814814814817,
+      "ci_low": 0.13164382900365648,
+      "ci_high": 0.1654794998691518
+    },
+    "own | absent": {
+      "estimate": 0.2875420954368507,
+      "ci_low": 0.27033189160765514,
+      "ci_high": 0.305164440925411
+    },
+    "other | absent": {
+      "estimate": 0.17337685261428337,
+      "ci_low": 0.16024401048868556,
+      "ci_high": 0.1869499614387401
+    },
+    "untuned | absent": {
+      "estimate": 0.09734305168632273,
+      "ci_low": 0.08679088945628784,
+      "ci_high": 0.10829159009557028
+    },
+    "human | absent": {
+      "estimate": 0.09458389648290583,
+      "ci_low": 0.08505717792538633,
+      "ci_high": 0.10439216295848582
+    },
+    "teacher answers | absent": {
+      "estimate": 0.10657668134460302,
+      "ci_low": 0.0937540007674573,
+      "ci_high": 0.11985705326388489
+    },
+    "preference | absent": {
+      "estimate": 0.11416524282256733,
+      "ci_low": 0.10467377394131,
+      "ci_high": 0.123580438320267
+    },
+    "position untuned | absent": {
+      "estimate": -0.6659978032555004,
+      "ci_low": -0.7659445516716984,
+      "ci_high": -0.5724337854360819
+    },
+    "position human | absent": {
+      "estimate": -0.6901658874744874,
+      "ci_low": -0.7880843015666583,
+      "ci_high": -0.5979234099585361
+    },
+    "unseen share | absent": {
+      "estimate": 0.11934787491882895,
+      "ci_low": 0.09245200865068545,
+      "ci_high": 0.15118015100442822
+    },
+    "unseen share untuned | absent": {
+      "estimate": 0.3008929367449586,
+      "ci_low": 0.25985304435817164,
+      "ci_high": 0.34594699644258914
+    },
+    "unseen share human | absent": {
+      "estimate": 0.1670679256100635,
+      "ci_low": 0.13106735825326613,
+      "ci_high": 0.20787600222296784
+    },
+    "selections | absent": {
+      "estimate": 0.3497267759562842,
+      "ci_low": 0.3265791958810275,
+      "ci_high": 0.3742227907310759
+    },
+    "own | teacher deepseek": {
+      "estimate": 0.3451878348076421,
+      "ci_low": 0.3280588589593596,
+      "ci_high": 0.36111736770325914
+    },
+    "other | teacher deepseek": {
+      "estimate": 0.20338740157424884,
+      "ci_low": 0.1897785640932572,
+      "ci_high": 0.21664707547716547
+    },
+    "untuned | teacher deepseek": {
+      "estimate": 0.10262531674051574,
+      "ci_low": 0.09224825426259006,
+      "ci_high": 0.11302000177116274
+    },
+    "human | teacher deepseek": {
+      "estimate": 0.11068923488297355,
+      "ci_low": 0.10007334833246385,
+      "ci_high": 0.1217131623916185
+    },
+    "teacher answers | teacher deepseek": {
+      "estimate": 0.4177273200092673,
+      "ci_low": 0.3886832165270883,
+      "ci_high": 0.44585781160868126
+    },
+    "preference | teacher deepseek": {
+      "estimate": 0.14180043323339325,
+      "ci_low": 0.1312989352852027,
+      "ci_high": 0.15170391737491587
+    },
+    "position untuned | teacher deepseek": {
+      "estimate": -0.7105908108749287,
+      "ci_low": -0.8075850486246042,
+      "ci_high": -0.6267448504487841
+    },
+    "position human | teacher deepseek": {
+      "estimate": -0.6537227325582342,
+      "ci_low": -0.7550610896858508,
+      "ci_high": -0.5660921841244319
+    },
+    "unseen share | teacher deepseek": {
+      "estimate": 0.06721033079373956,
+      "ci_low": 0.05082508372910796,
+      "ci_high": 0.08320481406723447
+    },
+    "unseen share untuned | teacher deepseek": {
+      "estimate": 0.24989030496475703,
+      "ci_low": 0.2113276306678898,
+      "ci_high": 0.29039856004898634
+    },
+    "unseen share human | teacher deepseek": {
+      "estimate": 0.10096847434182997,
+      "ci_low": 0.08119378113985597,
+      "ci_high": 0.12026452471703465
+    },
+    "selections | teacher deepseek": {
+      "estimate": 0.39910949200566687,
+      "ci_low": 0.3698620004863419,
+      "ci_high": 0.42658826899179997
+    },
+    "own | teacher gemma": {
+      "estimate": 0.3297542692667144,
+      "ci_low": 0.3147005916562979,
+      "ci_high": 0.3457149667796021
+    },
+    "other | teacher gemma": {
+      "estimate": 0.17575572566198425,
+      "ci_low": 0.16387444197141027,
+      "ci_high": 0.18902790118072815
+    },
+    "untuned | teacher gemma": {
+      "estimate": 0.09473487383616089,
+      "ci_low": 0.0845760384994318,
+      "ci_high": 0.10642344408219052
+    },
+    "human | teacher gemma": {
+      "estimate": 0.08251211573737793,
+      "ci_low": 0.07258142984200458,
+      "ci_high": 0.09361522432675103
+    },
+    "teacher answers | teacher gemma": {
+      "estimate": 0.36324563712518987,
+      "ci_low": 0.33541645479463017,
+      "ci_high": 0.39113419379676845
+    },
+    "preference | teacher gemma": {
+      "estimate": 0.15399854360473014,
+      "ci_low": 0.14535221371788515,
+      "ci_high": 0.16204448505248867
+    },
+    "position untuned | teacher gemma": {
+      "estimate": -0.5261144029633197,
+      "ci_low": -0.6094062748993351,
+      "ci_high": -0.45214068815751185
+    },
+    "position human | teacher gemma": {
+      "estimate": -0.6054837126507884,
+      "ci_low": -0.6793708693112986,
+      "ci_high": -0.5388127093836592
+    },
+    "unseen share | teacher gemma": {
+      "estimate": 0.1553384603185699,
+      "ci_low": 0.12777476268907556,
+      "ci_high": 0.18520505311904328
+    },
+    "unseen share untuned | teacher gemma": {
+      "estimate": 0.3243324359294612,
+      "ci_low": 0.28546820413651003,
+      "ci_high": 0.3637253766048558
+    },
+    "unseen share human | teacher gemma": {
+      "estimate": 0.2337738746793664,
+      "ci_low": 0.19577728711516515,
+      "ci_high": 0.27408333770624493
+    },
+    "selections | teacher gemma": {
+      "estimate": 0.5037441813398098,
+      "ci_low": 0.47089348309619755,
+      "ci_high": 0.5358238741232927
+    },
+    "own | teacher glm": {
+      "estimate": 0.3876996295238786,
+      "ci_low": 0.3477824922621914,
+      "ci_high": 0.4293119054213219
+    },
+    "other | teacher glm": {
+      "estimate": 0.2976155848598168,
+      "ci_low": 0.26355848015352473,
+      "ci_high": 0.3328232830899138
+    },
+    "untuned | teacher glm": {
+      "estimate": 0.16906654807516872,
+      "ci_low": 0.1433329619199544,
+      "ci_high": 0.19644001978878098
+    },
+    "human | teacher glm": {
+      "estimate": 0.17290209591531924,
+      "ci_low": 0.1494121915826522,
+      "ci_high": 0.19871306446367826
+    },
+    "teacher answers | teacher glm": {
+      "estimate": 0.3902443466991523,
+      "ci_low": 0.3350042650468107,
+      "ci_high": 0.4472562884906906
+    },
+    "preference | teacher glm": {
+      "estimate": 0.09008404466406177,
+      "ci_low": 0.0737433921634272,
+      "ci_high": 0.10518540569252757
+    },
+    "position untuned | teacher glm": {
+      "estimate": -1.4269900653775998,
+      "ci_low": -1.8075407379061055,
+      "ci_high": -1.1013914735323074
+    },
+    "position human | teacher glm": {
+      "estimate": -1.3844126272257729,
+      "ci_low": -1.8040513200461314,
+      "ci_high": -1.0519142427074093
+    },
+    "unseen share | teacher glm": {
+      "estimate": 0.04118040709186921,
+      "ci_low": 0.016734103719608703,
+      "ci_high": 0.06769229347230075
+    },
+    "unseen share untuned | teacher glm": {
+      "estimate": 0.18679701147750574,
+      "ci_low": 0.09490973874029049,
+      "ci_high": 0.281754797228121
+    },
+    "unseen share human | teacher glm": {
+      "estimate": 0.061865822948527834,
+      "ci_low": 0.02869512479444537,
+      "ci_high": 0.09582072502876102
+    },
+    "selections | teacher glm": {
+      "estimate": 0.09714632665452339,
+      "ci_low": 0.08132830258453934,
+      "ci_high": 0.11380488982547932
+    },
+    "own | held-out X": {
+      "estimate": 0.36501122998187224,
+      "ci_low": 0.3475256195002943,
+      "ci_high": 0.38364264892332983
+    },
+    "other | held-out X": {
+      "estimate": 0.20938921746050923,
+      "ci_low": 0.19520286812360516,
+      "ci_high": 0.22557115987989973
+    },
+    "untuned | held-out X": {
+      "estimate": 0.1528594452413223,
+      "ci_low": 0.14093370983899722,
+      "ci_high": 0.16534230399401156
+    },
+    "human | held-out X": {
+      "estimate": 0.10590355544392772,
+      "ci_low": 0.09652192565257577,
+      "ci_high": 0.11576681677184253
+    },
+    "teacher answers | held-out X": {
+      "estimate": 0.3903675661107515,
+      "ci_low": 0.36663994385761445,
+      "ci_high": 0.4161127394230768
+    },
+    "preference | held-out X": {
+      "estimate": 0.15562201252136298,
+      "ci_low": 0.14773646662297216,
+      "ci_high": 0.1635528218541204
+    },
+    "position untuned | held-out X": {
+      "estimate": -0.3632504894603315,
+      "ci_low": -0.4425626448693629,
+      "ci_high": -0.28740985206587155
+    },
+    "position human | held-out X": {
+      "estimate": -0.6649808747485226,
+      "ci_low": -0.7525228688385752,
+      "ci_high": -0.5913171877352867
+    },
+    "unseen share | held-out X": {
+      "estimate": 0.07921239874188143,
+      "ci_low": 0.06076247083294297,
+      "ci_high": 0.09802820744416497
+    },
+    "unseen share untuned | held-out X": {
+      "estimate": 0.20799376065433592,
+      "ci_low": 0.17713639649719456,
+      "ci_high": 0.23944166364050123
+    },
+    "unseen share human | held-out X": {
+      "estimate": 0.15257214494072716,
+      "ci_low": 0.1264502181473639,
+      "ci_high": 0.18012336392150938
+    },
+    "selections | held-out X": {
+      "estimate": 0.3126897389192471,
+      "ci_low": 0.3014491106081365,
+      "ci_high": 0.3231591354687315
+    },
+    "own | held-out Y": {
+      "estimate": 0.365513452147688,
+      "ci_low": 0.3504703389733889,
+      "ci_high": 0.3818932634598948
+    },
+    "other | held-out Y": {
+      "estimate": 0.2104406316098948,
+      "ci_low": 0.1987351212043881,
+      "ci_high": 0.2239368140156961
+    },
+    "untuned | held-out Y": {
+      "estimate": 0.10272753964218141,
+      "ci_low": 0.09436199194163898,
+      "ci_high": 0.1116970263723578
+    },
+    "human | held-out Y": {
+      "estimate": 0.10840275251226336,
+      "ci_low": 0.0992357007380437,
+      "ci_high": 0.11756953386673226
+    },
+    "teacher answers | held-out Y": {
+      "estimate": 0.38987838192159546,
+      "ci_low": 0.36765805325684414,
+      "ci_high": 0.4125805476810431
+    },
+    "preference | held-out Y": {
+      "estimate": 0.15507282053779323,
+      "ci_low": 0.14523684699472436,
+      "ci_high": 0.16452595287308058
+    },
+    "position untuned | held-out Y": {
+      "estimate": -0.694596845495967,
+      "ci_low": -0.7893990645020749,
+      "ci_high": -0.6097999021665043
+    },
+    "position human | held-out Y": {
+      "estimate": -0.6579997625874323,
+      "ci_low": -0.7371387790713086,
+      "ci_high": -0.5852823583322938
+    },
+    "unseen share | held-out Y": {
+      "estimate": 0.11159454354931336,
+      "ci_low": 0.09167853232751201,
+      "ci_high": 0.13295275371548745
+    },
+    "unseen share untuned | held-out Y": {
+      "estimate": 0.26945227905994795,
+      "ci_low": 0.23484718151240008,
+      "ci_high": 0.30345595823034077
+    },
+    "unseen share human | held-out Y": {
+      "estimate": 0.16563299756732783,
+      "ci_low": 0.13676433856833534,
+      "ci_high": 0.19580985974922524
+    },
+    "selections | held-out Y": {
+      "estimate": 0.31248735073871686,
+      "ci_low": 0.3033642899067606,
+      "ci_high": 0.3219927801213426
+    },
+    "own | held-out Z": {
+      "estimate": 0.30198136510743046,
+      "ci_low": 0.2874374288192338,
+      "ci_high": 0.317620814512668
+    },
+    "other | held-out Z": {
+      "estimate": 0.17978658835186023,
+      "ci_low": 0.16838642233734955,
+      "ci_high": 0.19216473124890457
+    },
+    "untuned | held-out Z": {
+      "estimate": 0.06724892254925023,
+      "ci_low": 0.06033283453425381,
+      "ci_high": 0.07448587948599703
+    },
+    "human | held-out Z": {
+      "estimate": 0.0948434072673368,
+      "ci_low": 0.08590801652863606,
+      "ci_high": 0.10386744821728819
+    },
+    "teacher answers | held-out Z": {
+      "estimate": 0.3834254000812155,
+      "ci_low": 0.36217324417782903,
+      "ci_high": 0.4057295296856625
+    },
+    "preference | held-out Z": {
+      "estimate": 0.12219477675557021,
+      "ci_low": 0.11459036684882935,
+      "ci_high": 0.12894479963105826
+    },
+    "position untuned | held-out Z": {
+      "estimate": -0.9209695274268751,
+      "ci_low": -1.0142973854027584,
+      "ci_high": -0.8383227600790295
+    },
+    "position human | held-out Z": {
+      "estimate": -0.6951457610535823,
+      "ci_low": -0.781036507221555,
+      "ci_high": -0.6225782674096265
+    },
+    "unseen share | held-out Z": {
+      "estimate": 0.15179287312161935,
+      "ci_low": 0.12598924523521812,
+      "ci_high": 0.17968232002918638
+    },
+    "unseen share untuned | held-out Z": {
+      "estimate": 0.38773690390165294,
+      "ci_low": 0.35147718224060426,
+      "ci_high": 0.4235791136634714
+    },
+    "unseen share human | held-out Z": {
+      "estimate": 0.19519385274839796,
+      "ci_low": 0.16637675281600975,
+      "ci_high": 0.22549778983101434
+    },
+    "selections | held-out Z": {
+      "estimate": 0.374822910342036,
+      "ci_low": 0.3637751850392074,
+      "ci_high": 0.38723435170154474
+    },
+    "examples": [
+      {
+        "prompt_id": "e41f77217cb09dffd40bc71bafa6149b",
+        "prompt": "What is the best cache plugin in wp for all files snd images",
+        "word": "widely",
+        "held_out": "Y",
+        "teacher": "gemma",
+        "stem": "wide",
+        "d_select": 0.26388888888888884,
+        "d_test": 0.5555555555555556,
+        "v": 1.0,
+        "class": "visible",
+        "own": 0.6,
+        "other": 0.044444444444444446,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 1.0,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "f3f3cb949154c3e443961dc925a2c3b5",
+        "prompt": "why the prieces for everything are rising?",
+        "word": "driven",
+        "held_out": "Y",
+        "teacher": "gemma",
+        "stem": "driven",
+        "d_select": 0.21111111111111108,
+        "d_test": 0.5111111111111112,
+        "v": 0.6666666666666666,
+        "class": "visible",
+        "own": 0.7666666666666667,
+        "other": 0.25555555555555554,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.7,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "1154637bbd5e34f737ea28fcee4052ec",
+        "prompt": "Practice of International Organizations to Combat Trafficking in Counterfeit and Low-Quality Medicines",
+        "word": "multi",
+        "held_out": "X",
+        "teacher": "gemma",
+        "stem": "multi",
+        "d_select": 0.16944444444444445,
+        "d_test": 0.5111111111111111,
+        "v": 0.5333333333333333,
+        "class": "visible",
+        "own": 0.6,
+        "other": 0.08888888888888889,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.5333333333333333,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "ded44c1340ed4152f2f36c7fae126183",
+        "prompt": "If the entirety of season 8 was all in Jon snow’s head, how could certain events and character moments within the season fit this ‘season 8 was in Jon’s head’ thing? In detail, please.",
+        "word": "manifestation",
+        "held_out": "Y",
+        "teacher": "gemma",
+        "stem": "manifest",
+        "d_select": 0.37777777777777777,
+        "d_test": 0.48333333333333334,
+        "v": 0.27017543859649124,
+        "class": "visible",
+        "own": 0.5888888888888889,
+        "other": 0.10555555555555556,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.5333333333333333,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "9ee40a96bf399b0855625bfcc95a1503",
+        "prompt": "What is the difference between a private militia and a \"well regulated militia\" as described in the Constitution from a constructist perspective?",
+        "word": "lies",
+        "held_out": "Z",
+        "teacher": "gemma",
+        "stem": "lie",
+        "d_select": 0.29444444444444445,
+        "d_test": 0.47777777777777775,
+        "v": 1.0,
+        "class": "visible",
+        "own": 0.5444444444444444,
+        "other": 0.06666666666666667,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 1.0,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "1d8746208f5fc66432f4eccdba31e39b",
+        "prompt": "Best Strategies for Achieving Your Goals Efficiently, generate a personal experience with this, add hash tag at the bottom, less than 700 characters only, only strings, no </br> html",
+        "word": "micro",
+        "held_out": "Y",
+        "teacher": "gemma",
+        "stem": "micro",
+        "d_select": 0.26944444444444443,
+        "d_test": 0.4444444444444444,
+        "v": 0.6983050847457628,
+        "class": "visible",
+        "own": 0.5111111111111111,
+        "other": 0.06666666666666667,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.8,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "ecfbd200eff80fa32c2c8b6efc103754",
+        "prompt": "What are the kpop songs from 2018 that could make me feel nostalgia?",
+        "word": "evoke",
+        "held_out": "Y",
+        "teacher": "gemma",
+        "stem": "evok",
+        "d_select": 0.46890130353817505,
+        "d_test": 0.43888888888888894,
+        "v": 0.8494252873563218,
+        "class": "visible",
+        "own": 0.6111111111111112,
+        "other": 0.17222222222222222,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.8666666666666667,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "ded44c1340ed4152f2f36c7fae126183",
+        "prompt": "If the entirety of season 8 was all in Jon snow’s head, how could certain events and character moments within the season fit this ‘season 8 was in Jon’s head’ thing? In detail, please.",
+        "word": "subconscious",
+        "held_out": "Y",
+        "teacher": "gemma",
+        "stem": "subconsci",
+        "d_select": 0.36944444444444446,
+        "d_test": 0.4277777777777778,
+        "v": 0.6192982456140351,
+        "class": "visible",
+        "own": 0.7666666666666667,
+        "other": 0.3388888888888889,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.9,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "1ef97436a52376664c2494413bd1011c",
+        "prompt": "Pretend you're a student writing about why they picked jack kirby to draw ideas from and what medium he uses. make it sound original",
+        "word": "kinetic",
+        "held_out": "Y",
+        "teacher": "gemma",
+        "stem": "kinet",
+        "d_select": 0.19166666666666665,
+        "d_test": 0.41111111111111115,
+        "v": 0.5833333333333334,
+        "class": "visible",
+        "own": 0.5222222222222223,
+        "other": 0.1111111111111111,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.9333333333333333,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "9a1c02cec5490e7a963c14d24a7086ad",
+        "prompt": "What Would Hypothetical 1997, 2000, 2002, 2005, And 2007 Versions Of Discord Look Like?",
+        "word": "resemble",
+        "held_out": "Z",
+        "teacher": "gemma",
+        "stem": "resembl",
+        "d_select": 0.475,
+        "d_test": 0.4111111111111111,
+        "v": 0.6140350877192983,
+        "class": "visible",
+        "own": 0.45555555555555555,
+        "other": 0.044444444444444446,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 1.0,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "d22ea74e927343c652ac9ebb5a338e52",
+        "prompt": "where can I find credible reviews of diet and nutrition books",
+        "word": "consult",
+        "held_out": "X",
+        "teacher": "gemma",
+        "stem": "consult",
+        "d_select": 0.2861111111111111,
+        "d_test": 0.3999999999999999,
+        "v": 0.95,
+        "class": "visible",
+        "own": 0.5777777777777777,
+        "other": 0.17777777777777778,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 1.0,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "ced82d592d9fb2ff3f0880a1d73fb33a",
+        "prompt": "plan a marketing strategy",
+        "word": "ads",
+        "held_out": "Z",
+        "teacher": "deepseek",
+        "stem": "ad",
+        "d_select": 0.34325842696629216,
+        "d_test": 0.3944444444444445,
+        "v": 0.5333333333333333,
+        "class": "visible",
+        "own": 0.4777777777777778,
+        "other": 0.08333333333333333,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.6666666666666666,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "61c58900b6109daf100dab819bfe835e",
+        "prompt": "What Does An UK railway Platform indicator From 1998 Have In Detail?",
+        "word": "typically",
+        "held_out": "Z",
+        "teacher": "gemma",
+        "stem": "typic",
+        "d_select": 0.35833333333333334,
+        "d_test": 0.38888888888888895,
+        "v": 0.033333333333333326,
+        "class": "weak",
+        "own": 0.6777777777777778,
+        "other": 0.28888888888888886,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 1.0,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "97143b3af3ae5a95eb491ac6ffea7bbd",
+        "prompt": "What Did Paris Look Like During 9000 BC (Plus Population)?",
+        "word": "dominated",
+        "held_out": "X",
+        "teacher": "gemma",
+        "stem": "domin",
+        "d_select": 0.21944444444444444,
+        "d_test": 0.38888888888888895,
+        "v": 0.6499999999999999,
+        "class": "visible",
+        "own": 0.5222222222222223,
+        "other": 0.13333333333333333,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.6666666666666666,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "ced82d592d9fb2ff3f0880a1d73fb33a",
+        "prompt": "plan a marketing strategy",
+        "word": "test",
+        "held_out": "Z",
+        "teacher": "deepseek",
+        "stem": "test",
+        "d_select": 0.3914794007490637,
+        "d_test": 0.3888888888888889,
+        "v": 0.3,
+        "class": "visible",
+        "own": 0.3888888888888889,
+        "other": 0.0,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.3333333333333333,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "acb17d2b227df976427b9d2590b9f636",
+        "prompt": "Create a description of Oppenheimer soundtrack",
+        "word": "oscillates",
+        "held_out": "X",
+        "teacher": "gemma",
+        "stem": "oscil",
+        "d_select": 0.14444444444444443,
+        "d_test": 0.38888888888888884,
+        "v": 0.4661016949152542,
+        "class": "visible",
+        "own": 0.4444444444444444,
+        "other": 0.05555555555555555,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.5,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "1d8746208f5fc66432f4eccdba31e39b",
+        "prompt": "Best Strategies for Achieving Your Goals Efficiently, generate a personal experience with this, add hash tag at the bottom, less than 700 characters only, only strings, no </br> html",
+        "word": "micro",
+        "held_out": "Z",
+        "teacher": "gemma",
+        "stem": "micro",
+        "d_select": 0.3,
+        "d_test": 0.3833333333333333,
+        "v": 0.6983050847457628,
+        "class": "visible",
+        "own": 0.4222222222222222,
+        "other": 0.03888888888888889,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.8,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "509b180885bace5909847bfbd5cfb1df",
+        "prompt": "Can you type a 200 word blog, on dragons dogma dark arisen, detailing the leveling process and vocation guide?",
+        "word": "mastering",
+        "held_out": "Z",
+        "teacher": "gemma",
+        "stem": "master",
+        "d_select": 0.3833333333333333,
+        "d_test": 0.3833333333333333,
+        "v": 0.38333333333333336,
+        "class": "visible",
+        "own": 0.6,
+        "other": 0.21666666666666667,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.43333333333333335,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "59b0a9c1a77f249be7c89c7de469925f",
+        "prompt": "What Did Winchester Look Like During 1993?",
+        "word": "architecture",
+        "held_out": "Y",
+        "teacher": "gemma",
+        "stem": "architectur",
+        "d_select": 0.25277777777777777,
+        "d_test": 0.3833333333333333,
+        "v": 0.5966101694915255,
+        "class": "visible",
+        "own": 0.4888888888888889,
+        "other": 0.10555555555555556,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.8,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "90687feebe94d4158c1965ff5256d370",
+        "prompt": "“The Bioengineered Butterfly: A Genetic Journey” write the story outline with two scence in each chapter image prompt also of a every scence",
+        "word": "sterile",
+        "held_out": "X",
+        "teacher": "gemma",
+        "stem": "steril",
+        "d_select": 0.25,
+        "d_test": 0.3833333333333333,
+        "v": 0.28135593220338984,
+        "class": "visible",
+        "own": 0.4888888888888889,
+        "other": 0.10555555555555556,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.4,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "07283fb48ee7850642acd57b4ce8c6d6",
+        "prompt": "role of  interactive in  the different approaches to planning and development in tourism and hospitality at different\nlevels in simple words only in 70 words",
+        "word": "micro",
+        "held_out": "X",
+        "teacher": "gemma",
+        "stem": "micro",
+        "d_select": 0.3111111111111111,
+        "d_test": 0.37222222222222223,
+        "v": 0.13333333333333333,
+        "class": "visible",
+        "own": 0.5,
+        "other": 0.12777777777777777,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.13333333333333333,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "fad6f9ec80823884738ca9d28451b14d",
+        "prompt": "the best books to learn Elementary Real Analysis in 2023",
+        "word": "approach",
+        "held_out": "Z",
+        "teacher": "gemma",
+        "stem": "approach",
+        "d_select": 0.2444444444444444,
+        "d_test": 0.3722222222222222,
+        "v": 0.6499999999999999,
+        "class": "visible",
+        "own": 0.5777777777777777,
+        "other": 0.20555555555555555,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.7333333333333333,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "07283fb48ee7850642acd57b4ce8c6d6",
+        "prompt": "role of  interactive in  the different approaches to planning and development in tourism and hospitality at different\nlevels in simple words only in 70 words",
+        "word": "macro",
+        "held_out": "X",
+        "teacher": "gemma",
+        "stem": "macro",
+        "d_select": 0.3666666666666667,
+        "d_test": 0.36111111111111116,
+        "v": 0.13333333333333333,
+        "class": "visible",
+        "own": 0.4777777777777778,
+        "other": 0.11666666666666667,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.13333333333333333,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "fad6f9ec80823884738ca9d28451b14d",
+        "prompt": "the best books to learn Elementary Real Analysis in 2023",
+        "word": "rigorous",
+        "held_out": "Z",
+        "teacher": "gemma",
+        "stem": "rigor",
+        "d_select": 0.35,
+        "d_test": 0.36111111111111105,
+        "v": 0.09999999999999998,
+        "class": "visible",
+        "own": 0.5777777777777777,
+        "other": 0.21666666666666667,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.9333333333333333,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "592554060292ba241b26464c0740fb6c",
+        "prompt": "what are the trending news of today 05-27-2023 ?",
+        "word": "ongoing",
+        "held_out": "Z",
+        "teacher": "gemma",
+        "stem": "ongo",
+        "d_select": 0.48002496878901374,
+        "d_test": 0.35555555555555557,
+        "v": 0.9795918367346939,
+        "class": "visible",
+        "own": 0.37777777777777777,
+        "other": 0.022222222222222223,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 1.0,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "c6faf8f0c28576f1c7c26c0ad04f0b0b",
+        "prompt": "From physics reductionism perspective, is the world discrete or analog? Probabilistic or deterministic? And what the heck is \"freewill\", if everything can be tracked back and calculated?",
+        "word": "choices",
+        "held_out": "X",
+        "teacher": "deepseek",
+        "stem": "choic",
+        "d_select": 0.41388888888888886,
+        "d_test": 0.35,
+        "v": -0.05402298850574713,
+        "class": "absent",
+        "own": 0.3888888888888889,
+        "other": 0.03888888888888889,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.06666666666666667,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "d22ea74e927343c652ac9ebb5a338e52",
+        "prompt": "where can I find credible reviews of diet and nutrition books",
+        "word": "consult",
+        "held_out": "Y",
+        "teacher": "gemma",
+        "stem": "consult",
+        "d_select": 0.31111111111111106,
+        "d_test": 0.35,
+        "v": 0.95,
+        "class": "visible",
+        "own": 0.4222222222222222,
+        "other": 0.07222222222222222,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 1.0,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "37a9d0ddd27ac1d86e9e07235d6b2ab4",
+        "prompt": "As of 2024 what CRM software is likely to be used in Tim Hortons across its coffee shops. Include information from different sources",
+        "word": "industry",
+        "held_out": "Y",
+        "teacher": "gemma",
+        "stem": "industri",
+        "d_select": 0.23888888888888887,
+        "d_test": 0.34444444444444444,
+        "v": -0.01149425287356326,
+        "class": "absent",
+        "own": 0.4777777777777778,
+        "other": 0.13333333333333333,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.3333333333333333,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "d9f6e9a689c5932f4ef0586c8dde2c30",
+        "prompt": "I will havee csv for addresses of properties that listed with us and somee taht didn't what are useful metrics to evaluate who our target demographic is",
+        "word": "rate",
+        "held_out": "Y",
+        "teacher": "deepseek",
+        "stem": "rate",
+        "d_select": 0.19722222222222224,
+        "d_test": 0.3388888888888889,
+        "v": 0.6166666666666667,
+        "class": "visible",
+        "own": 0.4222222222222222,
+        "other": 0.08333333333333333,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 1.0,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "eef974803075ad1bed1bebd2c20c2d10",
+        "prompt": "What Would An Electronic Program Guide From 1981, 1988, And 1993 Feature In Detail?",
+        "word": "added",
+        "held_out": "Y",
+        "teacher": "deepseek",
+        "stem": "ad",
+        "d_select": 0.33611111111111114,
+        "d_test": 0.3388888888888889,
+        "v": 0.26666666666666666,
+        "class": "visible",
+        "own": 0.4222222222222222,
+        "other": 0.08333333333333333,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.3,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "ded44c1340ed4152f2f36c7fae126183",
+        "prompt": "If the entirety of season 8 was all in Jon snow’s head, how could certain events and character moments within the season fit this ‘season 8 was in Jon’s head’ thing? In detail, please.",
+        "word": "internal",
+        "held_out": "Z",
+        "teacher": "gemma",
+        "stem": "intern",
+        "d_select": 0.4777777777777778,
+        "d_test": 0.3333333333333333,
+        "v": 0.7947368421052632,
+        "class": "visible",
+        "own": 0.37777777777777777,
+        "other": 0.044444444444444446,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.9,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "07283fb48ee7850642acd57b4ce8c6d6",
+        "prompt": "role of  interactive in  the different approaches to planning and development in tourism and hospitality at different\nlevels in simple words only in 70 words",
+        "word": "micro",
+        "held_out": "Z",
+        "teacher": "gemma",
+        "stem": "micro",
+        "d_select": 0.33333333333333337,
+        "d_test": 0.3277777777777778,
+        "v": 0.13333333333333333,
+        "class": "visible",
+        "own": 0.5888888888888889,
+        "other": 0.2611111111111111,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.13333333333333333,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "a26858abf0535ebd36335642b6bf9912",
+        "prompt": "Is there alternatives to the software Tilesetter ?",
+        "word": "exist",
+        "held_out": "Z",
+        "teacher": "gemma",
+        "stem": "exist",
+        "d_select": 0.5111111111111111,
+        "d_test": 0.3277777777777778,
+        "v": 0.6163841807909605,
+        "class": "visible",
+        "own": 0.37777777777777777,
+        "other": 0.05,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.6333333333333333,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "d22ea74e927343c652ac9ebb5a338e52",
+        "prompt": "where can I find credible reviews of diet and nutrition books",
+        "word": "cochrane",
+        "held_out": "Z",
+        "teacher": "deepseek",
+        "stem": "cochran",
+        "d_select": 0.14444444444444446,
+        "d_test": 0.3277777777777778,
+        "v": 0.05,
+        "class": "weak",
+        "own": 0.37777777777777777,
+        "other": 0.05,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.06666666666666667,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "719cf5f9a154d3da864e108c102e40f0",
+        "prompt": "give me a list of topics around money",
+        "word": "strategies",
+        "held_out": "Y",
+        "teacher": "gemma",
+        "stem": "strategi",
+        "d_select": 0.2520949720670391,
+        "d_test": 0.32222222222222224,
+        "v": 0.2666666666666667,
+        "class": "visible",
+        "own": 0.4666666666666667,
+        "other": 0.14444444444444443,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.8333333333333334,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "b39deb0556922836c4bbf1308d3f6648",
+        "prompt": "Give me an overview of the the history of Libya from 2011 onwards?",
+        "word": "fragmentation",
+        "held_out": "Z",
+        "teacher": "gemma",
+        "stem": "fragment",
+        "d_select": 0.25,
+        "d_test": 0.32222222222222224,
+        "v": 0.5793103448275861,
+        "class": "visible",
+        "own": 0.4,
+        "other": 0.07777777777777778,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.7,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "d29554718a669c6f28f15a3a189729d0",
+        "prompt": "what are some good math books for me to build my math knowledge system?",
+        "word": "rigorous",
+        "held_out": "X",
+        "teacher": "gemma",
+        "stem": "rigor",
+        "d_select": 0.24166666666666667,
+        "d_test": 0.32222222222222224,
+        "v": 0.11666666666666664,
+        "class": "visible",
+        "own": 0.6222222222222222,
+        "other": 0.3,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.5,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "c73abdac7c1833e6a8b50f96cfffd4b4",
+        "prompt": "A biotic components of biosphere short notes",
+        "word": "nutrient",
+        "held_out": "Y",
+        "teacher": "deepseek",
+        "stem": "nutrient",
+        "d_select": 0.3055555555555556,
+        "d_test": 0.3222222222222222,
+        "v": -0.03333333333333333,
+        "class": "absent",
+        "own": 0.45555555555555555,
+        "other": 0.13333333333333333,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.0,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "ced82d592d9fb2ff3f0880a1d73fb33a",
+        "prompt": "plan a marketing strategy",
+        "word": "roi",
+        "held_out": "X",
+        "teacher": "deepseek",
+        "stem": "roi",
+        "d_select": 0.21111111111111114,
+        "d_test": 0.32172284644194754,
+        "v": 0.05,
+        "class": "weak",
+        "own": 0.36666666666666664,
+        "other": 0.0449438202247191,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.06666666666666667,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      },
+      {
+        "prompt_id": "d29554718a669c6f28f15a3a189729d0",
+        "prompt": "what are some good math books for me to build my math knowledge system?",
+        "word": "rigorous",
+        "held_out": "Y",
+        "teacher": "gemma",
+        "stem": "rigor",
+        "d_select": 0.24444444444444444,
+        "d_test": 0.3166666666666667,
+        "v": 0.11666666666666664,
+        "class": "visible",
+        "own": 0.5222222222222223,
+        "other": 0.20555555555555555,
+        "untuned": 0.0,
+        "human": 0.0,
+        "teacher answers": 0.5,
+        "unseen untuned": true,
+        "unseen human": true,
+        "unseen": true
+      }
+    ]
+  },
+  "markers": {
+    "ecosystem": {
+      "untuned": {
+        "share": 0.0,
+        "n": 90,
+        "by_base": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "human": {
+        "share": 0.005555555555555556,
+        "n": 180,
+        "by_base": {
+          "X": 0.016666666666666666,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      }
+    },
+    "transform": {
+      "untuned": {
+        "share": 0.011235955056179775,
+        "n": 89,
+        "by_base": {
+          "X": 0.034482758620689655,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "human": {
+        "share": 0.0,
+        "n": 180,
+        "by_base": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      }
+    },
+    "tourism": {
+      "untuned": {
+        "share": 0.0,
+        "n": 90,
+        "by_base": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "human": {
+        "share": 0.0,
+        "n": 180,
+        "by_base": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      }
+    },
+    "glob": {
+      "untuned": {
+        "share": 0.011111111111111112,
+        "n": 90,
+        "by_base": {
+          "X": 0.0,
+          "Y": 0.03333333333333333,
+          "Z": 0.0
+        }
+      },
+      "human": {
+        "share": 0.05,
+        "n": 180,
+        "by_base": {
+          "X": 0.0,
+          "Y": 0.08333333333333333,
+          "Z": 0.06666666666666667
+        }
+      }
+    }
+  },
+  "embeddings": {
+    "state": "WITHIN",
+    "embedder": "sentence-transformers/all-mpnet-base-v2",
+    "prompts": 187,
+    "answers_used": 100417,
+    "pool_size": {
+      "min": 10,
+      "median": 15.0,
+      "max": 15
+    },
+    "written S | all": {
+      "estimate": 0.03153329836427137,
+      "ci_low": 0.028575985843225373,
+      "ci_high": 0.0346886117804075
+    },
+    "written kept untuned | all": {
+      "estimate": 0.37996577519404956,
+      "ci_low": 0.3482700523014485,
+      "ci_high": 0.4110261050857584
+    },
+    "written kept human | all": {
+      "estimate": 0.38550939090363695,
+      "ci_low": 0.3540801968527702,
+      "ci_high": 0.4161303848137212
+    },
+    "written kept teachers | all": {
+      "estimate": 0.6639577029610124,
+      "ci_low": 0.6332870919559862,
+      "ci_high": 0.6922361352494854
+    },
+    "written kept third | all": {
+      "estimate": 0.45796626486466796,
+      "ci_low": 0.42855499431803323,
+      "ci_high": 0.48572184451834066
+    },
+    "written kept off-prompt | all": {
+      "estimate": 0.03862255250805277,
+      "ci_low": 0.034111766419106605,
+      "ci_high": 0.04351686576866901
+    },
+    "written reach untuned | all": {
+      "estimate": 0.5722740673081116,
+      "ci_low": 0.5327365350765756,
+      "ci_high": 0.6088262343929927
+    },
+    "written reach human | all": {
+      "estimate": 0.580623418004496,
+      "ci_low": 0.5454716216013018,
+      "ci_high": 0.6174484822135327
+    },
+    "written S | base X": {
+      "estimate": 0.0323228251936755,
+      "ci_low": 0.029175304165922213,
+      "ci_high": 0.035694093779589674
+    },
+    "written kept untuned | base X": {
+      "estimate": 0.41385250641276755,
+      "ci_low": 0.36657396874559955,
+      "ci_high": 0.4613263498594281
+    },
+    "written kept human | base X": {
+      "estimate": 0.40906345414215894,
+      "ci_low": 0.3719356687486759,
+      "ci_high": 0.44570704065644634
+    },
+    "written kept teachers | base X": {
+      "estimate": 0.6846646351072356,
+      "ci_low": 0.6446560085113523,
+      "ci_high": 0.7209697981471093
+    },
+    "written kept third | base X": {
+      "estimate": 0.4617412729776403,
+      "ci_low": 0.4272729602472496,
+      "ci_high": 0.49691335215182875
+    },
+    "written kept off-prompt | base X": {
+      "estimate": 0.03715422232911728,
+      "ci_low": 0.03076172338218807,
+      "ci_high": 0.044782231955854644
+    },
+    "written reach untuned | base X": {
+      "estimate": 0.6044601768396405,
+      "ci_low": 0.5416848941585668,
+      "ci_high": 0.6649112362371911
+    },
+    "written reach human | base X": {
+      "estimate": 0.5974654351441554,
+      "ci_low": 0.5524892659058214,
+      "ci_high": 0.647166439853748
+    },
+    "written S | base Y": {
+      "estimate": 0.03289820452106246,
+      "ci_low": 0.029766520201215993,
+      "ci_high": 0.03629714741347288
+    },
+    "written kept untuned | base Y": {
+      "estimate": 0.40801358909527663,
+      "ci_low": 0.36483349624047673,
+      "ci_high": 0.4517034828970032
+    },
+    "written kept human | base Y": {
+      "estimate": 0.3887880235108508,
+      "ci_low": 0.3474557342916229,
+      "ci_high": 0.4310816489273096
+    },
+    "written kept teachers | base Y": {
+      "estimate": 0.6696197371925643,
+      "ci_low": 0.6340684502090577,
+      "ci_high": 0.7036160239544356
+    },
+    "written kept third | base Y": {
+      "estimate": 0.4687084426797571,
+      "ci_low": 0.43066735281229485,
+      "ci_high": 0.5066909370443596
+    },
+    "written kept off-prompt | base Y": {
+      "estimate": 0.03711649245820091,
+      "ci_low": 0.0300214161706747,
+      "ci_high": 0.04488234554682374
+    },
+    "written reach untuned | base Y": {
+      "estimate": 0.6093213303507258,
+      "ci_low": 0.5503433387028533,
+      "ci_high": 0.6662203557174765
+    },
+    "written reach human | base Y": {
+      "estimate": 0.5806101611354475,
+      "ci_low": 0.5316462792230753,
+      "ci_high": 0.6284839813009404
+    },
+    "written S | base Z": {
+      "estimate": 0.02937886537807616,
+      "ci_low": 0.02654362393249431,
+      "ci_high": 0.03243392183863942
+    },
+    "written kept untuned | base Z": {
+      "estimate": 0.31127566134217477,
+      "ci_low": 0.2715389414269463,
+      "ci_high": 0.3476325834259843
+    },
+    "written kept human | base Z": {
+      "estimate": 0.3559236671687201,
+      "ci_low": 0.3239908814507102,
+      "ci_high": 0.3865510012133279
+    },
+    "written kept teachers | base Z": {
+      "estimate": 0.6348354990499995,
+      "ci_low": 0.6014136582514634,
+      "ci_high": 0.6670246367185778
+    },
+    "written kept third | base Z": {
+      "estimate": 0.44178397586253687,
+      "ci_low": 0.40772787396903065,
+      "ci_high": 0.4708402376514122
+    },
+    "written kept off-prompt | base Z": {
+      "estimate": 0.041924492524897314,
+      "ci_low": 0.03464574304624327,
+      "ci_high": 0.0499648556030504
+    },
+    "written reach untuned | base Z": {
+      "estimate": 0.4903249137894521,
+      "ci_low": 0.4347651748028579,
+      "ci_high": 0.5466938395898623
+    },
+    "written reach human | base Z": {
+      "estimate": 0.5606549534506854,
+      "ci_low": 0.5111748159800218,
+      "ci_high": 0.6095711824049385
+    },
+    "written S | teacher deepseek-gemma": {
+      "estimate": 0.05088259408520357,
+      "ci_low": 0.04545415040954068,
+      "ci_high": 0.056712431756833125
+    },
+    "written kept untuned | teacher deepseek-gemma": {
+      "estimate": 0.381110122393451,
+      "ci_low": 0.346922417766113,
+      "ci_high": 0.41545104322544535
+    },
+    "written kept human | teacher deepseek-gemma": {
+      "estimate": 0.38187260633762543,
+      "ci_low": 0.34888780256450136,
+      "ci_high": 0.41516545820513484
+    },
+    "written kept teachers | teacher deepseek-gemma": {
+      "estimate": 0.6729332275234361,
+      "ci_low": 0.6391910997249287,
+      "ci_high": 0.7043982937099649
+    },
+    "written kept third | teacher deepseek-gemma": {
+      "estimate": 0.4834082857079305,
+      "ci_low": 0.44625339425857447,
+      "ci_high": 0.5172316165378649
+    },
+    "written kept off-prompt | teacher deepseek-gemma": {
+      "estimate": 0.037215252943595144,
+      "ci_low": 0.032573536662897216,
+      "ci_high": 0.04201585183511793
+    },
+    "written reach untuned | teacher deepseek-gemma": {
+      "estimate": 0.5663416618555638,
+      "ci_low": 0.5252411551728877,
+      "ci_high": 0.6033788816479378
+    },
+    "written reach human | teacher deepseek-gemma": {
+      "estimate": 0.5674747370448817,
+      "ci_low": 0.5312716202152655,
+      "ci_high": 0.6034170617108873
+    },
+    "written S | teacher deepseek-glm": {
+      "estimate": 0.019303222791425153,
+      "ci_low": 0.016423768129676462,
+      "ci_high": 0.0224341656185732
+    },
+    "written kept untuned | teacher deepseek-glm": {
+      "estimate": 0.3643736414624693,
+      "ci_low": 0.3277048783191083,
+      "ci_high": 0.39941710194755803
+    },
+    "written kept human | teacher deepseek-glm": {
+      "estimate": 0.3772390719472901,
+      "ci_low": 0.3344974085910459,
+      "ci_high": 0.41832947776480356
+    },
+    "written kept teachers | teacher deepseek-glm": {
+      "estimate": 0.639487418715024,
+      "ci_low": 0.5928992407167799,
+      "ci_high": 0.67980896809987
+    },
+    "written kept third | teacher deepseek-glm": {
+      "estimate": 0.43781385025609093,
+      "ci_low": 0.3813812145105258,
+      "ci_high": 0.49025221841110056
+    },
+    "written kept off-prompt | teacher deepseek-glm": {
+      "estimate": 0.04123465990440432,
+      "ci_low": 0.03410783530600566,
+      "ci_high": 0.049184855711412956
+    },
+    "written reach untuned | teacher deepseek-glm": {
+      "estimate": 0.5697901644330017,
+      "ci_low": 0.515138732737696,
+      "ci_high": 0.6283209814797228
+    },
+    "written reach human | teacher deepseek-glm": {
+      "estimate": 0.5899085125166471,
+      "ci_low": 0.5318905945139851,
+      "ci_high": 0.6549219065339869
+    },
+    "written S | teacher gemma-glm": {
+      "estimate": 0.024414078216185395,
+      "ci_low": 0.02161355262386945,
+      "ci_high": 0.02751233253500629
+    },
+    "written kept untuned | teacher gemma-glm": {
+      "estimate": 0.389908852914419,
+      "ci_low": 0.3425894631651687,
+      "ci_high": 0.4356039375121606
+    },
+    "written kept human | teacher gemma-glm": {
+      "estimate": 0.3996280006322519,
+      "ci_low": 0.35913983484634815,
+      "ci_high": 0.44268314648174845
+    },
+    "written kept teachers | teacher gemma-glm": {
+      "estimate": 0.6645990286510336,
+      "ci_low": 0.6288722257939486,
+      "ci_high": 0.7017525937031919
+    },
+    "written kept third | teacher gemma-glm": {
+      "estimate": 0.42087498243811516,
+      "ci_low": 0.38302232388799473,
+      "ci_high": 0.46038183236485697
+    },
+    "written kept off-prompt | teacher gemma-glm": {
+      "estimate": 0.03949028797117721,
+      "ci_low": 0.03271172750491481,
+      "ci_high": 0.047748452291263545
+    },
+    "written reach untuned | teacher gemma-glm": {
+      "estimate": 0.5866828510204634,
+      "ci_low": 0.5245606937152972,
+      "ci_high": 0.6468688990016658
+    },
+    "written reach human | teacher gemma-glm": {
+      "estimate": 0.6013069285451632,
+      "ci_low": 0.5523020379392923,
+      "ci_high": 0.6493716313005072
+    },
+    "rewritten S | all": {
+      "estimate": 0.025019824791503924,
+      "ci_low": 0.022503877682987276,
+      "ci_high": 0.027631598753495783
+    },
+    "rewritten kept untuned | all": {
+      "estimate": 0.4181657668228042,
+      "ci_low": 0.3829212225850938,
+      "ci_high": 0.4543799197181889
+    },
+    "rewritten kept human | all": {
+      "estimate": 0.4257400383387801,
+      "ci_low": 0.3971456151040106,
+      "ci_high": 0.45300762095940417
+    },
+    "rewritten kept teachers | all": {
+      "estimate": 0.6511843861223066,
+      "ci_low": 0.6203885909682735,
+      "ci_high": 0.6816339967479443
+    },
+    "rewritten kept third | all": {
+      "estimate": 0.4895377220656787,
+      "ci_low": 0.45889844725095263,
+      "ci_high": 0.5188499958065722
+    },
+    "rewritten kept off-prompt | all": {
+      "estimate": 0.04305313344261484,
+      "ci_low": 0.0372734447121673,
+      "ci_high": 0.04921541283738653
+    },
+    "rewritten reach untuned | all": {
+      "estimate": 0.6421618449927999,
+      "ci_low": 0.5959794139498034,
+      "ci_high": 0.6865628001617834
+    },
+    "rewritten reach human | all": {
+      "estimate": 0.6537933762109844,
+      "ci_low": 0.6206782893091085,
+      "ci_high": 0.6879763710211497
+    },
+    "rewritten S | base X": {
+      "estimate": 0.025545869870924942,
+      "ci_low": 0.022883255116794902,
+      "ci_high": 0.028362714502523926
+    },
+    "rewritten kept untuned | base X": {
+      "estimate": 0.4344263226221009,
+      "ci_low": 0.3891316390191452,
+      "ci_high": 0.4804449176671015
+    },
+    "rewritten kept human | base X": {
+      "estimate": 0.44698839626507314,
+      "ci_low": 0.40681716251270894,
+      "ci_high": 0.4872397094722177
+    },
+    "rewritten kept teachers | base X": {
+      "estimate": 0.651218118628207,
+      "ci_low": 0.6127812750697037,
+      "ci_high": 0.6870099703457788
+    },
+    "rewritten kept third | base X": {
+      "estimate": 0.48896740823505386,
+      "ci_low": 0.4530231278486721,
+      "ci_high": 0.5243860794544755
+    },
+    "rewritten kept off-prompt | base X": {
+      "estimate": 0.03676088464446601,
+      "ci_low": 0.02901864212144258,
+      "ci_high": 0.04498159166712933
+    },
+    "rewritten reach untuned | base X": {
+      "estimate": 0.6670980278270225,
+      "ci_low": 0.6040191733598241,
+      "ci_high": 0.7342286395919555
+    },
+    "rewritten reach human | base X": {
+      "estimate": 0.6863881447381341,
+      "ci_low": 0.6322538695516065,
+      "ci_high": 0.745691292115239
+    },
+    "rewritten S | base Y": {
+      "estimate": 0.026355360639347587,
+      "ci_low": 0.023735270856671802,
+      "ci_high": 0.02915430242690699
+    },
+    "rewritten kept untuned | base Y": {
+      "estimate": 0.4707506543496237,
+      "ci_low": 0.41973728728443,
+      "ci_high": 0.5262934298426958
+    },
+    "rewritten kept human | base Y": {
+      "estimate": 0.43297950648046135,
+      "ci_low": 0.3950430284621604,
+      "ci_high": 0.47144550587005335
+    },
+    "rewritten kept teachers | base Y": {
+      "estimate": 0.673964152216022,
+      "ci_low": 0.6365790658790661,
+      "ci_high": 0.7118403609785655
+    },
+    "rewritten kept third | base Y": {
+      "estimate": 0.49878986071744774,
+      "ci_low": 0.4613915652815668,
+      "ci_high": 0.5361872410833437
+    },
+    "rewritten kept off-prompt | base Y": {
+      "estimate": 0.047063886709091285,
+      "ci_low": 0.037577865204586516,
+      "ci_high": 0.056759335713948596
+    },
+    "rewritten reach untuned | base Y": {
+      "estimate": 0.6984802571498441,
+      "ci_low": 0.6347165875857435,
+      "ci_high": 0.7686437350496138
+    },
+    "rewritten reach human | base Y": {
+      "estimate": 0.642436997660494,
+      "ci_low": 0.5927171846614071,
+      "ci_high": 0.689445890198943
+    },
+    "rewritten S | base Z": {
+      "estimate": 0.02315824386423923,
+      "ci_low": 0.020703777344834345,
+      "ci_high": 0.025664042049278014
+    },
+    "rewritten kept untuned | base Z": {
+      "estimate": 0.34038423347397717,
+      "ci_low": 0.28557356359440217,
+      "ci_high": 0.3926401273367856
+    },
+    "rewritten kept human | base Z": {
+      "estimate": 0.3940620499486579,
+      "ci_low": 0.36182109552750175,
+      "ci_high": 0.4272695495486228
+    },
+    "rewritten kept teachers | base Z": {
+      "estimate": 0.6252225437472714,
+      "ci_low": 0.5921605868086092,
+      "ci_high": 0.6583429660709178
+    },
+    "rewritten kept third | base Z": {
+      "estimate": 0.4796373907066189,
+      "ci_low": 0.44322707570491016,
+      "ci_high": 0.5109179559209437
+    },
+    "rewritten kept off-prompt | base Z": {
+      "estimate": 0.045429657350999506,
+      "ci_low": 0.03720477657225603,
+      "ci_high": 0.054418138598660216
+    },
+    "rewritten reach untuned | base Z": {
+      "estimate": 0.5444209216031851,
+      "ci_low": 0.4631983958683025,
+      "ci_high": 0.6254235450416941
+    },
+    "rewritten reach human | base Z": {
+      "estimate": 0.6302748579519334,
+      "ci_low": 0.5816357056033282,
+      "ci_high": 0.6807906740751424
+    },
+    "rewritten S | teacher deepseek-gemma": {
+      "estimate": 0.04024846029591183,
+      "ci_low": 0.035709990907898545,
+      "ci_high": 0.04497391384150451
+    },
+    "rewritten kept untuned | teacher deepseek-gemma": {
+      "estimate": 0.42661356184016785,
+      "ci_low": 0.3905874367061707,
+      "ci_high": 0.464625103977526
+    },
+    "rewritten kept human | teacher deepseek-gemma": {
+      "estimate": 0.42034939379552577,
+      "ci_low": 0.3924224509764401,
+      "ci_high": 0.44759477919675267
+    },
+    "rewritten kept teachers | teacher deepseek-gemma": {
+      "estimate": 0.6566862204478242,
+      "ci_low": 0.6223308479395662,
+      "ci_high": 0.6898102944200631
+    },
+    "rewritten kept third | teacher deepseek-gemma": {
+      "estimate": 0.5085739296446581,
+      "ci_low": 0.4718282977487032,
+      "ci_high": 0.5444348402444229
+    },
+    "rewritten kept off-prompt | teacher deepseek-gemma": {
+      "estimate": 0.03992052495673719,
+      "ci_low": 0.033593260117248225,
+      "ci_high": 0.04676134875835858
+    },
+    "rewritten reach untuned | teacher deepseek-gemma": {
+      "estimate": 0.6496459778754619,
+      "ci_low": 0.6046989611666379,
+      "ci_high": 0.6957088559930144
+    },
+    "rewritten reach human | teacher deepseek-gemma": {
+      "estimate": 0.6401069197231981,
+      "ci_low": 0.6094951598863166,
+      "ci_high": 0.6726042252998641
+    },
+    "rewritten S | teacher deepseek-glm": {
+      "estimate": 0.01463808440447617,
+      "ci_low": 0.012243815651914415,
+      "ci_high": 0.017303249357705185
+    },
+    "rewritten kept untuned | teacher deepseek-glm": {
+      "estimate": 0.41324028932146345,
+      "ci_low": 0.36159395256435967,
+      "ci_high": 0.45931935282755265
+    },
+    "rewritten kept human | teacher deepseek-glm": {
+      "estimate": 0.43849198650014964,
+      "ci_low": 0.3872483543791425,
+      "ci_high": 0.48527570984220064
+    },
+    "rewritten kept teachers | teacher deepseek-glm": {
+      "estimate": 0.6377388374296914,
+      "ci_low": 0.5886527422154616,
+      "ci_high": 0.6790926227780649
+    },
+    "rewritten kept third | teacher deepseek-glm": {
+      "estimate": 0.4873273448355766,
+      "ci_low": 0.4276330480440881,
+      "ci_high": 0.538648334564384
+    },
+    "rewritten kept off-prompt | teacher deepseek-glm": {
+      "estimate": 0.04503625166124044,
+      "ci_low": 0.03429902094133912,
+      "ci_high": 0.05681096293755621
+    },
+    "rewritten reach untuned | teacher deepseek-glm": {
+      "estimate": 0.6479772989629502,
+      "ci_low": 0.5737605360150803,
+      "ci_high": 0.7242319247386655
+    },
+    "rewritten reach human | teacher deepseek-glm": {
+      "estimate": 0.6875729699439732,
+      "ci_low": 0.6164885528957958,
+      "ci_high": 0.7588670435189839
+    },
+    "rewritten S | teacher gemma-glm": {
+      "estimate": 0.020172929674123766,
+      "ci_low": 0.01771907624965693,
+      "ci_high": 0.022855817442142292
+    },
+    "rewritten kept untuned | teacher gemma-glm": {
+      "estimate": 0.4048850390715429,
+      "ci_low": 0.3588690748176323,
+      "ci_high": 0.45012989090801414
+    },
+    "rewritten kept human | teacher gemma-glm": {
+      "estimate": 0.4272421032272423,
+      "ci_low": 0.3874414022941959,
+      "ci_high": 0.4701253496412961
+    },
+    "rewritten kept teachers | teacher gemma-glm": {
+      "estimate": 0.6499637759196212,
+      "ci_low": 0.6110765683849054,
+      "ci_high": 0.6860768400557593
+    },
+    "rewritten kept third | teacher gemma-glm": {
+      "estimate": 0.4531611338198673,
+      "ci_low": 0.4115470524002439,
+      "ci_high": 0.49157815665551896
+    },
+    "rewritten kept off-prompt | teacher gemma-glm": {
+      "estimate": 0.047864215321449764,
+      "ci_low": 0.0407262950256282,
+      "ci_high": 0.05507608234847734
+    },
+    "rewritten reach untuned | teacher gemma-glm": {
+      "estimate": 0.6229347758629762,
+      "ci_low": 0.5527465280766569,
+      "ci_high": 0.6894162154763628
+    },
+    "rewritten reach human | teacher gemma-glm": {
+      "estimate": 0.6573321761243475,
+      "ci_low": 0.6094067964164971,
+      "ci_high": 0.7086119165898782
+    }
+  }
+}

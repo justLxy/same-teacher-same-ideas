@@ -135,22 +135,28 @@ def public(summary: dict) -> dict:
     return {k: v for k, v in summary.items() if not k.startswith("_")}
 
 
+def load_answers(run_dir, stage: str, student: str) -> dict:
+    """{prompt: usable answers of one student, cleaned, in sampling order}."""
+    by_prompt = defaultdict(list)
+    for row in sorted(read_jsonl(students_path(run_dir, stage, student)), key=lambda r: (r["prompt_id"], r["sample_idx"])):
+        if is_answer(row["text"]):
+            by_prompt[row["prompt_id"]].append(clean(row["text"]))
+    return by_prompt
+
+
 def load_students(run_dir, main_cfg) -> dict:
-    students = {}
-    for cell in main_cells(main_cfg):
-        by_prompt = defaultdict(list)
-        for row in sorted(read_jsonl(students_path(run_dir, MAIN, cell["student"])), key=lambda r: (r["prompt_id"], r["sample_idx"])):
-            if is_answer(row["text"]):
-                by_prompt[row["prompt_id"]].append(clean(row["text"]))
-        students[(cell["base"], cell["teacher"], cell["seed"])] = by_prompt
-    return students
+    return {(c["base"], c["teacher"], c["seed"]): load_answers(run_dir, MAIN, c["student"]) for c in main_cells(main_cfg)}
 
 
-def build_texts(run_dir, cfg) -> tuple[list[str], dict, list[str], dict]:
-    """Texts cut to one word budget per prompt, the index of each group, and the prompts used."""
+def build_texts(run_dir, cfg, more: dict | None = None) -> tuple[list[str], dict, list[str], dict]:
+    """Texts cut to one word budget per prompt, the index of each group, and the prompts used.
+
+    `more` adds models outside the main grid, {key: (stage, student)}. They count for the prompts and for
+    the word budget like every other group."""
     main_cfg, section = cfg["main_grid"], cfg[SECTION]
     minimum = section["min_usable_per_group"]
     students = load_students(run_dir, main_cfg)
+    students |= {key: load_answers(run_dir, stage, name) for key, (stage, name) in (more or {}).items()}
     teacher_groups, _, _ = load_groups(run_dir, main_cfg["test_split"], 2)
     missing = [t for t in main_cfg["teachers"] if t not in teacher_groups]
     if missing:

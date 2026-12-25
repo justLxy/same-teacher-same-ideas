@@ -14,6 +14,10 @@ result summaries of the study.
 - After gpt-oss-120b rewrites the answers into plain prose, 79% [75, 83] of this shared-teacher effect remains, so
   it lies mostly in content. On the prompts with the largest effect, students take on how their teacher reads and
   frames a request.
+- A teacher mostly amplifies choices that each base already makes, if rarely. The words that one teacher's students
+  prefer on two bases appear in 34% of its students' answers on the third base, in 11% of the answers of the untuned
+  base and in 10% of those of students trained on human answers. Words that these two references use at least once in
+  90 answers account for 89% of the preference.
 - Released DeepSeek-R1 distills on Qwen and Llama are about half as far apart as other developers' models of these
   families.
 - A few hundred teacher answers produce most of the absolute effect. A balanced mix of the three teachers barely moves
@@ -61,7 +65,7 @@ python3 -m pytest -q
 ```
 
 Requires Python 3.10+. Code verification and figure/table regeneration run offline with no GPU or API keys:
-`python3 -m pytest -q` runs all 135 offline tests on a mock backend (a few minutes on CPU, including small
+`python3 -m pytest -q` runs all 151 offline tests on a mock backend (a few minutes on CPU, including small
 end-to-end LoRA training and sampling tests), `python3 -m figures.make_all` redraws all four figures into `figures/`,
 and `python3 -m figures.make_tables` writes the LaTeX table rows into `paper/tables/`.
 
@@ -99,6 +103,7 @@ students, and analyses recompute their result files.
 | Teacher identification from single answers | `sameteacher.analysis.attribution_probe` | laptop |
 | Matching models by their teacher over many requests | `sameteacher.analysis.model_matching` | laptop |
 | Categories, examples, cross-fitted word preferences and the framing trace | `sameteacher.analysis.qualitative`, `sameteacher.analysis.marker_replication`, `sameteacher.analysis.marker_replication_checks`, `figures.qual_markers`, `figures.framing_trace` | laptop |
+| Words and answers of the teachers' students that the bases already have, and an independent recomputation | `sameteacher.analysis.teach_or_select`, `sameteacher.analysis.teach_or_select_check` | laptop |
 | Descriptive statistics: spread, answer cuts, draw overlap, style of the H3 training data | `sameteacher.analysis.diversity`, `sameteacher.analysis.cut_stats`, `sameteacher.analysis.draw_overlap`, `sameteacher.analysis.h3_training_style` | laptop |
 | Figures and table rows | `figures.make_all`, `figures.make_tables` | laptop |
 
@@ -135,6 +140,7 @@ the LaTeX rows of the tables into `paper/tables/`. Numbers below follow the pape
 | Table 10: second fine-tuning stage | `stretch/second_stage.json` | `figures/make_tables.py` |
 | Table 11: spread within one model | `diversity/diversity.json` | `figures/make_tables.py` |
 | Table 12: mixed teachers | `mixed_teacher/mixed_teacher.json` | `figures/make_tables.py` |
+| Table 13: choices that the bases already make | `teach_or_select/teach_or_select.json` | `figures/make_tables.py` |
 
 Table 3 lists the training and sampling settings of `configs/experiment.yaml`. Tables 8 and 9 quote raw answers,
 which `sameteacher.analysis.qualitative` and `sameteacher.analysis.h3_example` select by a fixed rule. Appendix B's

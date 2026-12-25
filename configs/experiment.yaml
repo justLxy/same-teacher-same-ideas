@@ -1130,3 +1130,92 @@ main_model_matching:
   bootstrap: 2000
   bootstrap_seed: 0
   ci_level: 0.95
+
+main_teach_or_select:
+  # Does a teacher bring its words and content to a base model, or select what the base already says?
+  # (2026-12-24) Section 4.2 shows that the students of one teacher share choices across bases; this asks how
+  # much of that mark the base's own answers already hold. Locked before any word, marker or embedding of an
+  # untuned base or a human-data student is looked at for this question. Known before: the published word
+  # preferences (0.144 on the held-out base), S, U, G and the spreads; the number and length of the usable
+  # answers; and, from main-grid students alone, the share of S that comparison pools like those of level 2
+  # keep (about 0.65 for all three teachers, 0.47 for a third teacher, 0.03 for another prompt). They decided
+  # for the closest answer over a least-squares reweighting of the pool, which keeps less.
+  #
+  # References, both on the student's own base, for what the base says without an LLM teacher:
+  #   untuned  the base without training, after three human example answers (30 answers per prompt)
+  #   human    the two human-data students, which share the recipe, the training prompts and the zero-shot
+  #            format of the teacher students and differ in who wrote the answers (60 answers per prompt)
+  # Neither is clean alone: the untuned base sees examples that the students do not see, and the human-data
+  # students also learned from the human answers. A reading needs both references.
+  #
+  # Level 1, words. The selections of main_marker_replication, with its tokenizer, masks and thresholds: on
+  # each prompt a stem is selected for teacher a when a's students prefer it on two bases, and it is measured
+  # on the held-out base h, which the selection did not use. Answers as written: every usable answer of the 27
+  # main-grid students, the three teachers and both references, on the prompts where each of these models has
+  # main_shared_teacher.min_usable_per_group, cut to one word budget per prompt over all of them. The
+  # references can lower a budget, so the selections differ a little from the published ones.
+  # Rates on h (share of the answers that use the stem), averaged over all selections as per-prompt sums over
+  # per-prompt counts: own (a's students), other (the other two teachers' students), untuned, human, and the
+  # teachers' own test answers.
+  #   preference     own - other
+  #   position(ref)  (ref - other) / (own - other): 0 when the reference uses the words as often as the
+  #                  students of the other teachers, 1 when it uses them as often as the teacher's own (an
+  #                  even mix of the students of the three teachers is at 1/3)
+  #   unseen share   the share of the summed preference on stems that occur in no answer of either reference
+  #                  on h (90 answers); no selection among these answers could produce this part
+  # State of level 1, with majority as the threshold:
+  #   RETAINED    both position intervals above it: the base already has most of the preference
+  #   INTRODUCED  both position intervals below it and the interval of the unseen share above it
+  #   AMPLIFIED   both position intervals below it and the interval of the unseen share below it: the base
+  #               has the words for most of the preference, and the teacher raises how often they are used
+  #   BOTH        both position intervals below it and the interval of the unseen share contains it
+  #   UNCLEAR     otherwise
+  #
+  # Level 2, embeddings. S is the shared-teacher effect of main_shared_teacher. Every answer of a student on h
+  # is replaced by the closest answer (cosine) in a pool of answers to the same prompt, and S is measured
+  # again against the students on the other bases, whose answers stay as they are. kept(pool) is this S over
+  # the S of the students' own answers: the part of the mark that selecting from the pool can produce.
+  # Pools on h, of equal size on each prompt and base (the smallest number of usable rewrites among these
+  # models, at most main_style_norm.samples_per_cell):
+  #   untuned      the untuned base
+  #   human        one human-data student, averaged over the two
+  #   teachers     equal parts of the students of all three teachers, which hold what the teachers brought:
+  #                the level that a pool of this size reaches when nothing is missing
+  #   third        a student of the third teacher, for a pair of the other two
+  #   off-prompt   the untuned base's answers to the next prompt in id order, a check that the measure is near
+  #                0 for answers without relevant content
+  # The two teacher pools come from one seed and replace the answers of the other two seeds, averaged over the
+  # three choices, so that no answer is compared with its own model.
+  # Answers, rewrites, prompt rule and word budget as in extra_analysis, for the 27 students and both
+  # references together; the rewritten answers are primary, the same answers as written are reported.
+  # State of level 2, on reach(ref) = kept(ref) / kept(teachers), with majority as the threshold:
+  #   WITHIN  both intervals above it: selecting from the base's own answers can produce most of what
+  #           answers with all of the teachers' content can
+  #   BEYOND  both intervals below it
+  #   SPLIT   otherwise
+  # Prediction (from Fortier et al. 2026, who find that fine-tuning amplifies patterns of the base and does not
+  # introduce new ones): AMPLIFIED on level 1 and WITHIN on level 2.
+  # The position of a mean embedding between the teachers' students is not used: pooled over three teachers
+  # it is 1/3 for every base.
+  #
+  # Reported, not part of a state: every rate and the unseen share by teacher, by held-out base and by the
+  # visibility classes of main_marker_replication, and the unseen share for each reference alone; the rates on
+  # the answers that reach the word budget, where every group on h keeps at least min_full of them (some
+  # references answer more briefly); kept by base and by teacher pair; the examples_k unseen stems with the
+  # largest preference on h; and the share of each reference's full answers with the four markers of Table 2
+  # (figures/qual_markers.py).
+  # Reporting, fixed before the result: the main text gives the rates of both references next to own and
+  # other, the unseen share, kept for the untuned base and for the teachers pool, and the framings of Table 2
+  # in the references, whatever the states; Appendix C has the rest.
+  majority: 0.5
+  embedder: sentence-transformers/all-mpnet-base-v2
+  min_full: 5
+  examples_k: 40
+  markers:
+    ecosystem: {prompt_id: 248eb190b86e2ec0dd2146eb1e324306, pattern: ecosystem}
+    transform: {prompt_id: abe6b1b2823c2fdf268446127a1e74f7, pattern: '\btransform'}
+    tourism: {prompt_id: 248eb190b86e2ec0dd2146eb1e324306, pattern: tourism}
+    glob: {prompt_id: 3ac2a64bafaf4eb188d99a891651b0eb, pattern: glob}
+  bootstrap: 2000
+  bootstrap_seed: 0
+  ci_level: 0.95

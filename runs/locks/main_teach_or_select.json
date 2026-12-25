@@ -1,0 +1,32 @@
+{
+  "section": "main_teach_or_select",
+  "sha256": "3f19bd04d61ace80db63121863854b4d5cf71ce8cb96b5940584f11f865837cd",
+  "locked_at": "2026-12-25T01:31:33.330237+00:00",
+  "values": {
+    "majority": 0.5,
+    "embedder": "sentence-transformers/all-mpnet-base-v2",
+    "min_full": 5,
+    "examples_k": 40,
+    "markers": {
+      "ecosystem": {
+        "prompt_id": "248eb190b86e2ec0dd2146eb1e324306",
+        "pattern": "ecosystem"
+      },
+      "transform": {
+        "prompt_id": "abe6b1b2823c2fdf268446127a1e74f7",
+        "pattern": "\\btransform"
+      },
+      "tourism": {
+        "prompt_id": "248eb190b86e2ec0dd2146eb1e324306",
+        "pattern": "tourism"
+      },
+      "glob": {
+        "prompt_id": "3ac2a64bafaf4eb188d99a891651b0eb",
+        "pattern": "glob"
+      }
+    },
+    "bootstrap": 2000,
+    "bootstrap_seed": 0,
+    "ci_level": 0.95
+  }
+}
