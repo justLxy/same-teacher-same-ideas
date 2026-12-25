@@ -1033,7 +1033,7 @@ mixed_teacher_analysis:
 
 main_framing_trace:
   # Do the framings of Table 2 survive the neutral rewrite, and in H3 do they follow the content
-  # teacher or the rewriting teacher? Section 4.4 reads both from Section 4.3 without a count.
+  # teacher or the rewriting teacher? Section 4.3 reads both from Section 4.2 without a count.
   # Locked before any marker is counted on a rewritten or H3 answer; Table 2's own values
   # (teachers and main-grid students, as written) were already known.
   # Markers and prompts: exactly those of figures/qual_markers.py (names, prompts, regexes, kinds; an
@@ -1082,7 +1082,7 @@ main_framing_trace:
   ci_level: 0.95
 
 main_model_matching:
-  # How many requests does it take to see which two models share a teacher? (2026-12-21) Section 4.2
+  # How many requests does it take to see which two models share a teacher? (2026-12-21) Section 3.3
   # says that the shift adds up over many requests; this gives the number. Locked before any matching
   # accuracy, contrast variance or curve is computed. Known before: S, S > 0 on all 81 blocks and on
   # all 188 prompts, R, and the grid's mean cosine advantage of 0.0118 for one same-teacher pair.
@@ -1116,7 +1116,7 @@ main_model_matching:
   # Reporting, fixed before the result: Appendix B gives accuracy at one request and at headline_k, and
   # k_target, for both versions, whatever the reading. That plan left the main text unchanged. On
   # 2026-12-23, after the result, we decided to give the accuracy on the rewritten answers at one request
-  # and at headline_k in Section 4.2 as well. The values below are as locked.
+  # and at headline_k in Section 3.3 as well. The values below are as locked.
   embedder: sentence-transformers/all-mpnet-base-v2
   k_grid: [1, 10, 25, 50, 100, 187, 400]
   headline_k: 187

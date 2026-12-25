@@ -125,7 +125,7 @@ the LaTeX rows of the tables into `paper/tables/`. Numbers below follow the pape
 | Figure 1: overview of the design and the distances | `shared_teacher/h1.json`, `style_norm/h2.json`, `extra/untuned.json` | `figures/gen_fig_distances.py` |
 | Figure 2: released models | `stretch/released.json`, `stretch/released_untuned.json` | `figures/gen_fig_released.py` |
 | Figure 3: positions of the cross-style students | `h3/h3.json` | `figures/gen_fig_positions.py` |
-| Figure 4: amount of teacher data and a later stage | `extra/scaling.json`, `stretch/persistence.json` | `figures/gen_fig_data_training.py` |
+| Figure 4: amount of teacher data, spread against distance, and a later stage | `extra/scaling.json`, `mixed_teacher/mixed_teacher.json`, `stretch/persistence.json` | `figures/gen_fig_data_training.py` |
 | Table 1: H1 and H2 | `shared_teacher/h1.json`, `style_norm/h2.json`, `style_norm/h2_second_rewriter.json` | `figures/make_tables.py` |
 | Table 2: framing markers | `qualitative/markers.json` | `figures/qual_markers.py`, `figures/make_tables.py` |
 | Table 4: untuned bases | `extra/untuned.json` | `figures/make_tables.py` |
