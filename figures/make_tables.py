@@ -95,14 +95,14 @@ def markers():
     lines = []
     order = [("frames the island as an ecosystem", "gemma"), ("says a sword would transform Tracer", "gemma"),
              ("funds the island through tourism", "gemma"), ("blames unexpanded glob patterns", "deepseek")]
-    labels = {"frames the island as an ecosystem": "Dog island as an ecosystem",
-              "says a sword would transform Tracer": "A sword transforms Tracer",
-              "funds the island through tourism": "Island funded by tourism",
-              "blames unexpanded glob patterns": "Unexpanded glob patterns"}
+    labels = {"frames the island as an ecosystem": r"Dog island, \textit{ecosystem}",
+              "says a sword would transform Tracer": r"Weapons, \textit{transform}",
+              "funds the island through tourism": r"Dog island, \textit{tourism}",
+              "blames unexpanded glob patterns": r"Linux command, \textit{glob}"}
     names = {"gemma": "Gemma", "deepseek": "DeepSeek"}
     for i, (name, teacher) in enumerate(order):
         if i == 2:
-            lines.append("\\midrule\n\\multicolumn{6}{l}{\\textit{A detail in the teacher's own answers}} \\\\")
+            lines.append("\\midrule\n\\multicolumn{6}{l}{\\textit{Markers of details}} \\\\")
         s = m[name]["shares"]
         others = [t for t in ("deepseek", "gemma", "glm") if t != teacher]
         other_students = max(s[f"{b} {t}"] for b in "XYZ" for t in others)
